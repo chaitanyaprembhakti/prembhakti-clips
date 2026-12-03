@@ -1,0 +1,8 @@
+# Ignore everything by default so video clips, caches, local scripts, and secrets are never committed.
+*
+
+# Allowlist only documentation and repository config
+!.gitignore
+!README.md
+!docs/
+!docs/**
