@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 11 (5 `.mp4` clips, 5 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 179.4 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (4.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 229.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (6.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -84,6 +84,22 @@
 हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे।
 हरे राम हरे राम राम राम हरे हरे॥
 निताई गौर हरि बोल!
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 06 - माँ भक्ति बुढ़ापे में भी वृन्दावन आकर फिर से जवान कैसे हो गईं
+
+- **Video:** [06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen.mp4 (50.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen.mp4)
+- **Description File:** [06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen.txt)
+
+```text
+✨ वृन्दावन में आकर माँ भक्ति तरुणी कैसे हो गईं, पर ज्ञान-वैराग्य बूढ़े क्यों रहे?
+
+नारद जी और भक्ति महारानी का अद्भुत संवाद — दक्षिण में जन्म, कर्नाटक में वृद्धि, गुजरात में कष्ट और श्रीवृन्दावन धाम के प्रभाव से पुनः नवयौवन की प्राप्ति।
+(हिनौता श्रीमद्भागवत कथा — भाग 2)
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
