@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha)
 - **Total Files:** 41 (20 `.mp4` clips, 20 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1972.5 MB
+- **Total Size:** 1686.0 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (21.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -157,7 +157,7 @@
 
 ### 11 - भावपूर्ण संकीर्तन भजन - 'कृष्ण गोविंद गोपाल गाते चलो, काम करते रहो नाम लेते
 
-- **Video:** [11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete.mp4 (394.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete.mp4)
+- **Video:** [11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete.mp4 (107.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete.mp4)
 - **Description File:** [11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete.txt)
 
 ```text
