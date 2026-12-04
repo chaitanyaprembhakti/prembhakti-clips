@@ -1,9 +1,9 @@
 # Bhaktishastri Ji Maharaj - Short Updesh
 
 - **GitHub Release:** [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh)
-- **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 540.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (12.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/_All_WhatsApp_Messages.txt)
+- **Total Files:** 41 (20 `.mp4` clips, 20 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 882.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (18.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -213,6 +213,96 @@
 ✨ शरीर की खुराक भोजन, मन की खुराक मनोरंजन — तो आत्मा की खुराक क्या है?
 
 धर्म की पहली ABCD: मैं शरीर नहीं, शरीर रूपी मकान में रहने वाली आत्मा हूँ — और श्रीहरि-कथा ही आत्मा का सच्चा भोजन है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 15 - मैं शरीर नहीं हूँ — मेरा हाथ दुखता है, मैं नहीं!
+
+- **Video:** [15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.mp4 (28.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.mp4)
+- **Description File:** [15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.txt)
+
+```text
+✨ हम अनजाने में रोज़ खुद ही बोलते हैं — 'मेरा शरीर', 'मेरा हाथ'!
+
+तो वह 'मैं' कौन है जिसका यह शरीर एक मकान भर है? देह और आत्मा का भेद समझाने वाला सरल और गहरा उपदेश।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 16 - भगवान जगन्नाथ जी के बड़े नेत्र और अधूरे हाथों का अद्भुत रहस्य!
+
+- **Video:** [16-bhagavaan-jagannaath-jee-ke-bare-netr-aur-adhoore-haathon-kaa-adbhut-rahasy.mp4 (88.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/16-bhagavaan-jagannaath-jee-ke-bare-netr-aur-adhoore-haathon-kaa-adbhut-rahasy.mp4)
+- **Description File:** [16-bhagavaan-jagannaath-jee-ke-bare-netr-aur-adhoore-haathon-kaa-adbhut-rahasy.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/16-bhagavaan-jagannaath-jee-ke-bare-netr-aur-adhoore-haathon-kaa-adbhut-rahasy.txt)
+
+```text
+✨ जगन्नाथ महाप्रभु के विशाल नेत्र और भावमय श्रीविग्रह का गुप्त रहस्य!
+
+जब द्वारिका में माता रोहिणी से अपनी ब्रज बाल-लीला सुनते हुए श्रीकृष्ण, बलदेव व सुभद्रा महाभाव में समाधिस्थ हुए — तो नारद जी की प्रार्थना पर वही दिव्य भाव श्रीजगन्नाथ रूप बना।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 17 - हिन्दू पंचांग का अद्भुत विज्ञान — अधिकमास क्यों आता है
+
+- **Video:** [17-hindoo-panchaang-kaa-adbhut-vijnyaan-adhikamaas-kyon-aataa-hai.mp4 (55.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/17-hindoo-panchaang-kaa-adbhut-vijnyaan-adhikamaas-kyon-aataa-hai.mp4)
+- **Description File:** [17-hindoo-panchaang-kaa-adbhut-vijnyaan-adhikamaas-kyon-aataa-hai.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/17-hindoo-panchaang-kaa-adbhut-vijnyaan-adhikamaas-kyon-aataa-hai.txt)
+
+```text
+✨ सनातन धर्म के पर्व और अधिकमास (पुरुषोत्तम मास) की अद्भुत खगोलीय गणना!
+
+लीप ईयर की तरह हमारे शास्त्रों ने चंद्र और सौर वर्ष का संतुलन 'अधिकमास' से कैसे साधा कि होली, दिवाली और जन्माष्टमी सदा अपनी ऋतु में ही आते हैं।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 18 - गुरुदेव कृपा बिन्दु दिया करो — परम पावन वैष्णव भजन एवं आशीर्वचन
+
+- **Video:** [18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan.mp4 (46.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan.mp4)
+- **Description File:** [18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan.txt)
+
+```text
+✨ 'गुरुदेव! कृपा बिन्दु दिया करो, येई दासे तृणापेक्षा अति हीन'
+
+श्रील भक्तिविनोद ठाकुर जी का अत्यंत करुणापूर्ण वैष्णव भजन एवं दुर्लभ स्मृति-चित्र।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 19 - एकादशी में अन्न व फलाहार का असली शास्त्रीय नियम क्या है
+
+- **Video:** [19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.mp4 (44.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.mp4)
+- **Description File:** [19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.txt)
+
+```text
+✨ एकादशी में रोटी खा सकते हैं या कुट्टू-सिंघाड़े की पकौड़ी?
+
+चावल ही नहीं, सप्तधान्य (गेहूँ, चना, जौ, तिल) भी अन्न हैं — और असली फलाहार व दशमी-एकादशी-द्वादशी के शास्त्रीय नियम का अत्यंत स्पष्ट मार्गदर्शन।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 20 - निर्जला एकादशी का वास्तविक व वैज्ञानिक रहस्य — 'उपवास' क्या है
+
+- **Video:** [20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai.mp4 (79.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai.mp4)
+- **Description File:** [20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai.txt)
+
+```text
+✨ निर्जला एकादशी व उपवास का असली आध्यात्मिक व वैज्ञानिक अर्थ
+
+'उप' माने समीप और 'वास' माने रहना — केवल भूखे रहना नहीं, बल्कि तन की सहिष्णुता-स्वास्थ्य के साथ मन-आत्मा को भगवान के नाम-संकीर्तन से जोड़ना ही सच्चा उपवास है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
