@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 5 (1 per folder)
-- **Total Assets Hosted:** 153 files (74 `.mp4` clips, 79 `.txt` files, 4573.3 MB total)
+- **Total Assets Hosted:** 155 files (75 `.mp4` clips, 80 `.txt` files, 4625.5 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -19,7 +19,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 15 files | 351.3 MB |
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 21 clips | 43 files | 2206.3 MB |
-| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 4 clips | 9 files | 127.2 MB |
+| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 5 clips | 11 files | 179.4 MB |
 
 ---
 
@@ -143,9 +143,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
-- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (9 files, 127.2 MB)
+- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (11 files, 179.4 MB)
 - **Detailed Descriptions:** [docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (4.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (4.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -153,3 +153,4 @@ Direct download links to every video and description file in each GitHub Release
 | 02 | [माया क्या है और इससे कैसे छूटें — गोकर्ण जी का उपदेश](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/02-maayaa-kyaa-hai-aur-isase-kaise-chhooten-gokarn-jee-kaa-upadesh.mp4) | [MP4 (32.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/02-maayaa-kyaa-hai-aur-isase-kaise-chhooten-gokarn-jee-kaa-upadesh.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/02-maayaa-kyaa-hai-aur-isase-kaise-chhooten-gokarn-jee-kaa-upadesh.txt) |
 | 03 | [मोक्ष कोमा जैसी स्थिति है — असली पंचम पुरुषार्थ केवल प्रेम है!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai.mp4) | [MP4 (44.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai.txt) |
 | 04 | [प्यासे को प्यास हो तो सवाल नहीं करता — तार्किक vs भगवत्प्रेमी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.mp4) | [MP4 (34.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.txt) |
+| 05 | [पावन महामंत्र संकीर्तन — हरे कृष्ण हरे राम (हिनौता भाग 1)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.mp4) | [MP4 (52.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.mp4) | [TXT (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.txt) |

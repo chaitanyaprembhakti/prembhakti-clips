@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 9 (4 `.mp4` clips, 4 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 127.2 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (4.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 11 (5 `.mp4` clips, 5 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 179.4 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (4.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -67,6 +67,23 @@
 
 कोरे तार्किक लोग संदेहों में अटके रहते हैं, जबकि प्यासा प्रेमी बिना प्रश्न किए श्रीहरि-कथा के अमृत का पान करता है — अद्भुत दृष्टांत।
 (हिनौता श्रीमद्भागवत कथा — भाग 1)
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 05 - पावन महामंत्र संकीर्तन — हरे कृष्ण हरे राम (हिनौता भाग 1)
+
+- **Video:** [05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.mp4 (52.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.mp4)
+- **Description File:** [05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.txt)
+
+```text
+✨ पावन श्रीहरिनाम संकीर्तन — हिनौता श्रीमद्भागवत कथा
+
+हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे।
+हरे राम हरे राम राम राम हरे हरे॥
+निताई गौर हरि बोल!
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
