@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 5 (2 `.mp4` clips, 2 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 48.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (2.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 93.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (3.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -34,6 +34,22 @@
 ✨ 'माया' असल में क्या है और इस बंधन से कैसे छूटें?
 
 'मैं-मेरा' ही माया है — और जहाँ वास्तविक सुख नहीं वहाँ सुख खोजना! पर श्रीभगवान् की शरणागति से बड़ी से बड़ी दुस्तर माया भी सहज ही पार हो जाती है।
+(हिनौता श्रीमद्भागवत कथा — भाग 1)
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 03 - मोक्ष कोमा जैसी स्थिति है — असली पंचम पुरुषार्थ केवल प्रेम है!
+
+- **Video:** [03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai.mp4 (44.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai.mp4)
+- **Description File:** [03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai.txt)
+
+```text
+✨ मोक्ष कोमा जैसी स्थिति है — श्रीमद्भागवत का परम लक्ष्य 'प्रेम' है!
+
+जहाँ भक्ति के आदान-प्रदान का रस नहीं वह मोक्ष गहरी बेहोशी जैसा है, जबकि श्रीमद्भागवत पंचम पुरुषार्थ — निष्कपट भगवत्-प्रेम का दान करती है।
 (हिनौता श्रीमद्भागवत कथा — भाग 1)
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
