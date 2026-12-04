@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 312.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (8.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 378.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (9.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -148,6 +148,21 @@
 
 जब एक भागवत वक्ता बाज़ार में सिगरेट पीते पकड़े गए और बोले 'गद्दी पर तो पानी भी नहीं पीता' — श्रील गुरुदेव का हास्यपूर्ण पर जीवन बदल देने वाला उत्तर।
 (हिनौता श्रीमद्भागवत कथा — भाग 4)
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 10 - जीवन के लिए आवश्यक चीज़ें सस्ती क्यों हीरा-सोना महंगा, अन्न-हवा-जल सस्ते!
+
+- **Video:** [10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.mp4 (66.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.mp4)
+- **Description File:** [10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.txt)
+
+```text
+✨ भगवान की करुणा देखें — जीवन की सबसे ज़रूरी चीज़ें फ्री और सस्ती हैं!
+
+'मणि मानिक महँगे किए, सहँगे तृण जल नाज' — हीरा-सोना अनावश्यक है इसलिए महंगा है, पर अन्न, जल, धूप और हवा (ऑक्सीजन) परमात्मा ने जीवों को बिना मोल दी हैं।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
