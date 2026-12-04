@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 93.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (3.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 9 (4 `.mp4` clips, 4 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 127.2 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (4.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -50,6 +50,22 @@
 ✨ मोक्ष कोमा जैसी स्थिति है — श्रीमद्भागवत का परम लक्ष्य 'प्रेम' है!
 
 जहाँ भक्ति के आदान-प्रदान का रस नहीं वह मोक्ष गहरी बेहोशी जैसा है, जबकि श्रीमद्भागवत पंचम पुरुषार्थ — निष्कपट भगवत्-प्रेम का दान करती है।
+(हिनौता श्रीमद्भागवत कथा — भाग 1)
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 04 - प्यासे को प्यास हो तो सवाल नहीं करता — तार्किक vs भगवत्प्रेमी
+
+- **Video:** [04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.mp4 (34.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.mp4)
+- **Description File:** [04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.txt)
+
+```text
+✨ जिसे प्यास ही न हो, वह प्याऊ पर खड़े होकर भी बस प्रश्न ही करता है!
+
+कोरे तार्किक लोग संदेहों में अटके रहते हैं, जबकि प्यासा प्रेमी बिना प्रश्न किए श्रीहरि-कथा के अमृत का पान करता है — अद्भुत दृष्टांत।
 (हिनौता श्रीमद्भागवत कथा — भाग 1)
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
