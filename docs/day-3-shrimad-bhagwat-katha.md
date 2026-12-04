@@ -1,9 +1,9 @@
 # Day 3 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha)
-- **Total Files:** 43 (21 `.mp4` clips, 21 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1793.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (22.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 45 (22 `.mp4` clips, 22 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 2088.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (22.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -311,6 +311,20 @@
 ✨ भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार नाम बड़ा अनमोल रे'
 
 "जन्म-जन्म से भटकत आए, यह दुर्लभ मानुष तन पाए — मत कर टालमटोल रे!" श्री चैतन्य महाप्रभु की मधुर महिमा से युक्त यह दिव्य भजन श्रवण करें और नाम संकीर्तन में सम्मिलित हों।
+
+श्रीमद् भागवत कथा (दिवस 3)
+🌐 chaitanyaprembhakti.org
+```
+
+### 22 - दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)
+
+- **Video:** [22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4 (294.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4)
+- **Description File:** [22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.txt)
+
+```text
+✨ दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)
+
+"आरती अति पावन पुराण की, धर्म-भक्ति-विज्ञान खान की..." श्रीमद् भागवत कथा तृतीय दिवस की मंगलमय महाआरती व श्री हरिनाम संकीर्तन का दर्शन एवं पुण्य लाभ प्राप्त करें।
 
 श्रीमद् भागवत कथा (दिवस 3)
 🌐 chaitanyaprembhakti.org

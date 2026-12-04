@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 5 (1 per folder)
-- **Total Assets Hosted:** 157 files (76 `.mp4` clips, 81 `.txt` files, 4263.2 MB total)
+- **Total Assets Hosted:** 161 files (78 `.mp4` clips, 83 `.txt` files, 4578.9 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -18,8 +18,8 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Bhaktishastri Ji Maharaj - Short Updesh](docs/bhaktishastri-short-updesh.md) | [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh) | 21 clips | 43 files | 929.4 MB |
 | [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 15 files | 351.3 MB |
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
-| [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 21 clips | 43 files | 1793.9 MB |
-| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 6 clips | 13 files | 229.5 MB |
+| [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 2088.5 MB |
+| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 7 clips | 15 files | 250.6 MB |
 
 ---
 
@@ -111,9 +111,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 3 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) (43 files, 1793.9 MB)
+- **Release:** [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) (45 files, 2088.5 MB)
 - **Detailed Descriptions:** [docs/day-3-shrimad-bhagwat-katha.md](docs/day-3-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (22.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (22.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -138,14 +138,15 @@ Direct download links to every video and description file in each GitHub Release
 | 19 | [प्रह्लाद जी का अटल विश्वास - विपत्ति में भी भजन कभी मत छोड़ो](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/19-prahlaad-jee-kaa-atal-vishvaas-vipatti-men-bhee-bhajan-kabhee-mat-chhoro.mp4) | [MP4 (36.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/19-prahlaad-jee-kaa-atal-vishvaas-vipatti-men-bhee-bhajan-kabhee-mat-chhoro.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/19-prahlaad-jee-kaa-atal-vishvaas-vipatti-men-bhee-bhajan-kabhee-mat-chhoro.txt) |
 | 20 | [ब्रह्मा जी के सारे वरदान बचाकर श्री नृसिंह भगवान का प्राकट्य व घर की देहरी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/20-brahmaa-jee-ke-saare-varadaan-bachaakar-shree-nrisinh-bhagavaan-kaa-praakaty-v-ghar-kee-deharee.mp4) | [MP4 (108.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/20-brahmaa-jee-ke-saare-varadaan-bachaakar-shree-nrisinh-bhagavaan-kaa-praakaty-v-ghar-kee-deharee.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/20-brahmaa-jee-ke-saare-varadaan-bachaakar-shree-nrisinh-bhagavaan-kaa-praakaty-v-ghar-kee-deharee.txt) |
 | 21 | [भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar.mp4) | [MP4 (108.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar.txt) |
+| 22 | [दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4) | [MP4 (294.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4) | [TXT (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.txt) |
 
 ---
 
 ### Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
-- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (13 files, 229.5 MB)
+- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (15 files, 250.6 MB)
 - **Detailed Descriptions:** [docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (6.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -155,3 +156,4 @@ Direct download links to every video and description file in each GitHub Release
 | 04 | [प्यासे को प्यास हो तो सवाल नहीं करता — तार्किक vs भगवत्प्रेमी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.mp4) | [MP4 (34.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee.txt) |
 | 05 | [पावन महामंत्र संकीर्तन — हरे कृष्ण हरे राम (हिनौता भाग 1)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.mp4) | [MP4 (52.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.mp4) | [TXT (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1.txt) |
 | 06 | [माँ भक्ति बुढ़ापे में भी वृन्दावन आकर फिर से जवान कैसे हो गईं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen.mp4) | [MP4 (50.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen.txt) |
+| 07 | [क्या अंडा भी 'शाकाहारी' होता है रासायनिक अंडों का यथार्थ](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-bhee-shaakaahaaree-hotaa-hai-raasaayanik-andon-kaa-yathaarth.mp4) | [MP4 (21.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-bhee-shaakaahaaree-hotaa-hai-raasaayanik-andon-kaa-yathaarth.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-bhee-shaakaahaaree-hotaa-hai-raasaayanik-andon-kaa-yathaarth.txt) |
