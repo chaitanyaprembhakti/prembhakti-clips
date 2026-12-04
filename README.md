@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 4 (1 per folder)
-- **Total Assets Hosted:** 140 files (68 `.mp4` clips, 72 `.txt` files, 4165.7 MB total)
+- **Total Assets Hosted:** 142 files (69 `.mp4` clips, 73 `.txt` files, 4212.3 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -15,7 +15,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 | Folder / Series | Release Tag | Clips | Assets | Total Size |
 |---|---|---:|---:|---:|
-| [Bhaktishastri Ji Maharaj - Short Updesh](docs/bhaktishastri-short-updesh.md) | [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh) | 20 clips | 41 files | 882.9 MB |
+| [Bhaktishastri Ji Maharaj - Short Updesh](docs/bhaktishastri-short-updesh.md) | [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh) | 21 clips | 43 files | 929.4 MB |
 | [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 15 files | 351.3 MB |
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 20 clips | 41 files | 1972.5 MB |
@@ -28,9 +28,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Bhaktishastri Ji Maharaj - Short Updesh
 
-- **Release:** [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh) (41 files, 882.9 MB)
+- **Release:** [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh) (43 files, 929.4 MB)
 - **Detailed Descriptions:** [docs/bhaktishastri-short-updesh.md](docs/bhaktishastri-short-updesh.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (18.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (19.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -54,6 +54,7 @@ Direct download links to every video and description file in each GitHub Release
 | 18 | [गुरुदेव कृपा बिन्दु दिया करो — परम पावन वैष्णव भजन एवं आशीर्वचन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan.mp4) | [MP4 (46.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan.mp4) | [TXT (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan.txt) |
 | 19 | [एकादशी में अन्न व फलाहार का असली शास्त्रीय नियम क्या है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.mp4) | [MP4 (44.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.txt) |
 | 20 | [निर्जला एकादशी का वास्तविक व वैज्ञानिक रहस्य — 'उपवास' क्या है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai.mp4) | [MP4 (79.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai.txt) |
+| 21 | [भागीरथ की तपस्या व माँ गंगा का शिव जी की जटाओं में अवतरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.mp4) | [MP4 (46.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.txt) |
 
 ---
 

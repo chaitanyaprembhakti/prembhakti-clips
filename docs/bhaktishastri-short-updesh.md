@@ -1,9 +1,9 @@
 # Bhaktishastri Ji Maharaj - Short Updesh
 
 - **GitHub Release:** [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh)
-- **Total Files:** 41 (20 `.mp4` clips, 20 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 882.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (18.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/_All_WhatsApp_Messages.txt)
+- **Total Files:** 43 (21 `.mp4` clips, 21 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 929.4 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (19.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -303,6 +303,21 @@
 ✨ निर्जला एकादशी व उपवास का असली आध्यात्मिक व वैज्ञानिक अर्थ
 
 'उप' माने समीप और 'वास' माने रहना — केवल भूखे रहना नहीं, बल्कि तन की सहिष्णुता-स्वास्थ्य के साथ मन-आत्मा को भगवान के नाम-संकीर्तन से जोड़ना ही सच्चा उपवास है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 21 - भागीरथ की तपस्या व माँ गंगा का शिव जी की जटाओं में अवतरण
+
+- **Video:** [21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.mp4 (46.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.mp4)
+- **Description File:** [21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.txt)
+
+```text
+✨ भगीरथ की तपस्या, शिव जी की जटाएँ और 'जाह्नवी' गंगा अवतरण की पावन कथा
+
+माँ गंगा के वेग को संभालने वाले भगवान शिव, जह्नु ऋषि के द्वारा जाह्नवी नामकरण और गंगासागर में पूर्वजों के उद्धार का भावपूर्ण प्रसंग।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
