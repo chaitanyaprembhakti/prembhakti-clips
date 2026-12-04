@@ -1,9 +1,9 @@
 # Day 3 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha)
-- **Total Files:** 41 (20 `.mp4` clips, 20 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1686.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (21.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 43 (21 `.mp4` clips, 21 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 2206.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (22.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -297,6 +297,20 @@
 
 जब हिरण्यकश्यप ने खंभे में घूँसा मारा — न दिन न रात, न घर भीतर न बाहर, न अस्त्र न शस्त्र! ब्रह्मा जी के प्रत्येक वरदान की रक्षा करते हुए कैसे भगवान श्री नृसिंह प्रकट हुए और घर की देहरी की पूजा क्यों की जाती है?
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 3)
+🌐 chaitanyaprembhakti.org
+```
+
+### 21 - भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार
+
+- **Video:** [21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar.mp4 (520.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar.mp4)
+- **Description File:** [21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar.txt)
+
+```text
+✨ भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार नाम बड़ा अनमोल रे'
+
+"जन्म-जन्म से भटकत आए, यह दुर्लभ मानुष तन पाए — मत कर टालमटोल रे!" श्री चैतन्य महाप्रभु की मधुर महिमा से युक्त यह दिव्य भजन श्रवण करें और नाम संकीर्तन में सम्मिलित हों।
 
 श्रीमद् भागवत कथा (दिवस 3)
 🌐 chaitanyaprembhakti.org
