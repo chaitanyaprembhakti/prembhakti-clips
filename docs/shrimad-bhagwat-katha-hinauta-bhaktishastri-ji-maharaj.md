@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 250.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 17 (8 `.mp4` clips, 8 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 282.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (7.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -115,6 +115,22 @@
 ✨ 'अंडा शाकाहारी होता है' — इस भ्रम का दो-टूक उत्तर!
 
 रासायनिक दाने से बने अंडों को 'शाकाहारी' बताकर प्रचारित करने की मानसिकता और जीव-हिंसा से बचने की प्रेरणा।
+(हिनौता श्रीमद्भागवत कथा — भाग 4)
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 08 - नवरात्रि के 9 दिन व्रत, 10वें दिन अंडा और विसर्जन में शराब
+
+- **Video:** [08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab.mp4 (31.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab.mp4)
+- **Description File:** [08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab.txt)
+
+```text
+✨ नौ दिन नवरात्रि व्रत और दसवें दिन फिर अंडा-मांस व विसर्जन में नशा?
+
+धर्म का दिखावा छोड़कर सत्य, पवित्रता और शास्त्रोक्त उपासना को जीवन में सही ढंग से उतारने का तीखा परंतु सटीक उपदेश।
 (हिनौता श्रीमद्भागवत कथा — भाग 4)
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज

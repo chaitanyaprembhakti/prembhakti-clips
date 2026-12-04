@@ -1,0 +1,25 @@
+# Day 4 - Shrimad Bhagwat Katha
+
+- **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
+- **Total Files:** 3 (1 `.mp4` clips, 1 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 89.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (1.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+
+---
+
+## Clips & Descriptions
+
+### 01 - भक्त सद्‌न कसाई की कथा - भगवान तर्क या विद्वत्ता से नहीं, केवल भक्ति से रीझते
+
+- **Video:** [01-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate.mp4 (89.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/01-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate.mp4)
+- **Description File:** [01-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/01-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate.txt)
+
+```text
+✨ भक्त सद्‌न कसाई की कथा — भगवान तर्क या विद्वत्ता से नहीं, केवल भक्ति से रीझते हैं
+
+एक कसाई शालिग्राम जी को तराजू का बाट समझकर तौलता था, फिर भी ठाकुर जी उसे छोड़कर संत के पास नहीं गए — "वो जब ग्राहकों से बात करता है तो मुझे लगता है वेद मंत्रों से मेरी स्तुति कर रहा है!" सुनिए भक्ति-वत्सल भगवान की अद्भुत कथा।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
