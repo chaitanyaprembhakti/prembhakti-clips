@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha)
 - **Total Files:** 45 (22 `.mp4` clips, 22 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 2088.5 MB
+- **Total Size:** 1901.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (22.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -318,7 +318,7 @@
 
 ### 22 - दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)
 
-- **Video:** [22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4 (294.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4)
+- **Video:** [22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4 (107.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.mp4)
 - **Description File:** [22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3.txt)
 
 ```text
