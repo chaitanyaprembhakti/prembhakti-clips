@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 17 (8 `.mp4` clips, 8 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 282.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (7.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 312.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (8.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -131,6 +131,22 @@
 ✨ नौ दिन नवरात्रि व्रत और दसवें दिन फिर अंडा-मांस व विसर्जन में नशा?
 
 धर्म का दिखावा छोड़कर सत्य, पवित्रता और शास्त्रोक्त उपासना को जीवन में सही ढंग से उतारने का तीखा परंतु सटीक उपदेश।
+(हिनौता श्रीमद्भागवत कथा — भाग 4)
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 09 - भागवत वाले पंडित जी दुकान में सिगरेट पीते पकड़े गए तो क्या बोले
+
+- **Video:** [09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole.mp4 (30.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole.mp4)
+- **Description File:** [09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole.txt)
+
+```text
+✨ कथा-प्रवचन केवल मंच तक नहीं, आचरण में भी उतरना चाहिए!
+
+जब एक भागवत वक्ता बाज़ार में सिगरेट पीते पकड़े गए और बोले 'गद्दी पर तो पानी भी नहीं पीता' — श्रील गुरुदेव का हास्यपूर्ण पर जीवन बदल देने वाला उत्तर।
 (हिनौता श्रीमद्भागवत कथा — भाग 4)
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
