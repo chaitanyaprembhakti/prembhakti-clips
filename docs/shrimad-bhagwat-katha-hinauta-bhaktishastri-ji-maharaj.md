@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 405.2 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (10.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 25 (12 `.mp4` clips, 12 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 436.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (11.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -178,6 +178,21 @@
 ✨ शरीर की खुराक भोजन, मन की खुराक मनोरंजन — तो आत्मा की खुराक क्या है?
 
 क्रिकेट, टीवी और चुटकुलों से केवल मन का मनोरंजन होता है; सच्चा आत्मरंजन और आत्मिक शांति केवल भगवान की कथा, कीर्तन और सत्संग से ही मिलती है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 12 - तपती सड़क और रेगिस्तान की चमक — यह संसार 'मृगतृष्णा' कैसे है
+
+- **Video:** [12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.mp4 (31.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.mp4)
+- **Description File:** [12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.txt)
+
+```text
+✨ संसार 'मृगतृष्णा' कैसे है? महाराज श्री का सटीक दृष्टांत
+
+जैसे तपती डामर सड़क पर दूर से पानी दिखता है और प्यासा हिरन रेत में भटककर प्राण दे देता है — वैसे ही जीव परमात्मा को छोड़कर संसार में सच्चा सुख खोजता है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
