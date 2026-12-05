@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 378.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (9.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 405.2 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (10.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -163,6 +163,21 @@
 ✨ भगवान की करुणा देखें — जीवन की सबसे ज़रूरी चीज़ें फ्री और सस्ती हैं!
 
 'मणि मानिक महँगे किए, सहँगे तृण जल नाज' — हीरा-सोना अनावश्यक है इसलिए महंगा है, पर अन्न, जल, धूप और हवा (ऑक्सीजन) परमात्मा ने जीवों को बिना मोल दी हैं।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 11 - क्रिकेट-टीवी मन की खुराक है — पर आत्मा की खुराक क्या है
+
+- **Video:** [11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai.mp4 (26.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai.mp4)
+- **Description File:** [11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai.txt)
+
+```text
+✨ शरीर की खुराक भोजन, मन की खुराक मनोरंजन — तो आत्मा की खुराक क्या है?
+
+क्रिकेट, टीवी और चुटकुलों से केवल मन का मनोरंजन होता है; सच्चा आत्मरंजन और आत्मिक शांति केवल भगवान की कथा, कीर्तन और सत्संग से ही मिलती है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
