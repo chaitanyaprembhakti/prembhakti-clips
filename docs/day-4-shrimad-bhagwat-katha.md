@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 5 (2 `.mp4` clips, 2 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 341.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (2.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 569.7 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (3.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -33,6 +33,21 @@
 ✨ क्रूर व्याध और देवर्षि नारद जी — पापकर्म का फल अकेले ही भोगना पड़ता है
 
 परिवार के भरण-पोषण के लिए पाप करने वाले व्याध से नारद जी ने कहा — "जाकर पूछो, क्या घरवाले तुम्हारे पाप के भागीदार बनेंगे?" परिवार का स्पष्ट उत्तर सुनकर व्याध का जीवन कैसे बदला और चींटियों के लिए भी करुणा जाग उठी!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 03 - मृगतृष्णा और अंधकूप संसार - विषय भोग सुख नहीं, रोग और दुख का कारण हैं
+
+- **Video:** [03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4 (228.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4)
+- **Description File:** [03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.txt)
+
+```text
+✨ मृगतृष्णा और अंधकूप संसार — विषय भोग सुख नहीं, रोग और दुख का कारण हैं
+
+जैसे हिरण रेगिस्तान में मृगतृष्णा के पीछे दौड़कर प्राण गँवा देता है, वैसे ही संसार के भोग दिखने में मीठे पर परिणाम में दुखदाई हैं — "हम भोगों को नहीं भोगते, बल्कि भोग ही हमें खा जाते हैं!"
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 4)
