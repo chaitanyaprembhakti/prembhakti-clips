@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 6 (1 per folder)
-- **Total Assets Hosted:** 184 files (89 `.mp4` clips, 95 `.txt` files, 5102.7 MB total)
+- **Total Assets Hosted:** 186 files (90 `.mp4` clips, 96 `.txt` files, 5357.7 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -19,7 +19,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 15 files | 351.3 MB |
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
-| [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 5 clips | 11 files | 439.3 MB |
+| [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 6 clips | 13 files | 694.3 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 13 clips | 27 files | 521.9 MB |
 
 ---
@@ -145,9 +145,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 4 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) (11 files, 439.3 MB)
+- **Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) (13 files, 694.3 MB)
 - **Detailed Descriptions:** [docs/day-4-shrimad-bhagwat-katha.md](docs/day-4-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (5.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -156,6 +156,7 @@ Direct download links to every video and description file in each GitHub Release
 | 03 | [मृगतृष्णा और अंधकूप संसार - विषय भोग सुख नहीं, रोग और दुख का कारण हैं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4) | [MP4 (108.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.txt) |
 | 04 | [जब भगवान मिल जाएँ तो बाकी सब अपने आप मिल जाता है - अद्भुत दृष्टांत](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant.mp4) | [MP4 (44.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant.txt) |
 | 05 | [भगवान मनचाहा नहीं, हमारा कल्याणकारी वर देते हैं - माँ और बालक का दृष्टांत](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/05-bhagavaan-manachaahaa-naheen-hamaaraa-kalyaanakaaree-var-dete-hain-maan-aur-baalak-kaa-drishtaant.mp4) | [MP4 (88.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/05-bhagavaan-manachaahaa-naheen-hamaaraa-kalyaanakaaree-var-dete-hain-maan-aur-baalak-kaa-drishtaant.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/05-bhagavaan-manachaahaa-naheen-hamaaraa-kalyaanakaaree-var-dete-hain-maan-aur-baalak-kaa-drishtaant.txt) |
+| 06 | [भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4) | [MP4 (255.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.txt) |
 
 ---
 

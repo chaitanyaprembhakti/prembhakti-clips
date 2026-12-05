@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 11 (5 `.mp4` clips, 5 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 439.3 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (5.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 694.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -78,6 +78,21 @@
 ✨ भगवान मनचाहा नहीं, हमारा कल्याणकारी वर देते हैं — माँ और बालक का दृष्टांत
 
 जैसे माँ बालक को साँप या आग नहीं छूने देती, वैसे ही श्रीहरि भक्त को वही देते हैं जिसमें उसका वास्तविक मंगल हो! भगवान से सांसारिक सौदा करना 'बनिया गिरी' है, निष्काम प्रेम ही सच्ची भक्ति है।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 06 - भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान
+
+- **Video:** [06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4 (255.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4)
+- **Description File:** [06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.txt)
+
+```text
+✨ भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान
+
+भिक्षा बंद, गाय का दूध और बछड़े का फेन भी बंद, नेत्र-ज्योति भी चली गई — फिर भी उपमन्यु ने गुरु आज्ञा बिना अश्विनी कुमारों की औषधि तक नहीं ली! सच्ची गुरु-सेवा की अद्भुत महिमा।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 4)
