@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 547.7 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 842.4 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (8.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -93,6 +93,21 @@
 ✨ भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान
 
 भिक्षा बंद, गाय का दूध और बछड़े का फेन भी बंद, नेत्र-ज्योति भी चली गई — फिर भी उपमन्यु ने गुरु आज्ञा बिना अश्विनी कुमारों की औषधि तक नहीं ली! सच्ची गुरु-सेवा की अद्भुत महिमा।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 07 - संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा
+
+- **Video:** [07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4 (294.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4)
+- **Description File:** [07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.txt)
+
+```text
+✨ संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा
+
+जब रामदास काठिया बाबा ने चूल्हे की लकड़ी से शिष्य गरीबदास की पिटाई की और भूखा रखा, तब गरीबदास हँसिया गले पर रखकर बोले — "गला काट दोगे तब भी चरण नहीं छोडूंगा!" गुरु का बाहरी शासन शिष्य के कल्याण के लिए ही होता है।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 4)
