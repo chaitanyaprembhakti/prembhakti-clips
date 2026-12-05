@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 694.3 MB
+- **Total Size:** 547.7 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -86,7 +86,7 @@
 
 ### 06 - भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान
 
-- **Video:** [06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4 (255.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4)
+- **Video:** [06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4 (108.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.mp4)
 - **Description File:** [06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan.txt)
 
 ```text
