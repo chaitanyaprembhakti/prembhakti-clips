@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 25 (12 `.mp4` clips, 12 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 436.3 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (11.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 27 (13 `.mp4` clips, 13 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 521.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (12.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -193,6 +193,21 @@
 ✨ संसार 'मृगतृष्णा' कैसे है? महाराज श्री का सटीक दृष्टांत
 
 जैसे तपती डामर सड़क पर दूर से पानी दिखता है और प्यासा हिरन रेत में भटककर प्राण दे देता है — वैसे ही जीव परमात्मा को छोड़कर संसार में सच्चा सुख खोजता है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 13 - रानी का हीरों का हार तालाब में दिखा, पर निकला चील के घोंसले में — संसार में सुख की खोज!
+
+- **Video:** [13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj.mp4 (85.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj.mp4)
+- **Description File:** [13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj.txt)
+
+```text
+✨ पानी में दिखता हार और चील का घोंसला — महाराज श्री की अद्भुत कथा!
+
+तालाब में केवल हीरे के हार का प्रतिबिंब था, हाथ डालने पर सबको कीचड़ ही मिला; असली हार ऊपर पेड़ पर था। ऐसे ही असली सुख संसार में नहीं, भगवान के चरणों में है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 

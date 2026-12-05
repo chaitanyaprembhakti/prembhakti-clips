@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 6 (1 per folder)
-- **Total Assets Hosted:** 180 files (87 `.mp4` clips, 93 `.txt` files, 4928.6 MB total)
+- **Total Assets Hosted:** 182 files (88 `.mp4` clips, 94 `.txt` files, 5014.1 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -20,7 +20,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 4 clips | 9 files | 350.7 MB |
-| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 12 clips | 25 files | 436.3 MB |
+| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 13 clips | 27 files | 521.9 MB |
 
 ---
 
@@ -160,9 +160,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
-- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (25 files, 436.3 MB)
+- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (27 files, 521.9 MB)
 - **Detailed Descriptions:** [docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (11.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (12.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -178,3 +178,4 @@ Direct download links to every video and description file in each GitHub Release
 | 10 | [जीवन के लिए आवश्यक चीज़ें सस्ती क्यों हीरा-सोना महंगा, अन्न-हवा-जल सस्ते!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.mp4) | [MP4 (66.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.txt) |
 | 11 | [क्रिकेट-टीवी मन की खुराक है — पर आत्मा की खुराक क्या है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai.mp4) | [MP4 (26.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai.txt) |
 | 12 | [तपती सड़क और रेगिस्तान की चमक — यह संसार 'मृगतृष्णा' कैसे है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.mp4) | [MP4 (31.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.txt) |
+| 13 | [रानी का हीरों का हार तालाब में दिखा, पर निकला चील के घोंसले में — संसार में सुख की खोज!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj.mp4) | [MP4 (85.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj.txt) |
