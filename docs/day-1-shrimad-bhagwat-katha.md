@@ -1,8 +1,9 @@
 # Day 1 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha)
-- **Total Files:** 14 (7 `.mp4` clips, 7 `.txt` descriptions)
+- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
 - **Total Size:** 351.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (4.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 

@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **рд
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 6 (1 per folder)
-- **Total Assets Hosted:** 179 files (87 `.mp4` clips, 92 `.txt` files, 4928.6 MB total)
+- **Total Assets Hosted:** 180 files (87 `.mp4` clips, 93 `.txt` files, 4928.6 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -16,7 +16,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **рд
 | Folder / Series | Release Tag | Clips | Assets | Total Size |
 |---|---|---:|---:|---:|
 | [Bhaktishastri Ji Maharaj - Short Updesh](docs/bhaktishastri-short-updesh.md) | [`bhaktishastri-short-updesh`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh) | 21 clips | 43 files | 929.4 MB |
-| [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 14 files | 351.3 MB |
+| [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 15 files | 351.3 MB |
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 4 clips | 9 files | 350.7 MB |
@@ -62,8 +62,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 1 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) (14 files, 351.3 MB)
+- **Release:** [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) (15 files, 351.3 MB)
 - **Detailed Descriptions:** [docs/day-1-shrimad-bhagwat-katha.md](docs/day-1-shrimad-bhagwat-katha.md)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (4.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
