@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 305.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (3.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 9 (4 `.mp4` clips, 4 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 350.7 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (4.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -48,6 +48,21 @@
 ✨ मृगतृष्णा और अंधकूप संसार — विषय भोग सुख नहीं, रोग और दुख का कारण हैं
 
 जैसे हिरण रेगिस्तान में मृगतृष्णा के पीछे दौड़कर प्राण गँवा देता है, वैसे ही संसार के भोग दिखने में मीठे पर परिणाम में दुखदाई हैं — "हम भोगों को नहीं भोगते, बल्कि भोग ही हमें खा जाते हैं!"
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 04 - जब भगवान मिल जाएँ तो बाकी सब अपने आप मिल जाता है - अद्भुत दृष्टांत
+
+- **Video:** [04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant.mp4 (44.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant.mp4)
+- **Description File:** [04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant.txt)
+
+```text
+✨ जब भगवान मिल जाएँ तो बाकी सब अपने आप मिल जाता है — अद्भुत दृष्टांत
+
+राजा ने घोषणा की कि जिस वस्तु पर हाथ रखोगे वह तुम्हारी होगी — सब सोने-चाँदी पर दौड़े, पर एक बुद्धिमान व्यक्ति ने सीधे राजा पर हाथ रख दिया! इसी प्रकार केवल भगवान से प्रेम करने पर सब कुछ स्वतः मिल जाता है।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 4)
