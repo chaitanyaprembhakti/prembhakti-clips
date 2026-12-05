@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 425.8 MB
+- **Total Size:** 305.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (3.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -41,7 +41,7 @@
 
 ### 03 - मृगतृष्णा और अंधकूप संसार - विषय भोग सुख नहीं, रोग और दुख का कारण हैं
 
-- **Video:** [03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4 (228.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4)
+- **Video:** [03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4 (108.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.mp4)
 - **Description File:** [03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain.txt)
 
 ```text
