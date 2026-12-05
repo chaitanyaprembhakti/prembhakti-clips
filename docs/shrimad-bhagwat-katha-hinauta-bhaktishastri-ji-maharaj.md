@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 27 (13 `.mp4` clips, 13 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 521.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (12.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 577.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (13.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -208,6 +208,21 @@
 ✨ पानी में दिखता हार और चील का घोंसला — महाराज श्री की अद्भुत कथा!
 
 तालाब में केवल हीरे के हार का प्रतिबिंब था, हाथ डालने पर सबको कीचड़ ही मिला; असली हार ऊपर पेड़ पर था। ऐसे ही असली सुख संसार में नहीं, भगवान के चरणों में है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 14 - सत्संग बनाम कुसंग — भगवान कपिल देवहुति संवाद ('दुष्ट संग से नरक भला')
+
+- **Video:** [14-satsang-banaam-kusang-bhagavaan-kapil-devahuti-sanvaad-dusht-sang-se-narak-bhalaa.mp4 (55.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/14-satsang-banaam-kusang-bhagavaan-kapil-devahuti-sanvaad-dusht-sang-se-narak-bhalaa.mp4)
+- **Description File:** [14-satsang-banaam-kusang-bhagavaan-kapil-devahuti-sanvaad-dusht-sang-se-narak-bhalaa.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/14-satsang-banaam-kusang-bhagavaan-kapil-devahuti-sanvaad-dusht-sang-se-narak-bhalaa.txt)
+
+```text
+✨ जैसा संग वैसा रंग — भगवान कपिल देव का देवहुति माता को उपदेश!
+
+'तजो रे मन हरि विमुखन को संग' — संतों का संग भक्ति, श्रद्धा और प्रेम जगाता है, जबकि कुसंग भजन में भंग डालता है। लाल-हरे चश्मे के दृष्टांत से समझिए दृष्टि का रहस्य।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
