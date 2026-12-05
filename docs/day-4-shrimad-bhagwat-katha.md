@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 842.4 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (8.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 17 (8 `.mp4` clips, 8 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 918.1 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (9.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -109,6 +109,20 @@
 
 जब रामदास काठिया बाबा ने चूल्हे की लकड़ी से शिष्य गरीबदास की पिटाई की और भूखा रखा, तब गरीबदास हँसिया गले पर रखकर बोले — "गला काट दोगे तब भी चरण नहीं छोडूंगा!" गुरु का बाहरी शासन शिष्य के कल्याण के लिए ही होता है।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 08 - सब गुरु बनना चाहते हैं पर शिष्य कोई नहीं - आलसी शिष्य हरिदास की हास्य कथा
+
+- **Video:** [08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa.mp4 (75.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa.mp4)
+- **Description File:** [08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa.txt)
+
+```text
+✨ सब गुरु बनना चाहते हैं पर शिष्य कोई नहीं — आलसी शिष्य हरिदास की हास्य कथा
+
+सेवा में सिरदर्द और बीमारी के बहाने बनाने वाला आलसी शिष्य प्रसाद के समय तुरंत दौड़ पड़ा — "सुबह से दो आज्ञा तो टालीं, अब तीसरी कैसे टाल दूँ!" सुनिए वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज की हास्य व शिक्षाप्रद शैली।
 
 श्रीमद् भागवत कथा (दिवस 4)
 🌐 chaitanyaprembhakti.org
