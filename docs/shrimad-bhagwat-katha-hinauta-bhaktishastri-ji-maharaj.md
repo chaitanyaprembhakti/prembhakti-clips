@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 617.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (14.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 655.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (15.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -238,6 +238,21 @@
 ✨ असली संत और भगवान के सच्चे भक्त की पहचान कैसे करें?
 
 'तितिक्षवः कारुणिकाः सुहृदः सर्वदेहिनाम्, अजातशत्रवः शान्ताः साधवः साधुभूषणाः' — सहनशीलता, करुणा, सबका हित और अजातशत्रु होना ही सच्चे साधु का आभूषण है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 16 - 'पर उपदेश कुशल बहुतेरे' — हम किसी के कल्याण के ठेकेदार नहीं! आचरण ही असली भाषण
+
+- **Video:** [16-par-upadesh-kushal-bahutere-ham-kisee-ke-kalyaan-ke-thekedaar-naheen-aacharan-hee-asalee-bhaashan.mp4 (37.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/16-par-upadesh-kushal-bahutere-ham-kisee-ke-kalyaan-ke-thekedaar-naheen-aacharan-hee-asalee-bhaashan.mp4)
+- **Description File:** [16-par-upadesh-kushal-bahutere-ham-kisee-ke-kalyaan-ke-thekedaar-naheen-aacharan-hee-asalee-bhaashan.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/16-par-upadesh-kushal-bahutere-ham-kisee-ke-kalyaan-ke-thekedaar-naheen-aacharan-hee-asalee-bhaashan.txt)
+
+```text
+✨ 'हम किसी के कल्याण के ठेकेदार नहीं!' — श्री श्रील गुरुदेव जी की अद्भुत विनम्रता
+
+केवल मंच से बोलना या भाषण देना पर्याप्त नहीं; 'पर उपदेश कुशल बहुतेरे' — जो सुना है उस पर स्वयं आचरण करना ही सच्चा प्रवचन और साधना है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
