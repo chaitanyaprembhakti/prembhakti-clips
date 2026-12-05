@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 577.3 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (13.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 617.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (14.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -223,6 +223,21 @@
 ✨ जैसा संग वैसा रंग — भगवान कपिल देव का देवहुति माता को उपदेश!
 
 'तजो रे मन हरि विमुखन को संग' — संतों का संग भक्ति, श्रद्धा और प्रेम जगाता है, जबकि कुसंग भजन में भंग डालता है। लाल-हरे चश्मे के दृष्टांत से समझिए दृष्टि का रहस्य।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 15 - असली संत-भक्त के 5 लक्षण क्या हैं ('तितिक्षवः कारुणिकाः...')
+
+- **Video:** [15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah.mp4 (40.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah.mp4)
+- **Description File:** [15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah.txt)
+
+```text
+✨ असली संत और भगवान के सच्चे भक्त की पहचान कैसे करें?
+
+'तितिक्षवः कारुणिकाः सुहृदः सर्वदेहिनाम्, अजातशत्रवः शान्ताः साधवः साधुभूषणाः' — सहनशीलता, करुणा, सबका हित और अजातशत्रु होना ही सच्चे साधु का आभूषण है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
