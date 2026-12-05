@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 17 (8 `.mp4` clips, 8 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 918.1 MB
+- **Total Size:** 731.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (9.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -101,7 +101,7 @@
 
 ### 07 - संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा
 
-- **Video:** [07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4 (294.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4)
+- **Video:** [07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4 (108.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4)
 - **Description File:** [07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.txt)
 
 ```text
