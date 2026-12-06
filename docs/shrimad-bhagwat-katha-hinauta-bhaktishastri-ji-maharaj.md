@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 49 (24 `.mp4` clips, 24 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1089.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (24.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 51 (25 `.mp4` clips, 25 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1158.2 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (25.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -373,6 +373,21 @@
 ✨ मंगल आरती में गाई जाने वाली चतुःश्लोकी स्तुति — एक असुर (वृत्रासुर) की भक्ति!
 
 न स्वर्ग, न ब्रह्मपद, न साम्राज्य — वृत्रासुर केवल प्रभु के दासों का दास बनने और विरह में भगवान को पुकारने की याचना करते हैं। श्री श्रील गुरुदेव जी की मार्मिक व्याख्या।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 25 - कुत्ता-बिल्ली भी बनूँ तो आपके भक्त के घर जन्म हो! ('ममोत्तमश्लोकजनेषु सख्यम्')
+
+- **Video:** [25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam.mp4 (68.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam.mp4)
+- **Description File:** [25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam.txt)
+
+```text
+✨ 'संसार में चाहे कोई योनि मिले, बस आपके प्रेमी भक्तों का संग मिले!' — वृत्रासुर का चौथा श्लोक
+
+गोस्वामी तुलसीदास जी के 'कमठ अंड की नाईं' (कछुआ जैसे दूर से अपने अंडों को सेकता है) सुंदर उदाहरण से जानिए प्रभु की अहेतुकी कृपा का रहस्य।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
