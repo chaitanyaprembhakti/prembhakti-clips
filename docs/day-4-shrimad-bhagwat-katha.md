@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 949.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (11.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1223.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (12.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -152,6 +152,21 @@
 ✨ धन्य गृहस्थ आश्रम कब है? — ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक व्यंग्य
 
 केवल खाना, सोना और संतान बढ़ाना तो पशु भी करते हैं — मनुष्य में बस सींग और पूँछ नहीं दिखती, बाकी 'मुझे पूछा नहीं' वाली पूँछ तो सबके लगी है! जानिए सच्चे और धन्य गृहस्थ आश्रम के लक्षण।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 12 - भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा
+
+- **Video:** [12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4 (274.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4)
+- **Description File:** [12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.txt)
+
+```text
+✨ भगवान हम पर प्रसन्न हैं कैसे जानें? — ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा
+
+सेवक ने सेठजी के दिए ₹100 में से ₹98 भूखे संत महात्माओं को भोजन कराने में खर्च किए और ₹2 जगन्नाथ मंदिर में चढ़ाए — रात्रि में स्वयं ठाकुर जी ने सेठजी को स्वप्न में कहा "मुझे तुम्हारे ₹98 प्राप्त हो गए!" वैष्णव सेवा भगवान की सेवा से भी बड़ी है।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 4)
