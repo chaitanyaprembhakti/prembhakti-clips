@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1657.8 MB
+- **Total Size:** 1372.9 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (16.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -204,7 +204,7 @@
 
 ### 16 - राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन
 
-- **Video:** [16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.mp4 (393.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.mp4)
+- **Video:** [16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.mp4 (108.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.mp4)
 - **Description File:** [16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.txt)
 
 ```text
