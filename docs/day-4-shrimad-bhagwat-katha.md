@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 2027.3 MB
+- **Total Size:** 1952.7 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (17.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -160,7 +160,7 @@
 
 ### 11 - भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन
 
-- **Video:** [11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.mp4 (654.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.mp4)
+- **Video:** [11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.mp4 (579.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.mp4)
 - **Description File:** [11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.txt)
 
 ```text
