@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1868.7 MB
+- **Total Size:** 1587.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (17.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -233,7 +233,7 @@
 
 ### 17 - दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)
 
-- **Video:** [17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4 (388.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4)
+- **Video:** [17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4 (107.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4)
 - **Description File:** [17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.txt)
 
 ```text
