@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 39 (19 `.mp4` clips, 19 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 846.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (19.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 41 (20 `.mp4` clips, 20 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 905.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (20.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -298,6 +298,21 @@
 ✨ '25 साल के नहीं हुए — आपकी उम्र से 25 साल माइनस हो गए!' जन्मदिन का असली यथार्थ
 
 365 दिन और रात सफ़ेद-काले सैनिकों की तरह कच्चे घड़े से पानी समान हमारी आयु हर क्षण घटा रहे हैं, फिर भी हम जश्न मनाते हैं — समय रहते भगवद्भजन करें।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 20 - मीराबाई का अजर-अमर सुहाग 'ऐसे पति को क्या वरूँ जो जन्मे-मर जाए!'
+
+- **Video:** [20-meeraabaaee-kaa-ajar-amar-suhaag-aise-pati-ko-kyaa-varoon-jo-janme-mar-jaae.mp4 (59.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/20-meeraabaaee-kaa-ajar-amar-suhaag-aise-pati-ko-kyaa-varoon-jo-janme-mar-jaae.mp4)
+- **Description File:** [20-meeraabaaee-kaa-ajar-amar-suhaag-aise-pati-ko-kyaa-varoon-jo-janme-mar-jaae.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/20-meeraabaaee-kaa-ajar-amar-suhaag-aise-pati-ko-kyaa-varoon-jo-janme-mar-jaae.txt)
+
+```text
+✨ 'ऐसे वर को क्या वरूँ जो जन्मे-मर जाए?' — मीराबाई की अद्वितीय निष्ठा
+
+बचपन से श्री गिरधर गोपाल को पति मानने वाली मीराबाई ने कुलदेवी पूजन की धमकी पर उत्तर दिया कि नित्य-अविनाशी श्रीकृष्ण से जुड़ा सुहाग कभी विधवा नहीं होता।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
