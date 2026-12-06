@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 37 (18 `.mp4` clips, 18 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 805.7 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (18.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 39 (19 `.mp4` clips, 19 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 846.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (19.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -283,6 +283,21 @@
 ✨ पैसा 'ही' चाहिए और पैसा 'भी' चाहिए — जीवन जीने का दृष्टिकोण क्या हो?
 
 'कामी पश्यति कामिनीमयम्...' — एक ही दुनिया में लोभी जेब देखता है और भक्त सियाराम को! जानिए विषय-भोग के छलावे और भगवन्नाम-कथा के नित्य नूतन रस का अंतर।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 19 - बर्थडे और स्वर्ण जयंती मनाते हैं — पर क्या सच में उम्र घट नहीं रही ('Happy Birthday to You
+
+- **Video:** [19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you.mp4 (40.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you.mp4)
+- **Description File:** [19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you.txt)
+
+```text
+✨ '25 साल के नहीं हुए — आपकी उम्र से 25 साल माइनस हो गए!' जन्मदिन का असली यथार्थ
+
+365 दिन और रात सफ़ेद-काले सैनिकों की तरह कच्चे घड़े से पानी समान हमारी आयु हर क्षण घटा रहे हैं, फिर भी हम जश्न मनाते हैं — समय रहते भगवद्भजन करें।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
