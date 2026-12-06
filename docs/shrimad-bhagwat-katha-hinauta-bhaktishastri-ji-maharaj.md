@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 43 (21 `.mp4` clips, 21 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 964.1 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (21.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 45 (22 `.mp4` clips, 22 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 985.8 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (22.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -313,6 +313,21 @@
 ✨ 'ऐसे वर को क्या वरूँ जो जन्मे-मर जाए?' — मीराबाई की अद्वितीय निष्ठा
 
 बचपन से श्री गिरधर गोपाल को पति मानने वाली मीराबाई ने कुलदेवी पूजन की धमकी पर उत्तर दिया कि नित्य-अविनाशी श्रीकृष्ण से जुड़ा सुहाग कभी विधवा नहीं होता।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 21 - जिंदा गुरु बने हैं भगवान और भर रहे हैं जेल — धर्म पाखंड नहीं, हम पाखंडी हैं!
+
+- **Video:** [21-jindaa-guru-bane-hain-bhagavaan-aur-bhar-rahe-hain-jel-dharm-paakhand-naheen-ham-paakhandee-hain.mp4 (21.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/21-jindaa-guru-bane-hain-bhagavaan-aur-bhar-rahe-hain-jel-dharm-paakhand-naheen-ham-paakhandee-hain.mp4)
+- **Description File:** [21-jindaa-guru-bane-hain-bhagavaan-aur-bhar-rahe-hain-jel-dharm-paakhand-naheen-ham-paakhandee-hain.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/21-jindaa-guru-bane-hain-bhagavaan-aur-bhar-rahe-hain-jel-dharm-paakhand-naheen-ham-paakhandee-hain.txt)
+
+```text
+✨ 'धर्म पाखंड नहीं है, हम पाखंडी हैं जो धर्म का दुरुपयोग करते हैं!'
+
+स्वयं को भगवान बताने वाले ढोंगी गुरुओं पर निर्भीक प्रहार करते हुए श्री श्रील गुरुदेव जी बताते हैं कि सच्चा धर्म ही घर में शांति, सुख और आनंद देता है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
