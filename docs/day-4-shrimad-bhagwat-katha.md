@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1372.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (16.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 2027.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (17.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -153,6 +153,20 @@
 
 केवल खाना, सोना और संतान बढ़ाना तो पशु भी करते हैं — मनुष्य में बस सींग और पूँछ नहीं दिखती, बाकी 'मुझे पूछा नहीं' वाली पूँछ तो सबके लगी है! जानिए सच्चे और धन्य गृहस्थ आश्रम के लक्षण।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 11 - भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन
+
+- **Video:** [11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.mp4 (654.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.mp4)
+- **Description File:** [11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan.txt)
+
+```text
+✨ भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन
+
+गुरु व संतों के संग की महिमा — "हरि रूठे गुरु ठौर है, गुरु रूठे नहीं ठौर! संतन के संग लाग रे तेरी अच्छी बनेगी..." दिव्य भजन एवं हरे कृष्ण महामंत्र संकीर्तन में सम्मिलित हों।
 
 श्रीमद् भागवत कथा (दिवस 4)
 🌐 chaitanyaprembhakti.org
