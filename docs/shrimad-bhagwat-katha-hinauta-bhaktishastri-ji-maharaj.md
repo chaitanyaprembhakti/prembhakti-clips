@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 47 (23 `.mp4` clips, 23 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1023.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (23.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 49 (24 `.mp4` clips, 24 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1089.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (24.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -358,6 +358,21 @@
 ✨ 'यदि वे स्वयं भगवान हैं तो मेरा सौभाग्य है!' — राजा बलि का शुक्राचार्य को अद्भुत उत्तर
 
 गुरु आदरणीय हैं, पर जब गुरु भगवान की सेवा व शरणागति से रोकें तो भक्त प्रह्लाद-वंशज राजा बलि ने अपने प्राण-संकट की चिंता किए बिना भगवान वामन को सर्वस्व अर्पित कर दिया।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 24 - मंगल आरती के 4 श्लोक किसके हैं वृत्रासुर की अद्भुत प्रार्थना ('न नाकपृष्ठं न च पारमेष्ठ्यम
+
+- **Video:** [24-mangal-aaratee-ke-4-shlok-kisake-hain-vritraasur-kee-adbhut-praarthanaa-n-naakaprishthan-n-ch-paarameshthyam.mp4 (65.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/24-mangal-aaratee-ke-4-shlok-kisake-hain-vritraasur-kee-adbhut-praarthanaa-n-naakaprishthan-n-ch-paarameshthyam.mp4)
+- **Description File:** [24-mangal-aaratee-ke-4-shlok-kisake-hain-vritraasur-kee-adbhut-praarthanaa-n-naakaprishthan-n-ch-paarameshthyam.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/24-mangal-aaratee-ke-4-shlok-kisake-hain-vritraasur-kee-adbhut-praarthanaa-n-naakaprishthan-n-ch-paarameshthyam.txt)
+
+```text
+✨ मंगल आरती में गाई जाने वाली चतुःश्लोकी स्तुति — एक असुर (वृत्रासुर) की भक्ति!
+
+न स्वर्ग, न ब्रह्मपद, न साम्राज्य — वृत्रासुर केवल प्रभु के दासों का दास बनने और विरह में भगवान को पुकारने की याचना करते हैं। श्री श्रील गुरुदेव जी की मार्मिक व्याख्या।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
