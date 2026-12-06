@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 623.4 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (9.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1219.2 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (11.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -99,6 +99,21 @@
 🌐 chaitanyaprembhakti.org
 ```
 
+### 07 - संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा
+
+- **Video:** [07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4 (293.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.mp4)
+- **Description File:** [07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa.txt)
+
+```text
+✨ संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा
+
+जब रामदास काठिया बाबा ने चूल्हे की लकड़ी से शिष्य गरीबदास की पिटाई की और भूखा रखा, तब गरीबदास हँसिया गले पर रखकर बोले — "गला काट दोगे तब भी चरण नहीं छोडूंगा!" गुरु का बाहरी शासन शिष्य के कल्याण के लिए ही होता है।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
 ### 08 - सब गुरु बनना चाहते हैं पर शिष्य कोई नहीं - आलसी शिष्य हरिदास की हास्य कथा
 
 - **Video:** [08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa.mp4 (75.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa.mp4)
@@ -108,6 +123,36 @@
 ✨ सब गुरु बनना चाहते हैं पर शिष्य कोई नहीं — आलसी शिष्य हरिदास की हास्य कथा
 
 सेवा में सिरदर्द और बीमारी के बहाने बनाने वाला आलसी शिष्य प्रसाद के समय तुरंत दौड़ पड़ा — "सुबह से दो आज्ञा तो टालीं, अब तीसरी कैसे टाल दूँ!" सुनिए वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज की हास्य व शिक्षाप्रद शैली।
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 09 - दत्तात्रेय मुनि के दो गुरु - अजगर और मधुमक्खी से वैराग्य व संतोष की सीख
+
+- **Video:** [09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4 (159.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4)
+- **Description File:** [09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.txt)
+
+```text
+✨ दत्तात्रेय मुनि के दो गुरु — अजगर और मधुमक्खी से वैराग्य व संतोष की सीख
+
+प्रह्लाद जी ने पूछा — आप कुछ काम न करके भी इतने हृष्ट-पुष्ट कैसे हैं? दत्तात्रेय जी बोले: मधुमक्खी की तरह धन जोड़ो तो कोई और भोगता है, और अजगर की तरह प्रारब्ध में संतुष्ट रहो तो मन शांत रहता है! "जाहि विधि राखे राम ताहि विधि रहिए।"
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 10 - धन्य गृहस्थ आश्रम कब है - ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक
+
+- **Video:** [10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4 (142.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4)
+- **Description File:** [10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.txt)
+
+```text
+✨ धन्य गृहस्थ आश्रम कब है? — ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक व्यंग्य
+
+केवल खाना, सोना और संतान बढ़ाना तो पशु भी करते हैं — मनुष्य में बस सींग और पूँछ नहीं दिखती, बाकी 'मुझे पूछा नहीं' वाली पूँछ तो सबके लगी है! जानिए सच्चे और धन्य गृहस्थ आश्रम के लक्षण।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 4)
 🌐 chaitanyaprembhakti.org

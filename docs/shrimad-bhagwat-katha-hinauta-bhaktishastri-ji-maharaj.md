@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 655.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (15.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 35 (17 `.mp4` clips, 17 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 733.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (17.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -253,6 +253,21 @@
 ✨ 'हम किसी के कल्याण के ठेकेदार नहीं!' — श्री श्रील गुरुदेव जी की अद्भुत विनम्रता
 
 केवल मंच से बोलना या भाषण देना पर्याप्त नहीं; 'पर उपदेश कुशल बहुतेरे' — जो सुना है उस पर स्वयं आचरण करना ही सच्चा प्रवचन और साधना है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 17 - भगवान की कृपा सब पर बराबर बरसती है — पर उल्टे रखे घड़े में पानी कैसे भरे
+
+- **Video:** [17-bhagavaan-kee-kripaa-sab-par-baraabar-barasatee-hai-par-ulte-rakhe-ghare-men-paanee-kaise-bhare.mp4 (78.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/17-bhagavaan-kee-kripaa-sab-par-baraabar-barasatee-hai-par-ulte-rakhe-ghare-men-paanee-kaise-bhare.mp4)
+- **Description File:** [17-bhagavaan-kee-kripaa-sab-par-baraabar-barasatee-hai-par-ulte-rakhe-ghare-men-paanee-kaise-bhare.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/17-bhagavaan-kee-kripaa-sab-par-baraabar-barasatee-hai-par-ulte-rakhe-ghare-men-paanee-kaise-bhare.txt)
+
+```text
+✨ 'भगवान डिक्टेटर नहीं हैं — वरना हम सब रिमोट हो जाएँगे!' उल्टे घड़े का दृष्टांत
+
+वर्षा सब पर समान होती है, पर बर्तन उल्टा हो तो एक बूँद नहीं भरती। परमात्मा की कृपा सदा बरस रही है और उन्होंने जीव को स्वतंत्र विवेक दिया है ताकि वह प्रेम से उनकी ओर मुड़े।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
