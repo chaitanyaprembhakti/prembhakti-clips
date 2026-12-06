@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 6 (1 per folder)
-- **Total Assets Hosted:** 230 files (112 `.mp4` clips, 118 `.txt` files, 6887.6 MB total)
+- **Total Assets Hosted:** 232 files (113 `.mp4` clips, 119 `.txt` files, 7877.2 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -19,7 +19,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 15 files | 351.3 MB |
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
-| [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 16 clips | 33 files | 1587.8 MB |
+| [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 17 clips | 35 files | 2577.5 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 25 clips | 51 files | 1158.2 MB |
 
 ---
@@ -145,9 +145,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 4 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) (33 files, 1587.8 MB)
+- **Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) (35 files, 2577.5 MB)
 - **Detailed Descriptions:** [docs/day-4-shrimad-bhagwat-katha.md](docs/day-4-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (17.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (18.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -165,6 +165,7 @@ Direct download links to every video and description file in each GitHub Release
 | 12 | [भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4) | [MP4 (108.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.txt) |
 | 13 | [भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4) | [MP4 (97.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.txt) |
 | 14 | [क्या गुरु या स्वजन भी त्याज्य हो सकते हैं - मीराबाई का तुलसीदास जी को](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4) | [MP4 (108.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.txt) |
+| 15 | [वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa.mp4) | [MP4 (989.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa.txt) |
 | 16 | [राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.mp4) | [MP4 (108.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen.txt) |
 | 17 | [दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4) | [MP4 (107.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.txt) |
 

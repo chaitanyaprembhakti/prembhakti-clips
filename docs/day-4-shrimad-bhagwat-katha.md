@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1587.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (17.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 35 (17 `.mp4` clips, 17 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 2577.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (18.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -213,6 +213,18 @@
 जो गुरु या परिजन भगवान की भक्ति में बाधा बने, उसका क्या करना चाहिए? प्रह्लाद, विभीषण, भरत, बलि और मीराबाई-तुलसीदास जी के अमर पत्र-संवाद द्वारा वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज का अद्भुत मार्गदर्शन।
 
 श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 15 - वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला
+
+- **Video:** [15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa.mp4 (989.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa.mp4)
+- **Description File:** [15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa.txt)
+
+```text
+✨ वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला संकीर्तन
+
+ताहि अहीर की छोहरियाँ छछिया भर छाछ पे नाच नचावें! वामन भगवान के प्राकट्य उत्सव पर भावपूर्ण संकीर्तन — गजेंद्र, द्रौपदी, नरसी भगत, प्रह्लाद, मीरा व श्री चैतन्य महाप्रभु की भक्त-वत्सल लीला। जय श्रीमद् भागवत कथा (दिवस 4)
 🌐 chaitanyaprembhakti.org
 ```
 
