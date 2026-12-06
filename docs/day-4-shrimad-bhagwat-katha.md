@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 27 (13 `.mp4` clips, 13 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1642.5 MB
+- **Total Size:** 1264.9 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (15.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -160,7 +160,7 @@
 
 ### 12 - भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा
 
-- **Video:** [12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4 (274.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4)
+- **Video:** [12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4 (108.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4)
 - **Description File:** [12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.txt)
 
 ```text
@@ -175,7 +175,7 @@
 
 ### 13 - भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत
 
-- **Video:** [13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4 (172.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4)
+- **Video:** [13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4 (97.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4)
 - **Description File:** [13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.txt)
 
 ```text
@@ -190,7 +190,7 @@
 
 ### 14 - क्या गुरु या स्वजन भी त्याज्य हो सकते हैं - मीराबाई का तुलसीदास जी को
 
-- **Video:** [14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4 (246.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4)
+- **Video:** [14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4 (108.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4)
 - **Description File:** [14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.txt)
 
 ```text

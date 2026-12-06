@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 45 (22 `.mp4` clips, 22 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 985.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (22.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 47 (23 `.mp4` clips, 23 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1023.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (23.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -343,6 +343,21 @@
 ✨ 'जाके प्रिय न राम वैदेही, तजिये ताहि कोटि बैरी सम' — तुलसीदास जी का मीराबाई को ऐतिहासिक उत्तर
 
 प्रह्लाद ने पिता, विभीषण ने भाई और भरत जी ने माता कैकेयी का विरोध भी केवल भगवद्भक्ति के लिए अस्वीकार किया।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 23 - बलि ने गुरु शुक्राचार्य की बात क्यों न मानी भगवान वामन का प्रसंग
+
+- **Video:** [23-bali-ne-guru-shukraachaary-kee-baat-kyon-n-maanee-bhagavaan-vaaman-kaa-prasang.mp4 (37.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/23-bali-ne-guru-shukraachaary-kee-baat-kyon-n-maanee-bhagavaan-vaaman-kaa-prasang.mp4)
+- **Description File:** [23-bali-ne-guru-shukraachaary-kee-baat-kyon-n-maanee-bhagavaan-vaaman-kaa-prasang.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/23-bali-ne-guru-shukraachaary-kee-baat-kyon-n-maanee-bhagavaan-vaaman-kaa-prasang.txt)
+
+```text
+✨ 'यदि वे स्वयं भगवान हैं तो मेरा सौभाग्य है!' — राजा बलि का शुक्राचार्य को अद्भुत उत्तर
+
+गुरु आदरणीय हैं, पर जब गुरु भगवान की सेवा व शरणागति से रोकें तो भक्त प्रह्लाद-वंशज राजा बलि ने अपने प्राण-संकट की चिंता किए बिना भगवान वामन को सर्वस्व अर्पित कर दिया।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
