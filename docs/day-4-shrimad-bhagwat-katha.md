@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1480.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (17.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1868.7 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (17.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -226,6 +226,20 @@
 
 "मैं अपने भक्त के अपराध को क्षमा करने में समर्थ नहीं हूँ — अम्बरीष की शरण में जाओ!" एकादशी व्रत-पारण की महिमा, सुदर्शन चक्र का प्रसंग और चक्रवर्ती सम्राट अम्बरीष जी की अद्भुत क्षमाशीलता।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 17 - दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)
+
+- **Video:** [17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4 (388.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.mp4)
+- **Description File:** [17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4.txt)
+
+```text
+✨ दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)
+
+"गोविंद हरे गोपाल हरे, जय जय प्रभु दीनदयाल हरे — आरती अति पावन पुराण की!" श्रीमद् भागवत कथा चतुर्थ दिवस की मंगलमय महाआरती व श्री हरिनाम संकीर्तन का दर्शन एवं पुण्य लाभ प्राप्त करें।
 
 श्रीमद् भागवत कथा (दिवस 4)
 🌐 chaitanyaprembhakti.org
