@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 989.8 MB
+- **Total Size:** 949.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (11.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -145,7 +145,7 @@
 
 ### 10 - धन्य गृहस्थ आश्रम कब है - ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक
 
-- **Video:** [10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4 (142.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4)
+- **Video:** [10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4 (102.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4)
 - **Description File:** [10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.txt)
 
 ```text

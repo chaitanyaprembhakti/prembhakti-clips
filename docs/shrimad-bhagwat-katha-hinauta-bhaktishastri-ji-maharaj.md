@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 35 (17 `.mp4` clips, 17 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 733.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (17.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 37 (18 `.mp4` clips, 18 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 805.7 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (18.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -268,6 +268,21 @@
 ✨ 'भगवान डिक्टेटर नहीं हैं — वरना हम सब रिमोट हो जाएँगे!' उल्टे घड़े का दृष्टांत
 
 वर्षा सब पर समान होती है, पर बर्तन उल्टा हो तो एक बूँद नहीं भरती। परमात्मा की कृपा सदा बरस रही है और उन्होंने जीव को स्वतंत्र विवेक दिया है ताकि वह प्रेम से उनकी ओर मुड़े।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 18 - जीने के लिए खाना vs खाने के लिए जीना — संसार का नशा बनाम भगवान की कथा
+
+- **Video:** [18-jeene-ke-lie-khaanaa-vs-khaane-ke-lie-jeenaa-sansaar-kaa-nashaa-banaam-bhagavaan-kee-kathaa.mp4 (72.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/18-jeene-ke-lie-khaanaa-vs-khaane-ke-lie-jeenaa-sansaar-kaa-nashaa-banaam-bhagavaan-kee-kathaa.mp4)
+- **Description File:** [18-jeene-ke-lie-khaanaa-vs-khaane-ke-lie-jeenaa-sansaar-kaa-nashaa-banaam-bhagavaan-kee-kathaa.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/18-jeene-ke-lie-khaanaa-vs-khaane-ke-lie-jeenaa-sansaar-kaa-nashaa-banaam-bhagavaan-kee-kathaa.txt)
+
+```text
+✨ पैसा 'ही' चाहिए और पैसा 'भी' चाहिए — जीवन जीने का दृष्टिकोण क्या हो?
+
+'कामी पश्यति कामिनीमयम्...' — एक ही दुनिया में लोभी जेब देखता है और भक्त सियाराम को! जानिए विषय-भोग के छलावे और भगवन्नाम-कथा के नित्य नूतन रस का अंतर।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
