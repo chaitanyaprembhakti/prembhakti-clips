@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1223.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (12.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 25 (12 `.mp4` clips, 12 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1396.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (13.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -167,6 +167,21 @@
 ✨ भगवान हम पर प्रसन्न हैं कैसे जानें? — ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा
 
 सेवक ने सेठजी के दिए ₹100 में से ₹98 भूखे संत महात्माओं को भोजन कराने में खर्च किए और ₹2 जगन्नाथ मंदिर में चढ़ाए — रात्रि में स्वयं ठाकुर जी ने सेठजी को स्वप्न में कहा "मुझे तुम्हारे ₹98 प्राप्त हो गए!" वैष्णव सेवा भगवान की सेवा से भी बड़ी है।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 13 - भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत
+
+- **Video:** [13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4 (172.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4)
+- **Description File:** [13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.txt)
+
+```text
+✨ भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत
+
+दुर्वासा जी की प्रसादी माला का अपमान करने से इंद्र श्रीहीन हो गए! मंदिर की प्रसादी माला व तुलसी कभी पैरों में न आए — साथ ही जानिए भगवान ने देवताओं को दैत्यों से साँप-चूहे जैसी नीतिपूर्ण संधि करने को क्यों कहा।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 4)

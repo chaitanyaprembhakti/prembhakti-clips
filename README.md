@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 6 (1 per folder)
-- **Total Assets Hosted:** 210 files (102 `.mp4` clips, 108 `.txt` files, 6271.4 MB total)
+- **Total Assets Hosted:** 212 files (103 `.mp4` clips, 109 `.txt` files, 6443.9 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -19,7 +19,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 1 - Shrimad Bhagwat Katha](docs/day-1-shrimad-bhagwat-katha.md) | [`day-1-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-1-shrimad-bhagwat-katha) | 7 clips | 15 files | 351.3 MB |
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
-| [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 11 clips | 23 files | 1223.9 MB |
+| [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 12 clips | 25 files | 1396.5 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 20 clips | 41 files | 905.9 MB |
 
 ---
@@ -145,9 +145,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 4 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) (23 files, 1223.9 MB)
+- **Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) (25 files, 1396.5 MB)
 - **Detailed Descriptions:** [docs/day-4-shrimad-bhagwat-katha.md](docs/day-4-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (12.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (13.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -162,6 +162,7 @@ Direct download links to every video and description file in each GitHub Release
 | 09 | [दत्तात्रेय मुनि के दो गुरु - अजगर और मधुमक्खी से वैराग्य व संतोष की सीख](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4) | [MP4 (115.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.txt) |
 | 10 | [धन्य गृहस्थ आश्रम कब है - ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4) | [MP4 (102.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek.txt) |
 | 12 | [भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4) | [MP4 (274.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa.txt) |
+| 13 | [भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4) | [MP4 (172.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant.txt) |
 
 ---
 
