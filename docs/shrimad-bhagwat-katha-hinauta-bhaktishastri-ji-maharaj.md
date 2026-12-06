@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 41 (20 `.mp4` clips, 20 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 905.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (20.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 43 (21 `.mp4` clips, 21 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 964.1 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (21.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -313,6 +313,21 @@
 ✨ 'ऐसे वर को क्या वरूँ जो जन्मे-मर जाए?' — मीराबाई की अद्वितीय निष्ठा
 
 बचपन से श्री गिरधर गोपाल को पति मानने वाली मीराबाई ने कुलदेवी पूजन की धमकी पर उत्तर दिया कि नित्य-अविनाशी श्रीकृष्ण से जुड़ा सुहाग कभी विधवा नहीं होता।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 22 - जाके प्रिय न राम वैदेही — प्रह्लाद, विभीषण और भरत जी का अनन्य त्याग
+
+- **Video:** [22-jaake-priy-n-raam-vaidehee-prahlaad-vibheeshan-aur-bharat-jee-kaa-anany-tyaag.mp4 (58.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/22-jaake-priy-n-raam-vaidehee-prahlaad-vibheeshan-aur-bharat-jee-kaa-anany-tyaag.mp4)
+- **Description File:** [22-jaake-priy-n-raam-vaidehee-prahlaad-vibheeshan-aur-bharat-jee-kaa-anany-tyaag.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/22-jaake-priy-n-raam-vaidehee-prahlaad-vibheeshan-aur-bharat-jee-kaa-anany-tyaag.txt)
+
+```text
+✨ 'जाके प्रिय न राम वैदेही, तजिये ताहि कोटि बैरी सम' — तुलसीदास जी का मीराबाई को ऐतिहासिक उत्तर
+
+प्रह्लाद ने पिता, विभीषण ने भाई और भरत जी ने माता कैकेयी का विरोध भी केवल भगवद्भक्ति के लिए अस्वीकार किया।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
