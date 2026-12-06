@@ -1,9 +1,9 @@
 # Day 4 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
-- **Total Files:** 25 (12 `.mp4` clips, 12 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1396.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (13.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 27 (13 `.mp4` clips, 13 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1642.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (15.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -183,6 +183,20 @@
 
 दुर्वासा जी की प्रसादी माला का अपमान करने से इंद्र श्रीहीन हो गए! मंदिर की प्रसादी माला व तुलसी कभी पैरों में न आए — साथ ही जानिए भगवान ने देवताओं को दैत्यों से साँप-चूहे जैसी नीतिपूर्ण संधि करने को क्यों कहा।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 4)
+🌐 chaitanyaprembhakti.org
+```
+
+### 14 - क्या गुरु या स्वजन भी त्याज्य हो सकते हैं - मीराबाई का तुलसीदास जी को
+
+- **Video:** [14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4 (246.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.mp4)
+- **Description File:** [14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko.txt)
+
+```text
+✨ क्या गुरु या स्वजन भी त्याज्य हो सकते हैं? — मीराबाई का तुलसीदास जी को ऐतिहासिक पत्र
+
+जो गुरु या परिजन भगवान की भक्ति में बाधा बने, उसका क्या करना चाहिए? प्रह्लाद, विभीषण, भरत, बलि और मीराबाई-तुलसीदास जी के अमर पत्र-संवाद द्वारा वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज का अद्भुत मार्गदर्शन।
 
 श्रीमद् भागवत कथा (दिवस 4)
 🌐 chaitanyaprembhakti.org
