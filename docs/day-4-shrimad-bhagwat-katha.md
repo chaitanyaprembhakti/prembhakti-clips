@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha)
 - **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1033.7 MB
+- **Total Size:** 989.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (11.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -130,7 +130,7 @@
 
 ### 09 - दत्तात्रेय मुनि के दो गुरु - अजगर और मधुमक्खी से वैराग्य व संतोष की सीख
 
-- **Video:** [09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4 (159.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4)
+- **Video:** [09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4 (115.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.mp4)
 - **Description File:** [09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh.txt)
 
 ```text
