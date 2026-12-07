@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 11 (5 `.mp4` clips, 5 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 376.2 MB
+- **Total Size:** 366.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (5.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -26,7 +26,7 @@
 
 ### 02 - उत्तम, मध्यम व अधम पुत्र और पूर्व जन्म का कर्ज़ा - संतान से जीवन भर का
 
-- **Video:** [02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4 (68.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4)
+- **Video:** [02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4 (59.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4)
 - **Description File:** [02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.txt)
 
 ```text
