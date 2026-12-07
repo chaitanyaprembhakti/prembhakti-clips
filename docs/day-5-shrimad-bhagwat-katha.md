@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 17 (8 `.mp4` clips, 8 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 740.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (9.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 878.8 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (10.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -123,6 +123,21 @@
 ✨ भगवान श्रीकृष्ण ने माखन चोरी क्यों की? आक्षेपों का शास्त्रीय और भावपूर्ण उत्तर
 
 जिन नंद बाबा के घर में 9 लाख गायें थीं, वहाँ मक्खन की क्या कमी थी? जानिए ठाकुर जी ने गोपियों के मनोरथ पूर्ण करने और हमारे 'जन्म-जन्मांतर के पापों की चोरी' करने के लिए यह अद्भुत माधुर्य लीला क्यों की!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 14 - दामोदर लीला - मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल
+
+- **Video:** [14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4 (138.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4)
+- **Description File:** [14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.txt)
+
+```text
+✨ दामोदर लीला — मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल का अंतर'
+
+ब्रज की सारी रस्सियाँ भी पूर्णब्रह्म को बाँधने में दो उंगल छोटी पड़ गईं — फिर जब मैया पसीने से चूर हुईं तो प्रभु स्वयं बँध गए! जानिए क्या हैं वे दो उंगल: एक उंगल जीव के साधन का बल, दूसरी उंगल भगवान की कृपा!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
