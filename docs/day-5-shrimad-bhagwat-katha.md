@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 11 (5 `.mp4` clips, 5 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 531.5 MB
+- **Total Size:** 493.2 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (5.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -56,7 +56,7 @@
 
 ### 04 - जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग - गुरु की क्रिया में संशय का
 
-- **Video:** [04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4 (239.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4)
+- **Video:** [04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4 (200.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4)
 - **Description File:** [04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.txt)
 
 ```text
