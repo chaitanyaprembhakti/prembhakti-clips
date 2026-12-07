@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 411.2 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (7.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 497.2 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (8.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -93,6 +93,21 @@
 ✨ कंस की कुटिल नीति और सनातन धर्म की जड़ — वेद, गौ, ब्राह्मण व संतों के अपमान का फल
 
 कंस ने अपने मंत्रियों से कहा कि विष्णु वहीं रहते हैं जहाँ वेद, गौ, ब्राह्मण, तपस्या और यज्ञ हैं — और श्री शुकदेव जी ने सावधान किया कि संतों के अनादर से मनुष्य का सर्वस्व कल्याण नष्ट हो जाता है!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 07 - सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद - नंद बाबा की 80 वर्ष की
+
+- **Video:** [07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee.mp4 (86.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee.mp4)
+- **Description File:** [07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee.txt)
+
+```text
+✨ सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद — नंद बाबा की 80 वर्ष की आयु की कथा
+
+यमुना तट पर ब्राह्मणों के मुख से अनायास निकला "पुत्रवान भव!" तो नंद बाबा हँसे — मेरी 80 वर्ष की आयु हो गई! तब ब्राह्मणों ने बताया कि जो आशीर्वाद बिना सोचे हृदय से निकलता है, वह स्वयं भगवान की प्रेरणा से फलीभूत होता है!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
