@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 497.2 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (8.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 17 (8 `.mp4` clips, 8 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 740.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (9.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -108,6 +108,21 @@
 ✨ सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद — नंद बाबा की 80 वर्ष की आयु की कथा
 
 यमुना तट पर ब्राह्मणों के मुख से अनायास निकला "पुत्रवान भव!" तो नंद बाबा हँसे — मेरी 80 वर्ष की आयु हो गई! तब ब्राह्मणों ने बताया कि जो आशीर्वाद बिना सोचे हृदय से निकलता है, वह स्वयं भगवान की प्रेरणा से फलीभूत होता है!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 13 - भगवान श्रीकृष्ण ने माखन चोरी क्यों की आक्षेपों का शास्त्रीय और भावपूर्ण
+
+- **Video:** [13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4 (242.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4)
+- **Description File:** [13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.txt)
+
+```text
+✨ भगवान श्रीकृष्ण ने माखन चोरी क्यों की? आक्षेपों का शास्त्रीय और भावपूर्ण उत्तर
+
+जिन नंद बाबा के घर में 9 लाख गायें थीं, वहाँ मक्खन की क्या कमी थी? जानिए ठाकुर जी ने गोपियों के मनोरथ पूर्ण करने और हमारे 'जन्म-जन्मांतर के पापों की चोरी' करने के लिए यह अद्भुत माधुर्य लीला क्यों की!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)

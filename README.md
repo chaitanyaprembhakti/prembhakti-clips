@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 7 (1 per folder)
-- **Total Assets Hosted:** 251 files (122 `.mp4` clips, 129 `.txt` files, 7586.7 MB total)
+- **Total Assets Hosted:** 253 files (123 `.mp4` clips, 130 `.txt` files, 7829.5 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -20,7 +20,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 17 clips | 35 files | 1694.1 MB |
-| [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 7 clips | 15 files | 497.2 MB |
+| [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 8 clips | 17 files | 740.0 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 27 clips | 55 files | 1253.9 MB |
 
 ---
@@ -174,9 +174,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 5 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) (15 files, 497.2 MB)
+- **Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) (17 files, 740.0 MB)
 - **Detailed Descriptions:** [docs/day-5-shrimad-bhagwat-katha.md](docs/day-5-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (8.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (9.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -187,6 +187,7 @@ Direct download links to every video and description file in each GitHub Release
 | 05 | [लोग कहते हैं नारद जी भिड़ाने वाले हैं - सत्य क्या है देवताओं का गूढ़ रहस्य](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy.mp4) | [MP4 (26.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy.txt) |
 | 06 | [कंस की कुटिल नीति और सनातन धर्म की जड़ - वेद, गौ, ब्राह्मण व संतों के अपमान का फल](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal.mp4) | [MP4 (44.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal.txt) |
 | 07 | [सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद - नंद बाबा की 80 वर्ष की](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee.mp4) | [MP4 (86.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee.txt) |
+| 13 | [भगवान श्रीकृष्ण ने माखन चोरी क्यों की आक्षेपों का शास्त्रीय और भावपूर्ण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4) | [MP4 (242.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.txt) |
 
 ---
 
