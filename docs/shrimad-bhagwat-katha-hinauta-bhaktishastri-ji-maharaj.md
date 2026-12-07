@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 53 (26 `.mp4` clips, 26 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1233.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (26.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 55 (27 `.mp4` clips, 27 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1253.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (27.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -403,6 +403,21 @@
 ✨ 'अगर चीनी बन गए तो मिठास कौन चखेगा?' — मोक्ष बनाम पंचम पुरुषार्थ भगवत्प्रेम
 
 विद्यार्थी पुस्तक में लीन होकर पुस्तक नहीं बनता — वैष्णव सिद्धांत से समझिए कि जीव मायाधीन अंश है और ब्रह्म में 'लीन' होने का सच्चा अर्थ तन्मय होकर भगवान की प्रेममयी सेवा पाना है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 27 - हम शरीर से प्रेम करते हैं या भीतर बैठे परमात्मा से (कड़वा सत्य)
+
+- **Video:** [27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty.mp4 (20.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty.mp4)
+- **Description File:** [27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty.txt)
+
+```text
+✨ 'शरीर से प्राण निकल जाए तो गले लगाकर रख लो पास में!' — असली प्रेम किससे होता है?
+
+संसार में हर संबंध केवल भीतर विराजमान आत्मा और परमात्मा के अंश के कारण ही प्रिय लगता है — इसलिए सारा प्रेम परमात्मा से जोड़िए।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
