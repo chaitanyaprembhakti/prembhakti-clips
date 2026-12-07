@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 51 (25 `.mp4` clips, 25 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1158.2 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (25.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 53 (26 `.mp4` clips, 26 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1233.8 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (26.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -388,6 +388,21 @@
 ✨ 'संसार में चाहे कोई योनि मिले, बस आपके प्रेमी भक्तों का संग मिले!' — वृत्रासुर का चौथा श्लोक
 
 गोस्वामी तुलसीदास जी के 'कमठ अंड की नाईं' (कछुआ जैसे दूर से अपने अंडों को सेकता है) सुंदर उदाहरण से जानिए प्रभु की अहेतुकी कृपा का रहस्य।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 26 - 'अहं ब्रह्मास्मि' और ब्रह्म में 'लीन' होने का असली अर्थ क्या है (चीनी बनाम मिठास)
+
+- **Video:** [26-ahan-brahmaasmi-aur-brahm-men-leen-hone-kaa-asalee-arth-kyaa-hai-cheenee-banaam-mithaas.mp4 (75.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/26-ahan-brahmaasmi-aur-brahm-men-leen-hone-kaa-asalee-arth-kyaa-hai-cheenee-banaam-mithaas.mp4)
+- **Description File:** [26-ahan-brahmaasmi-aur-brahm-men-leen-hone-kaa-asalee-arth-kyaa-hai-cheenee-banaam-mithaas.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/26-ahan-brahmaasmi-aur-brahm-men-leen-hone-kaa-asalee-arth-kyaa-hai-cheenee-banaam-mithaas.txt)
+
+```text
+✨ 'अगर चीनी बन गए तो मिठास कौन चखेगा?' — मोक्ष बनाम पंचम पुरुषार्थ भगवत्प्रेम
+
+विद्यार्थी पुस्तक में लीन होकर पुस्तक नहीं बनता — वैष्णव सिद्धांत से समझिए कि जीव मायाधीन अंश है और ब्रह्म में 'लीन' होने का सच्चा अर्थ तन्मय होकर भगवान की प्रेममयी सेवा पाना है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
