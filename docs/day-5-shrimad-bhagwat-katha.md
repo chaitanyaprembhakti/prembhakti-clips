@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 5 (2 `.mp4` clips, 2 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 208.3 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (2.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 264.8 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (3.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -33,6 +33,21 @@
 ✨ उत्तम, मध्यम व अधम पुत्र और पूर्व जन्म का कर्ज़ा — संतान से जीवन भर का हिसाब-किताब
 
 राजा ययाति के पुत्र पुरु ने पिता को अपनी जवानी दे दी! जानिए शास्त्रों के अनुसार उत्तम, मध्यम और अधम पुत्र कौन हैं, तथा पूर्व जन्म का कौन सा कर्ज़ चुकाने के लिए कोई संतान बन कर आता है।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 03 - भोग वासना कभी भोगने से नहीं मिटती - जैसे घी डालने से अग्नि और भड़कती है
+
+- **Video:** [03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai.mp4 (56.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai.mp4)
+- **Description File:** [03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai.txt)
+
+```text
+✨ भोग वासना कभी भोगने से नहीं मिटती — जैसे घी डालने से अग्नि और भड़कती है
+
+ययाति ने वर्षों तक विषय भोग भोगे, फिर वैराग्य होने पर कहा — "पृथ्वी का सारा धन-स्वर्ण भी कामनाओं को तृप्त नहीं कर सकता, जैसे आग में घी डालने से वह और भड़कती है, वैसे ही भोगों से तृष्णा बढ़ती है!"
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
