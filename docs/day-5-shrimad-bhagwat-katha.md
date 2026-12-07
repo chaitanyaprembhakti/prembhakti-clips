@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 9 (4 `.mp4` clips, 4 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 504.7 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (4.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 11 (5 `.mp4` clips, 5 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 531.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (5.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -63,6 +63,21 @@
 ✨ जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग — गुरु की क्रिया में संशय का परिणाम
 
 "हरि में संशय जो जन लावे, वह संशय गुरु मिटावे — पर गुरु में संशय हो गया तो भगवान भी नहीं मिटा सकते!" व्यास जी द्वारा शिष्य जैमिनी का अहंकार भंग करने और संत उड़िया बाबा जी की अद्भुत लीला का मर्म।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 05 - लोग कहते हैं नारद जी भिड़ाने वाले हैं - सत्य क्या है देवताओं का गूढ़ रहस्य
+
+- **Video:** [05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy.mp4 (26.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy.mp4)
+- **Description File:** [05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy.txt)
+
+```text
+✨ लोग कहते हैं नारद जी भिड़ाने वाले हैं — सत्य क्या है? देवताओं का गूढ़ रहस्य
+
+देवर्षि नारद जी ने कंस को उकसा कर देवकी जी के पुत्रों का वध क्यों करवाया? क्योंकि नारद जी किसी को लड़ाते नहीं, बल्कि हर परिस्थिति में भगवान के अवतरण और जीवों को हरि से जोड़ने की लीला रचते हैं!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
