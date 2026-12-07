@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 11 (5 `.mp4` clips, 5 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 366.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (5.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 411.2 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (7.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -78,6 +78,21 @@
 ✨ लोग कहते हैं नारद जी भिड़ाने वाले हैं — सत्य क्या है? देवताओं का गूढ़ रहस्य
 
 देवर्षि नारद जी ने कंस को उकसा कर देवकी जी के पुत्रों का वध क्यों करवाया? क्योंकि नारद जी किसी को लड़ाते नहीं, बल्कि हर परिस्थिति में भगवान के अवतरण और जीवों को हरि से जोड़ने की लीला रचते हैं!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 06 - कंस की कुटिल नीति और सनातन धर्म की जड़ - वेद, गौ, ब्राह्मण व संतों के अपमान का फल
+
+- **Video:** [06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal.mp4 (44.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal.mp4)
+- **Description File:** [06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal.txt)
+
+```text
+✨ कंस की कुटिल नीति और सनातन धर्म की जड़ — वेद, गौ, ब्राह्मण व संतों के अपमान का फल
+
+कंस ने अपने मंत्रियों से कहा कि विष्णु वहीं रहते हैं जहाँ वेद, गौ, ब्राह्मण, तपस्या और यज्ञ हैं — और श्री शुकदेव जी ने सावधान किया कि संतों के अनादर से मनुष्य का सर्वस्व कल्याण नष्ट हो जाता है!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
