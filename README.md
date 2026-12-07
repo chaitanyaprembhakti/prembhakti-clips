@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 7 (1 per folder)
-- **Total Assets Hosted:** 243 files (118 `.mp4` clips, 125 `.txt` files, 7355.1 MB total)
+- **Total Assets Hosted:** 245 files (119 `.mp4` clips, 126 `.txt` files, 7594.2 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -20,7 +20,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 17 clips | 35 files | 1694.1 MB |
-| [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 3 clips | 7 files | 265.5 MB |
+| [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 4 clips | 9 files | 504.7 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 27 clips | 55 files | 1253.9 MB |
 
 ---
@@ -174,15 +174,16 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 5 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) (7 files, 265.5 MB)
+- **Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) (9 files, 504.7 MB)
 - **Detailed Descriptions:** [docs/day-5-shrimad-bhagwat-katha.md](docs/day-5-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (3.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (4.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
 | 01 | [राजा निमि और महर्षि वशिष्ठ जी का परस्पर श्राप - पलक झपकना व 'विदेह' जनक कैसे](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-raajaa-nimi-aur-maharshi-vashishth-jee-kaa-paraspar-shraap-palak-jhapakanaa-v-videh-janak-kaise.mp4) | [MP4 (115.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-raajaa-nimi-aur-maharshi-vashishth-jee-kaa-paraspar-shraap-palak-jhapakanaa-v-videh-janak-kaise.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-raajaa-nimi-aur-maharshi-vashishth-jee-kaa-paraspar-shraap-palak-jhapakanaa-v-videh-janak-kaise.txt) |
 | 02 | [उत्तम, मध्यम व अधम पुत्र और पूर्व जन्म का कर्ज़ा - संतान से जीवन भर का](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4) | [MP4 (93.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.txt) |
 | 03 | [भोग वासना कभी भोगने से नहीं मिटती - जैसे घी डालने से अग्नि और भड़कती है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai.mp4) | [MP4 (56.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai.txt) |
+| 04 | [जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग - गुरु की क्रिया में संशय का](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4) | [MP4 (239.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.txt) |
 
 ---
 

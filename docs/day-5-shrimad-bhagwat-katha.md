@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 265.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (3.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 9 (4 `.mp4` clips, 4 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 504.7 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (4.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -48,6 +48,21 @@
 ✨ भोग वासना कभी भोगने से नहीं मिटती — जैसे घी डालने से अग्नि और भड़कती है
 
 ययाति ने वर्षों तक विषय भोग भोगे, फिर वैराग्य होने पर कहा — "पृथ्वी का सारा धन-स्वर्ण भी कामनाओं को तृप्त नहीं कर सकता, जैसे आग में घी डालने से वह और भड़कती है, वैसे ही भोगों से तृष्णा बढ़ती है!"
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 04 - जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग - गुरु की क्रिया में संशय का
+
+- **Video:** [04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4 (239.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.mp4)
+- **Description File:** [04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa.txt)
+
+```text
+✨ जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग — गुरु की क्रिया में संशय का परिणाम
+
+"हरि में संशय जो जन लावे, वह संशय गुरु मिटावे — पर गुरु में संशय हो गया तो भगवान भी नहीं मिटा सकते!" व्यास जी द्वारा शिष्य जैमिनी का अहंकार भंग करने और संत उड़िया बाबा जी की अद्भुत लीला का मर्म।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
