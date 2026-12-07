@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1005.4 MB
+- **Total Size:** 871.3 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (11.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -116,7 +116,7 @@
 
 ### 13 - भगवान श्रीकृष्ण ने माखन चोरी क्यों की आक्षेपों का शास्त्रीय और भावपूर्ण
 
-- **Video:** [13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4 (242.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4)
+- **Video:** [13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4 (108.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4)
 - **Description File:** [13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.txt)
 
 ```text
