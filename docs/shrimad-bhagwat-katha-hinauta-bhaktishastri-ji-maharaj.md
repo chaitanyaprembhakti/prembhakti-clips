@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 57 (28 `.mp4` clips, 28 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1293.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (28.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 59 (29 `.mp4` clips, 29 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1321.4 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (29.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -433,6 +433,21 @@
 ✨ भक्त के आधीन भगवान — 'निरपेक्षं मुनिं शांतं' (अम्बरीष और दुर्वासा प्रसंग)
 
 असली भक्त वही है जो बुराई करने वाले का भी भला ही चाहता है — भगवान स्वयं ऐसे भक्त के चरणों की धूल से पवित्र होने उसके पीछे चलते हैं।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 29 - रामराज्य तब आता है जब सबका एक ही उद्देश्य हो — भगवान!
+
+- **Video:** [29-raamaraajy-tab-aataa-hai-jab-sabakaa-ek-hee-uddeshy-ho-bhagavaan.mp4 (27.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-tab-aataa-hai-jab-sabakaa-ek-hee-uddeshy-ho-bhagavaan.mp4)
+- **Description File:** [29-raamaraajy-tab-aataa-hai-jab-sabakaa-ek-hee-uddeshy-ho-bhagavaan.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-tab-aataa-hai-jab-sabakaa-ek-hee-uddeshy-ho-bhagavaan.txt)
+
+```text
+✨ रामराज्य तब आता है जब सबका एक ही उद्देश्य हो — भगवान!
+
+जब उद्देश्य पैसा होता है तो एक लाख रुपये के लिए भी लड़ाई होती है और हर किसी के हिस्से कम पड़ता है; पर जब उद्देश्य भगवान हों, तो प्रेम और शांति स्वयं आ जाते हैं।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 

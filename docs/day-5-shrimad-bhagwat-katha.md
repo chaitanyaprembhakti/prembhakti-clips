@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 871.3 MB
+- **Total Size:** 782.6 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (11.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -131,7 +131,7 @@
 
 ### 14 - दामोदर लीला - मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल
 
-- **Video:** [14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4 (138.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4)
+- **Video:** [14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4 (92.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4)
 - **Description File:** [14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.txt)
 
 ```text
@@ -146,7 +146,7 @@
 
 ### 15 - वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके - भक्त मोक्ष
 
-- **Video:** [15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4 (126.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4)
+- **Video:** [15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4 (84.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4)
 - **Description File:** [15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.txt)
 
 ```text
