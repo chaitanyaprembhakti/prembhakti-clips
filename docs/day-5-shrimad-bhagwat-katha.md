@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 878.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (10.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1005.4 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (11.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -138,6 +138,21 @@
 ✨ दामोदर लीला — मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल का अंतर'
 
 ब्रज की सारी रस्सियाँ भी पूर्णब्रह्म को बाँधने में दो उंगल छोटी पड़ गईं — फिर जब मैया पसीने से चूर हुईं तो प्रभु स्वयं बँध गए! जानिए क्या हैं वे दो उंगल: एक उंगल जीव के साधन का बल, दूसरी उंगल भगवान की कृपा!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 15 - वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके - भक्त मोक्ष
+
+- **Video:** [15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4 (126.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4)
+- **Description File:** [15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.txt)
+
+```text
+✨ वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके — भक्त मोक्ष क्यों नहीं माँगते?
+
+कन्हैया को छोटी सी देहरी से बार-बार गिरते देख नारद जी हँसे कि प्रभु लीलाधारी हैं — और उन लोगों के लिए रोए जिन्होंने सायुज्य मोक्ष पा लिया और इस वात्सल्यमयी बाल-लीला के दर्शन से सदा के लिए वंचित रह गए!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)

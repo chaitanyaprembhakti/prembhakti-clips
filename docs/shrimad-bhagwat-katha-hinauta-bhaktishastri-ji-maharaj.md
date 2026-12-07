@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 55 (27 `.mp4` clips, 27 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1253.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (27.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 57 (28 `.mp4` clips, 28 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1293.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (28.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -418,6 +418,21 @@
 ✨ 'शरीर से प्राण निकल जाए तो गले लगाकर रख लो पास में!' — असली प्रेम किससे होता है?
 
 संसार में हर संबंध केवल भीतर विराजमान आत्मा और परमात्मा के अंश के कारण ही प्रिय लगता है — इसलिए सारा प्रेम परमात्मा से जोड़िए।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 28 - भक्त के आधीन भगवान — 'निरपेक्षं मुनिं शांतं' (अम्बरीष और दुर्वासा प्रसंग)
+
+- **Video:** [28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang.mp4 (39.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang.mp4)
+- **Description File:** [28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang.txt)
+
+```text
+✨ भक्त के आधीन भगवान — 'निरपेक्षं मुनिं शांतं' (अम्बरीष और दुर्वासा प्रसंग)
+
+असली भक्त वही है जो बुराई करने वाले का भी भला ही चाहता है — भगवान स्वयं ऐसे भक्त के चरणों की धूल से पवित्र होने उसके पीछे चलते हैं।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
