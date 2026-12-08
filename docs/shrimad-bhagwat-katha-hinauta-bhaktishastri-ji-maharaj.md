@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 59 (29 `.mp4` clips, 29 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1321.4 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (29.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 61 (30 `.mp4` clips, 30 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1434.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (30.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -448,6 +448,21 @@
 ✨ रामराज्य तब आता है जब सबका एक ही उद्देश्य हो — भगवान!
 
 जब उद्देश्य पैसा होता है तो एक लाख रुपये के लिए भी लड़ाई होती है और हर किसी के हिस्से कम पड़ता है; पर जब उद्देश्य भगवान हों, तो प्रेम और शांति स्वयं आ जाते हैं।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 30 - तुलसीदास जी ने राम और कृष्ण में भेद नहीं किया — 'मथुरा' में भी 'राम' है!
+
+- **Video:** [30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai.mp4 (113.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai.mp4)
+- **Description File:** [30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai.txt)
+
+```text
+✨ तुलसीदास जी ने राम और कृष्ण में भेद नहीं किया — 'मथुरा' में भी 'राम' है!
+
+वृन्दावन में जब लोगों ने कहा 'यहाँ राम जी थोड़ी हैं', तब तुलसीदास जी ने कहा 'तुलसी मस्तक नमत है, धनुष बाण लो हाथ' — और मथुरा के तीन अक्षरों में भी राम नाम का अद्भुत रहस्य समझाया।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 

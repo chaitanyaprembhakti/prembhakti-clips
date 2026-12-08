@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 782.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (11.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 982.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (13.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -108,6 +108,21 @@
 ✨ सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद — नंद बाबा की 80 वर्ष की आयु की कथा
 
 यमुना तट पर ब्राह्मणों के मुख से अनायास निकला "पुत्रवान भव!" तो नंद बाबा हँसे — मेरी 80 वर्ष की आयु हो गई! तब ब्राह्मणों ने बताया कि जो आशीर्वाद बिना सोचे हृदय से निकलता है, वह स्वयं भगवान की प्रेरणा से फलीभूत होता है!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 12 - पूतना चरित्र - 'कृष्ण सूर्य सम, माया अंधकार' व पूर्वजन्म में बलि की पुत्री
+
+- **Video:** [12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.mp4 (200.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.mp4)
+- **Description File:** [12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.txt)
+
+```text
+✨ पूतना चरित्र — 'कृष्ण सूर्य सम, माया अंधकार' व पूर्वजन्म में बलि की पुत्री रत्नावली की कथा
+
+जब 6 कोस तक वृक्ष तोड़ने वाली पूतना विष लगा कर आई, तब प्रभु ने आँखें क्यों मूँद लीं और उसे भी माता जैसी सद्गति क्यों दी? जानिए श्रीमद् भागवत से पूतना की पूर्वजन्म कथा व भगवान के अचिंत्य दया-स्वभाव का मर्म।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
