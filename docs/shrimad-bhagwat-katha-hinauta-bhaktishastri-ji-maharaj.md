@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 65 (32 `.mp4` clips, 32 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1519.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (32.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 67 (33 `.mp4` clips, 33 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1544.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (33.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -493,6 +493,21 @@
 ✨ बंदर और बया चिड़िया की कथा — कुपात्र को उपदेश देने का फल
 
 'सीख वा को दीजिये जा को सीख सुहाय, सीख न दीजै बाँदरा घर बया का जाय।' मूर्ख को उपदेश देने से केवल क्रोध बढ़ता है — और भगवान की कथा केवल भगवद्-प्राप्ति के लिए है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 33 - मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी ने कंस को क्या समझाया
+
+- **Video:** [33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.mp4 (24.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.mp4)
+- **Description File:** [33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.txt)
+
+```text
+✨ मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी का कंस को उपदेश
+
+'मृत्युर्जन्मवतां वीर देहेन सह जायते' — जन्म लेने वाले प्रत्येक प्राणी के साथ उसकी मृत्यु उसी क्षण साथ चल पड़ती है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
