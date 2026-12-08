@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 61 (30 `.mp4` clips, 30 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1434.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (30.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 65 (32 `.mp4` clips, 32 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1519.8 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (32.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -463,6 +463,36 @@
 ✨ तुलसीदास जी ने राम और कृष्ण में भेद नहीं किया — 'मथुरा' में भी 'राम' है!
 
 वृन्दावन में जब लोगों ने कहा 'यहाँ राम जी थोड़ी हैं', तब तुलसीदास जी ने कहा 'तुलसी मस्तक नमत है, धनुष बाण लो हाथ' — और मथुरा के तीन अक्षरों में भी राम नाम का अद्भुत रहस्य समझाया।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 31 - आजकल लोग एक्सरसाइज को ही भजन समझ बैठे हैं — भजन क्या होता है
+
+- **Video:** [31-aajakal-log-eksarasaaij-ko-hee-bhajan-samajh-baithe-hain-bhajan-kyaa-hotaa-hai.mp4 (36.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-aajakal-log-eksarasaaij-ko-hee-bhajan-samajh-baithe-hain-bhajan-kyaa-hotaa-hai.mp4)
+- **Description File:** [31-aajakal-log-eksarasaaij-ko-hee-bhajan-samajh-baithe-hain-bhajan-kyaa-hotaa-hai.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-aajakal-log-eksarasaaij-ko-hee-bhajan-samajh-baithe-hain-bhajan-kyaa-hotaa-hai.txt)
+
+```text
+✨ आजकल लोग एक्सरसाइज को ही भजन समझ बैठे हैं — असली भजन क्या होता है?
+
+भजन माने केवल माला फेरना या प्राणायाम नहीं, बल्कि भगवान से सेवा और प्रेम का संबंध जोड़ना है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 32 - बंदर और बया चिड़िया की कथा — कुपात्र को उपदेश देने का फल ('सीख न दीजै बाँदरा')
+
+- **Video:** [32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa.mp4 (48.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa.mp4)
+- **Description File:** [32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa.txt)
+
+```text
+✨ बंदर और बया चिड़िया की कथा — कुपात्र को उपदेश देने का फल
+
+'सीख वा को दीजिये जा को सीख सुहाय, सीख न दीजै बाँदरा घर बया का जाय।' मूर्ख को उपदेश देने से केवल क्रोध बढ़ता है — और भगवान की कथा केवल भगवद्-प्राप्ति के लिए है।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 

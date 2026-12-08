@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 27 (13 `.mp4` clips, 13 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1207.9 MB
+- **Total Size:** 1042.0 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (15.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -116,7 +116,7 @@
 
 ### 12 - पूतना चरित्र - 'कृष्ण सूर्य सम, माया अंधकार' व पूर्वजन्म में बलि की पुत्री
 
-- **Video:** [12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.mp4 (200.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.mp4)
+- **Video:** [12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.mp4 (108.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.mp4)
 - **Description File:** [12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree.txt)
 
 ```text
@@ -191,7 +191,7 @@
 
 ### 17 - सौभरि ऋषि और गरुड़ जी का प्रसंग - श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की
 
-- **Video:** [17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4 (171.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4)
+- **Video:** [17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4 (97.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4)
 - **Description File:** [17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.txt)
 
 ```text
