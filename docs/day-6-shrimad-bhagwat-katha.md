@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 310.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (3.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 9 (4 `.mp4` clips, 4 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 425.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (4.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -48,6 +48,21 @@
 ✨ वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा
 
 जब भूखे ग्वाल-बालों को वेदपाठी ब्राह्मणों ने तिरस्कार करके भगा दिया, तब उन्हीं ब्राह्मणों की पत्नियाँ सारा भोग लेकर श्रीकृष्ण के चरणों में दौड़ी चली आईं! सुनिए पश्चाताप करते हुए ब्राह्मणों ने भक्ति के सामने कर्मकांड को छोटा क्यों माना।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 04 - कर्म का सिद्धांत और गोवर्धन पूजा - नंद बाबा व श्रीकृष्ण का संवाद
+
+- **Video:** [04-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad.mp4 (115.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/04-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad.mp4)
+- **Description File:** [04-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/04-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad.txt)
+
+```text
+✨ कर्म का सिद्धांत और गोवर्धन पूजा — नंद बाबा व श्रीकृष्ण का संवाद
+
+ब्रजवासियों को इंद्र यज्ञ की तैयारी करते देख श्रीकृष्ण ने नंद बाबा को कर्म का सिद्धांत समझाया — जो गिरिराज हमारी गौओं को घास और जल देते हैं, वास्तविक पूजन उन्हीं का होना चाहिए!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 6)

@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 75 (37 `.mp4` clips, 37 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1677.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (37.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 77 (38 `.mp4` clips, 38 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1696.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (38.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -572,4 +572,17 @@
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
 🌐 chaitanyaprembhakti.org
+```
+
+### 38 - राक्षसी पूतना की चिता से अगर-तगर की सुगंध क्यों आई — भगवान का स्पर्श
+
+- **Video:** [38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh.mp4 (18.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh.mp4)
+- **Description File:** [38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh.txt)
+
+```text
+✨ राक्षसी पूतना की चिता से भी अगर-तगर की सुगंध क्यों आई?
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत मार्मिक प्रसंग — भगवान जिसका स्पर्श कर देते हैं, उसके सारे पाप नष्ट हो जाते हैं। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #KrishnaLeela #Hinauta
 ```
