@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 982.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (13.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 27 (13 `.mp4` clips, 13 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1207.9 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (15.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -168,6 +168,36 @@
 ✨ वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके — भक्त मोक्ष क्यों नहीं माँगते?
 
 कन्हैया को छोटी सी देहरी से बार-बार गिरते देख नारद जी हँसे कि प्रभु लीलाधारी हैं — और उन लोगों के लिए रोए जिन्होंने सायुज्य मोक्ष पा लिया और इस वात्सल्यमयी बाल-लीला के दर्शन से सदा के लिए वंचित रह गए!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 16 - फल बेचने वाली और नन्हे कन्हैया - भगवान की सेवा में कुछ अर्पित करने का अनंत
+
+- **Video:** [16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.mp4 (53.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.mp4)
+- **Description File:** [16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.txt)
+
+```text
+✨ फल बेचने वाली और नन्हे कन्हैया — भगवान की सेवा में कुछ अर्पित करने का अनंत गुना फल
+
+कन्हैया की नन्ही मुट्ठी से अनाज रास्ते में ही बिखर गया, फिर भी फल वाली ने दोनों हाथों में मीठे फल भर दिए — और प्रभु ने उसकी पूरी टोकरी हीरे-जवाहरात से भर दी! प्रभु की सेवा में कभी कमी नहीं आती।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 17 - सौभरि ऋषि और गरुड़ जी का प्रसंग - श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की
+
+- **Video:** [17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4 (171.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4)
+- **Description File:** [17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.txt)
+
+```text
+✨ सौभरि ऋषि और गरुड़ जी का प्रसंग — श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की गंभीरता
+
+गरुड़ जी का यमुना जी में प्रवेश क्यों वर्जित हुआ और मछलियों की रक्षा करते-करते सौभरि ऋषि का पतन क्यों हो गया? जानिए श्रीमद् भागवत का कठोर सत्य — संतों के चरित्र में लौकिक बुद्धि लगाने का परिणाम।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)

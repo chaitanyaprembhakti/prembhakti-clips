@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 7 (1 per folder)
-- **Total Assets Hosted:** 265 files (129 `.mp4` clips, 136 `.txt` files, 8252.9 MB total)
+- **Total Assets Hosted:** 269 files (131 `.mp4` clips, 138 `.txt` files, 8478.2 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -20,7 +20,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 2 - Shrimad Bhagwat Katha](docs/day-2-shrimad-bhagwat-katha.md) | [`day-2-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha) | 21 clips | 43 files | 959.1 MB |
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 17 clips | 35 files | 1694.1 MB |
-| [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 11 clips | 23 files | 982.6 MB |
+| [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 13 clips | 27 files | 1207.9 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 30 clips | 61 files | 1434.6 MB |
 
 ---
@@ -174,9 +174,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 5 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) (23 files, 982.6 MB)
+- **Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) (27 files, 1207.9 MB)
 - **Detailed Descriptions:** [docs/day-5-shrimad-bhagwat-katha.md](docs/day-5-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (13.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (15.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -191,6 +191,8 @@ Direct download links to every video and description file in each GitHub Release
 | 13 | [भगवान श्रीकृष्ण ने माखन चोरी क्यों की आक्षेपों का शास्त्रीय और भावपूर्ण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4) | [MP4 (108.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn.txt) |
 | 14 | [दामोदर लीला - मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4) | [MP4 (92.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal.txt) |
 | 15 | [वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके - भक्त मोक्ष](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4) | [MP4 (84.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh.txt) |
+| 16 | [फल बेचने वाली और नन्हे कन्हैया - भगवान की सेवा में कुछ अर्पित करने का अनंत](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.mp4) | [MP4 (53.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.txt) |
+| 17 | [सौभरि ऋषि और गरुड़ जी का प्रसंग - श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4) | [MP4 (171.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.txt) |
 
 ---
 
