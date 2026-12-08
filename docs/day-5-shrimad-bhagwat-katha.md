@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1547.6 MB
+- **Total Size:** 1258.0 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (17.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -130,7 +130,7 @@
 
 ### 09 - नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन
 
-- **Video:** [09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.mp4 (397.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.mp4)
+- **Video:** [09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.mp4 (107.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.mp4)
 - **Description File:** [09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.txt)
 
 ```text
