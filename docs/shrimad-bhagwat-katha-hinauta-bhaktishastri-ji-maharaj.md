@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 67 (33 `.mp4` clips, 33 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1544.3 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (33.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 71 (35 `.mp4` clips, 35 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1576.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (35.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -508,6 +508,36 @@
 ✨ मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी का कंस को उपदेश
 
 'मृत्युर्जन्मवतां वीर देहेन सह जायते' — जन्म लेने वाले प्रत्येक प्राणी के साथ उसकी मृत्यु उसी क्षण साथ चल पड़ती है।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 34 - भगवान तो मदारियों के भी महामदारी हैं! (द्रौपदी चीर और रूमाल का उदाहरण)
+
+- **Video:** [34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan.mp4 (13.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan.mp4)
+- **Description File:** [34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan.txt)
+
+```text
+✨ भगवान तो मदारियों के भी महामदारी हैं!
+
+जब एक साधारण मदारी हाथ में रूमाल लेकर साड़ियों का ढेर लगा सकता है, तो अनंत ब्रह्मांडों के स्वामी भगवान श्रीकृष्ण द्रौपदी का चीर क्यों नहीं बढ़ा सकते?
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 35 - वृन्दावनं परित्यज्य पादमेकं न गच्छति — नंद-नंदन श्रीकृष्ण वृन्दावन क्यों नहीं छोड़ते
+
+- **Video:** [35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate.mp4 (19.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate.mp4)
+- **Description File:** [35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate.txt)
+
+```text
+✨ 'वृन्दावनं परित्यज्य पादमेकं न गच्छति' — श्रीकृष्ण का गूढ़ तत्त्व
+
+भगवान श्रीकृष्ण एक ही हैं, पर नंद-नंदन श्रीकृष्ण वृन्दावन और ब्रजवासियों को छोड़कर एक कदम भी बाहर नहीं जाते।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
