@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1150.1 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (16.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1547.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (17.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -123,6 +123,20 @@
 ✨ नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'
 
 हाथी दीन्हें घोड़ा दीन्हें और दीन्ही पालकी — नंद महोत्सव के पावन अवसर पर "नंद के आनंद भयो जय कन्हैया लाल की" एवं "ब्रज में हो रही जय जयकार नंद घर लाला जायो है" दिव्य बधाई भजन का आनंद लें।
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 09 - नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन
+
+- **Video:** [09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.mp4 (397.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.mp4)
+- **Description File:** [09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan.txt)
+
+```text
+✨ नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन भोग बधाई
+
+"रात-रात में नंद बाबा की दाढ़ी हो गई काली — 60 साल के बूढ़े देखो हो गए आज जवान!" श्री नंद महोत्सव बधाई भजन एवं बालकृष्ण लाल की जयकार में सम्मिलित हों।
 
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
