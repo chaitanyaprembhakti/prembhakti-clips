@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 5 (2 `.mp4` clips, 2 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 203.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (2.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 585.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (3.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -33,6 +33,21 @@
 ✨ कात्यायनी व्रत और चीर हरण लीला — गोपियों का पूर्ण समर्पण और शास्त्र मर्यादा
 
 ब्रज की कुमारियों ने श्रीकृष्ण को पाने के लिए कात्यायनी देवी का व्रत किया। ठाकुर जी ने चीर हरण लीला के माध्यम से एक ओर जल देवता वरुण की मर्यादा सिखाई, तो दूसरी ओर गोपियों को सर्वथा निष्काम और वासना-शून्य कर दिया।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 03 - वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा
+
+- **Video:** [03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.mp4 (382.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.mp4)
+- **Description File:** [03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.txt)
+
+```text
+✨ वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा
+
+जब भूखे ग्वाल-बालों को वेदपाठी ब्राह्मणों ने तिरस्कार करके भगा दिया, तब उन्हीं ब्राह्मणों की पत्नियाँ सारा भोग लेकर श्रीकृष्ण के चरणों में दौड़ी चली आईं! सुनिए पश्चाताप करते हुए ब्राह्मणों ने भक्ति के सामने कर्मकांड को छोटा क्यों माना।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 6)
