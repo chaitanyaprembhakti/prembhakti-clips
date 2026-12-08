@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
 - **Total Files:** 5 (2 `.mp4` clips, 2 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 253.2 MB
+- **Total Size:** 203.0 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (2.4 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -26,7 +26,7 @@
 
 ### 02 - कात्यायनी व्रत और चीर हरण लीला - गोपियों का पूर्ण समर्पण और शास्त्र मर्यादा
 
-- **Video:** [02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa.mp4 (158.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa.mp4)
+- **Video:** [02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa.mp4 (108.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa.mp4)
 - **Description File:** [02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa.txt)
 
 ```text
