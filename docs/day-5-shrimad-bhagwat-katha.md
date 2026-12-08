@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 27 (13 `.mp4` clips, 13 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1042.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (15.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1421.3 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (16.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -109,6 +109,20 @@
 
 यमुना तट पर ब्राह्मणों के मुख से अनायास निकला "पुत्रवान भव!" तो नंद बाबा हँसे — मेरी 80 वर्ष की आयु हो गई! तब ब्राह्मणों ने बताया कि जो आशीर्वाद बिना सोचे हृदय से निकलता है, वह स्वयं भगवान की प्रेरणा से फलीभूत होता है!
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 08 - नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'
+
+- **Video:** [08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.mp4 (379.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.mp4)
+- **Description File:** [08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.txt)
+
+```text
+✨ नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'
+
+हाथी दीन्हें घोड़ा दीन्हें और दीन्ही पालकी — नंद महोत्सव के पावन अवसर पर "नंद के आनंद भयो जय कन्हैया लाल की" एवं "ब्रज में हो रही जय जयकार नंद घर लाला जायो है" दिव्य बधाई भजन का आनंद लें।
 
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
