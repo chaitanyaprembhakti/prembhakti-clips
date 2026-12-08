@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 9 (4 `.mp4` clips, 4 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 425.9 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (4.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1054.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -63,6 +63,36 @@
 ✨ कर्म का सिद्धांत और गोवर्धन पूजा — नंद बाबा व श्रीकृष्ण का संवाद
 
 ब्रजवासियों को इंद्र यज्ञ की तैयारी करते देख श्रीकृष्ण ने नंद बाबा को कर्म का सिद्धांत समझाया — जो गिरिराज हमारी गौओं को घास और जल देते हैं, वास्तविक पूजन उन्हीं का होना चाहिए!
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 05 - गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी
+
+- **Video:** [05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.mp4 (272.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.mp4)
+- **Description File:** [05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.txt)
+
+```text
+✨ गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ — पुलस्त्य ऋषि व हनुमान जी
+
+द्रोणाचल पर्वत से 8 योजन विशाल गिरिराज जी को लेकर चले पुलस्त्य ऋषि को जब ब्रज में लघुशंका का वेग आया, तो गिरिराज वहीं अचल हो गए! जानिए ऋषि के श्राप और 'पूंछरी का लौठा' (हनुमान जी) का पावन रहस्य।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 06 - इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा
+
+- **Video:** [06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.mp4 (356.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.mp4)
+- **Description File:** [06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.txt)
+
+```text
+✨ इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा
+
+सात दिन तक प्रलयकारी वर्षा के बीच नन्हे कन्हैया ने सात कोस का गोवर्धन पर्वत कनिष्ठा उंगली पर धारण किया! अहंकार टूटने पर इंद्र क्षमा मांगने आए, तब भगवान ने बताया कि वे अपने भक्त का सांसारिक मद क्यों हर लेते हैं।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 6)

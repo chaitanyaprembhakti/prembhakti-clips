@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 77 (38 `.mp4` clips, 38 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1696.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (38.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 81 (40 `.mp4` clips, 40 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1764.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (39.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -585,4 +585,30 @@
 नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत मार्मिक प्रसंग — भगवान जिसका स्पर्श कर देते हैं, उसके सारे पाप नष्ट हो जाते हैं। 🙏🚩
 
 #BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #KrishnaLeela #Hinauta
+```
+
+### 39 - तृणावर्त दैत्य क्यों घबराया — 'मेरे भक्त पत्थर में भी भगवान देखते हैं!'
+
+- **Video:** [39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain.mp4 (30.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain.mp4)
+- **Description File:** [39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain.txt)
+
+```text
+🪨 'मेरे भक्त पत्थर में मुझको देखते हैं, और यह मूर्ख राक्षस मुझको पत्थर देख रहा है!'
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज द्वारा तृणावर्त उद्धार का अद्भुत प्रसंग। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #KrishnaLeela #Hinauta
+```
+
+### 40 - आज कहते 'I Love You', कल कहते 'I Leave You' — भगवान से असली Divine Love!
+
+- **Video:** [40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love.mp4 (38.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love.mp4)
+- **Description File:** [40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love.txt)
+
+```text
+❤️ आज कहते हैं 'I Love You', कल कहते हैं 'I Leave You'!
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत सारगर्भित उपदेश — असली प्रेम तो भगवान से होता है, वही Divine Love है। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #DivineLove #Hinauta
 ```
