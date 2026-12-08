@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 31 (15 `.mp4` clips, 15 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1258.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (17.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1619.1 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (17.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -137,6 +137,20 @@
 ✨ नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन भोग बधाई
 
 "रात-रात में नंद बाबा की दाढ़ी हो गई काली — 60 साल के बूढ़े देखो हो गए आज जवान!" श्री नंद महोत्सव बधाई भजन एवं बालकृष्ण लाल की जयकार में सम्मिलित हों।
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 10 - नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'
+
+- **Video:** [10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.mp4 (361.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.mp4)
+- **Description File:** [10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.txt)
+
+```text
+✨ नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'
+
+"केसर कस्तूरी की भर दो तलैया, मोहरों की कर दो बौछार, ब्रज में लड्डुआ बटे!" श्री नंद महोत्सव पर भावपूर्ण ब्रज बधाई गान।
 
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
