@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 35 (17 `.mp4` clips, 17 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1710.5 MB
+- **Total Size:** 1474.7 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (18.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -158,7 +158,7 @@
 
 ### 11 - नंद महोत्सव महासंकीर्तन (भाग 4) - 'बधाई है नंद घर' व 'यशोदा के भये नंदलाल हो'
 
-- **Video:** [11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.mp4 (344.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.mp4)
+- **Video:** [11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.mp4 (108.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.mp4)
 - **Description File:** [11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.txt)
 
 ```text
