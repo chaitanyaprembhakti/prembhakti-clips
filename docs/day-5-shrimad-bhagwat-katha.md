@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 29 (14 `.mp4` clips, 14 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1421.3 MB
+- **Total Size:** 1150.1 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (16.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -116,7 +116,7 @@
 
 ### 08 - नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'
 
-- **Video:** [08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.mp4 (379.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.mp4)
+- **Video:** [08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.mp4 (108.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.mp4)
 - **Description File:** [08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar.txt)
 
 ```text
