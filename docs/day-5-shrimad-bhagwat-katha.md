@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 - **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1619.1 MB
+- **Total Size:** 1366.4 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (17.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -144,7 +144,7 @@
 
 ### 10 - नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'
 
-- **Video:** [10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.mp4 (361.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.mp4)
+- **Video:** [10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.mp4 (108.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.mp4)
 - **Description File:** [10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate.txt)
 
 ```text
