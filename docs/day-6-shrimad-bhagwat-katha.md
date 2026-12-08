@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
 - **Total Files:** 7 (3 `.mp4` clips, 3 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 585.6 MB
+- **Total Size:** 310.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (3.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -41,7 +41,7 @@
 
 ### 03 - वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा
 
-- **Video:** [03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.mp4 (382.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.mp4)
+- **Video:** [03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.mp4 (107.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.mp4)
 - **Description File:** [03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa.txt)
 
 ```text
