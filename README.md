@@ -5,8 +5,8 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 > **Note:** This repository branch (`main`) contains **documentation only**. All `.mp4` video clips and `.txt` description files are hosted as assets in separate **GitHub Releases** — one release per folder.
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
-- **Total Releases:** 7 (1 per folder)
-- **Total Assets Hosted:** 285 files (139 `.mp4` clips, 146 `.txt` files, 8962.9 MB total)
+- **Total Releases:** 8 (1 per folder)
+- **Total Assets Hosted:** 288 files (140 `.mp4` clips, 148 `.txt` files, 9098.7 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -21,6 +21,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 17 clips | 35 files | 1694.1 MB |
 | [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 18 clips | 37 files | 1583.0 MB |
+| [Day 6 - Shrimad Bhagwat Katha](docs/day-6-shrimad-bhagwat-katha.md) | [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha) | 1 clips | 3 files | 135.8 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 33 clips | 67 files | 1544.3 MB |
 
 ---
@@ -198,6 +199,18 @@ Direct download links to every video and description file in each GitHub Release
 | 16 | [फल बेचने वाली और नन्हे कन्हैया - भगवान की सेवा में कुछ अर्पित करने का अनंत](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.mp4) | [MP4 (53.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant.txt) |
 | 17 | [सौभरि ऋषि और गरुड़ जी का प्रसंग - श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4) | [MP4 (97.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee.txt) |
 | 18 | [दिव्य श्रीमद् भागवत महापुराण आरती व हरिनाम संकीर्तन (दिवस 5)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5.mp4) | [MP4 (108.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5.txt) |
+
+---
+
+### Day 6 - Shrimad Bhagwat Katha
+
+- **Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha) (3 files, 135.8 MB)
+- **Detailed Descriptions:** [docs/day-6-shrimad-bhagwat-katha.md](docs/day-6-shrimad-bhagwat-katha.md)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (1.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+
+| # | Video Title | Video | Description |
+|---|---|---|---|
+| 01 | [श्रीकृष्ण का वृंदावन प्रवेश, वेणु-माधुरी और ब्रज रज की अद्भुत महिमा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/01-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa.mp4) | [MP4 (135.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/01-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/01-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa.txt) |
 
 ---
 
