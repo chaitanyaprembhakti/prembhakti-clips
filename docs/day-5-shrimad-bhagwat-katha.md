@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 35 (17 `.mp4` clips, 17 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1474.7 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (18.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 37 (18 `.mp4` clips, 18 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1583.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (19.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -255,6 +255,20 @@
 
 गरुड़ जी का यमुना जी में प्रवेश क्यों वर्जित हुआ और मछलियों की रक्षा करते-करते सौभरि ऋषि का पतन क्यों हो गया? जानिए श्रीमद् भागवत का कठोर सत्य — संतों के चरित्र में लौकिक बुद्धि लगाने का परिणाम।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 18 - दिव्य श्रीमद् भागवत महापुराण आरती व हरिनाम संकीर्तन (दिवस 5)
+
+- **Video:** [18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5.mp4 (108.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5.mp4)
+- **Description File:** [18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5.txt)
+
+```text
+✨ दिव्य श्रीमद् भागवत महापुराण आरती व हरिनाम संकीर्तन (दिवस 5)
+
+"आरती अति पावन पुराण की, धर्म भक्ति विज्ञान खान की!" श्रीमद् भागवत कथा पंचम दिवस की मंगलमय महाआरती एवं श्री हरिनाम संकीर्तन का दर्शन एवं पुण्य लाभ प्राप्त करें।
 
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
