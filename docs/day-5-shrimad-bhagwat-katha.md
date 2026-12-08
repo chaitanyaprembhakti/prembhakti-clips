@@ -1,9 +1,9 @@
 # Day 5 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
-- **Total Files:** 33 (16 `.mp4` clips, 16 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1366.4 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (17.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 35 (17 `.mp4` clips, 17 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1710.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (18.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -151,6 +151,20 @@
 ✨ नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'
 
 "केसर कस्तूरी की भर दो तलैया, मोहरों की कर दो बौछार, ब्रज में लड्डुआ बटे!" श्री नंद महोत्सव पर भावपूर्ण ब्रज बधाई गान।
+
+श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+```
+
+### 11 - नंद महोत्सव महासंकीर्तन (भाग 4) - 'बधाई है नंद घर' व 'यशोदा के भये नंदलाल हो'
+
+- **Video:** [11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.mp4 (344.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.mp4)
+- **Description File:** [11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho.txt)
+
+```text
+✨ नंद महोत्सव महासंकीर्तन (भाग 4) - 'बधाई है नंद घर' व 'यशोदा के भये नंदलाल हो'
+
+"देवकी ने जायो, यशोदा खिलायो — दूध-दही की कीच मची है, उड़त अबीर गुलाल!" श्री कृष्ण जन्मोत्सव के अंतिम मंगलमय बधाई गान का दर्शन करें।
 
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
