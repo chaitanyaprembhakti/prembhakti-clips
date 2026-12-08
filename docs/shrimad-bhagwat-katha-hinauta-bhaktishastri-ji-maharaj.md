@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 73 (36 `.mp4` clips, 36 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1634.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (36.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 75 (37 `.mp4` clips, 37 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1677.8 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (37.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -553,6 +553,21 @@
 ✨ पूतना को देखकर श्रीकृष्ण ने आँखें क्यों बंद कर लीं?
 
 पूर्वजन्म में बलि महाराज की कन्या रत्नावली के मन में वामन भगवान के प्रति वात्सल्य और क्रोध दोनों भाव आए थे — उसी का फल देने प्रभु ने आँखें बंद कर उसका विषपान स्वीकार किया।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 37 - माखन-मिश्री खाने आया हूँ, पहले ही ज़हर पिलाने आ गई! — श्रीकृष्ण और भोलेनाथ वाला प्रसंग
+
+- **Video:** [37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang.mp4 (43.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang.mp4)
+- **Description File:** [37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang.txt)
+
+```text
+✨ 'बाबा, मैं तो माखन-मिश्री खाने आया हूँ, पहले ही ज़हर पिलाने आ गई!' — पूतना प्रसंग
+
+संतों के भावपूर्ण कारण कि भगवान श्रीकृष्ण ने पूतना के समय आँखें क्यों बंद कीं — भोलेनाथ का स्मरण, सूर्य-चंद्र नेत्रों की मर्यादा और ब्रजवासियों की रक्षा।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 
