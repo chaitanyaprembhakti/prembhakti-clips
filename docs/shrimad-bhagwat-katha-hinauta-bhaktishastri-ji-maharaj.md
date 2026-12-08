@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 71 (35 `.mp4` clips, 35 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1576.5 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (35.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 73 (36 `.mp4` clips, 36 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1634.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (36.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -538,6 +538,21 @@
 ✨ 'वृन्दावनं परित्यज्य पादमेकं न गच्छति' — श्रीकृष्ण का गूढ़ तत्त्व
 
 भगवान श्रीकृष्ण एक ही हैं, पर नंद-नंदन श्रीकृष्ण वृन्दावन और ब्रजवासियों को छोड़कर एक कदम भी बाहर नहीं जाते।
+
+— नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
+
+🌐 chaitanyaprembhakti.org
+```
+
+### 36 - पूतना को देखकर श्रीकृष्ण ने आँखें क्यों बंद कर लीं (रत्नावली का पूर्वजन्म प्रसंग)
+
+- **Video:** [36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang.mp4 (57.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang.mp4)
+- **Description File:** [36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang.txt (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang.txt)
+
+```text
+✨ पूतना को देखकर श्रीकृष्ण ने आँखें क्यों बंद कर लीं?
+
+पूर्वजन्म में बलि महाराज की कन्या रत्नावली के मन में वामन भगवान के प्रति वात्सल्य और क्रोध दोनों भाव आए थे — उसी का फल देने प्रभु ने आँखें बंद कर उसका विषपान स्वीकार किया।
 
 — नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज
 

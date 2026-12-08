@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 8 (1 per folder)
-- **Total Assets Hosted:** 294 files (143 `.mp4` clips, 151 `.txt` files, 9198.1 MB total)
+- **Total Assets Hosted:** 296 files (144 `.mp4` clips, 152 `.txt` files, 9255.6 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -22,7 +22,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 17 clips | 35 files | 1694.1 MB |
 | [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 18 clips | 37 files | 1583.0 MB |
 | [Day 6 - Shrimad Bhagwat Katha](docs/day-6-shrimad-bhagwat-katha.md) | [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha) | 2 clips | 5 files | 203.0 MB |
-| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 35 clips | 71 files | 1576.5 MB |
+| [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 36 clips | 73 files | 1634.0 MB |
 
 ---
 
@@ -217,9 +217,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
-- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (71 files, 1576.5 MB)
+- **Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) (73 files, 1634.0 MB)
 - **Detailed Descriptions:** [docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (35.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (36.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -258,3 +258,4 @@ Direct download links to every video and description file in each GitHub Release
 | 33 | [मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी ने कंस को क्या समझाया](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.mp4) | [MP4 (24.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.mp4) | [TXT (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.txt) |
 | 34 | [भगवान तो मदारियों के भी महामदारी हैं! (द्रौपदी चीर और रूमाल का उदाहरण)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan.mp4) | [MP4 (13.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan.txt) |
 | 35 | [वृन्दावनं परित्यज्य पादमेकं न गच्छति — नंद-नंदन श्रीकृष्ण वृन्दावन क्यों नहीं छोड़ते](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate.mp4) | [MP4 (19.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate.txt) |
+| 36 | [पूतना को देखकर श्रीकृष्ण ने आँखें क्यों बंद कर लीं (रत्नावली का पूर्वजन्म प्रसंग)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang.mp4) | [MP4 (57.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang.mp4) | [TXT (0.8 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang.txt) |
