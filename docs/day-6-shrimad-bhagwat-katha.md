@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
 - **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1217.8 MB
+- **Total Size:** 967.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (10.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -131,7 +131,7 @@
 
 ### 09 - कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम
 
-- **Video:** [09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4 (358.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4)
+- **Video:** [09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4 (108.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4)
 - **Description File:** [09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.txt)
 
 ```text
