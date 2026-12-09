@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 967.8 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (10.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1076.0 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (11.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -139,6 +139,20 @@
 
 अभिमानी कामदेव श्रीकृष्ण की एक तिरछी चितवन मात्र से मूर्छित होकर गिर पड़ा! और हज करने जा रही ताज बेगम ने मथुरा में ठाकुर जी के दर्शन किए तो बोल उठीं — "मैं तो मुगलानी से हिंदानी बन यहीं रहूँगी!"
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 10 - भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'
+
+- **Video:** [10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho.mp4 (108.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho.mp4)
+- **Description File:** [10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho.txt (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho.txt)
+
+```text
+✨ भावपूर्ण भजन — 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'
+
+छप्पन भोग दर्शन और मानसी परिक्रमा के पावन अवसर पर "नैनों से नैना मिलाए रहो" तथा प्रसिद्ध ब्रज भजन "श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो" का दिव्य आनंद लें।
 
 श्रीमद् भागवत कथा (दिवस 6)
 🌐 chaitanyaprembhakti.org
