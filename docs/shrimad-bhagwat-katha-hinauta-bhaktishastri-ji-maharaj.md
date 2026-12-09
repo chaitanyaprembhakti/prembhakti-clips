@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 87 (43 `.mp4` clips, 43 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1830.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (42.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 91 (45 `.mp4` clips, 45 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1871.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (44.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -650,4 +650,30 @@
 नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत गूढ़ उपदेश। 🙏🚩
 
 #BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #Bhakti #Hinauta
+```
+
+### 44 - सांप की आंख से कैमरा और दांत से इंजेक्शन की सुई का आविष्कार!
+
+- **Video:** [44-saanp-kee-aankh-se-kaimaraa-aur-daant-se-injekshan-kee-suee-kaa-aavishkaar.mp4 (17.9 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/44-saanp-kee-aankh-se-kaimaraa-aur-daant-se-injekshan-kee-suee-kaa-aavishkaar.mp4)
+- **Description File:** [44-saanp-kee-aankh-se-kaimaraa-aur-daant-se-injekshan-kee-suee-kaa-aavishkaar.txt (0.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/44-saanp-kee-aankh-se-kaimaraa-aur-daant-se-injekshan-kee-suee-kaa-aavishkaar.txt)
+
+```text
+🐍 सांप की आंख से फोटो कैमरा और दांत से इंजेक्शन की सुई का आविष्कार!
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत रोचक और ज्ञानवर्धक प्रसंग। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #KaliyaNaag #Hinauta
+```
+
+### 45 - देवी-देवता और साक्षात भगवान में क्या अंतर है — प्रेम और मोक्ष केवल भगवान देते हैं!
+
+- **Video:** [45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain.mp4 (23.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain.mp4)
+- **Description File:** [45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain.txt)
+
+```text
+🙏 देवी-देवता दुनियावी चीजें दे सकते हैं, पर भगवान का प्रेम और मोक्ष केवल साक्षात भगवान ही दे सकते हैं!
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत स्पष्ट और सारगर्भित उपदेश। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #GovardhanLeela #Hinauta
 ```

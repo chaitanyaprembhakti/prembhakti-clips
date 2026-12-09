@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 642.4 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 15 (7 `.mp4` clips, 7 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 927.4 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (8.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -93,6 +93,21 @@
 ✨ इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा
 
 सात दिन तक प्रलयकारी वर्षा के बीच नन्हे कन्हैया ने सात कोस का गोवर्धन पर्वत कनिष्ठा उंगली पर धारण किया! अहंकार टूटने पर इंद्र क्षमा मांगने आए, तब भगवान ने बताया कि वे अपने भक्त का सांसारिक मद क्यों हर लेते हैं।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 07 - प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी
+
+- **Video:** [07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.mp4 (285.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.mp4)
+- **Description File:** [07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.txt)
+
+```text
+✨ प्रेम बनाम काम और शरद पूर्णिमा रास लीला — पूर्ण समर्पण की कसौटी
+
+अपनी प्रसन्नता के लिए किया गया कर्म 'काम' है और भगवान की प्रसन्नता के लिए किया गया कर्म 'प्रेम' है! सुनिए शरद पूर्णिमा की रात्रि में श्रीकृष्ण की वंशी सुनकर गोपियों का सर्वस्व त्याग और पूर्ण समर्पण।
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 6)
