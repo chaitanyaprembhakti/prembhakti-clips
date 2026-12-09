@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 21 (10 `.mp4` clips, 10 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1076.0 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (11.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1439.7 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (11.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -153,6 +153,20 @@
 ✨ भावपूर्ण भजन — 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'
 
 छप्पन भोग दर्शन और मानसी परिक्रमा के पावन अवसर पर "नैनों से नैना मिलाए रहो" तथा प्रसिद्ध ब्रज भजन "श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो" का दिव्य आनंद लें।
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 11 - संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'
+
+- **Video:** [11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4 (363.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4)
+- **Description File:** [11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.txt)
+
+```text
+✨ संकीर्तन व भजन — 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'
+
+सप्त कोसी परिक्रमा के आनंद से सराबोर ब्रज भजन "मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा" और श्री गिरिराज महाराज के जयकारों का पावन संकीर्तन।
 
 श्रीमद् भागवत कथा (दिवस 6)
 🌐 chaitanyaprembhakti.org
