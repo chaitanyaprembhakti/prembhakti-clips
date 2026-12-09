@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 17 (8 `.mp4` clips, 8 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1123.2 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (9.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1481.8 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (10.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -123,6 +123,21 @@
 ✨ पातिव्रत धर्म की तीन अद्भुत कथाएँ — अग्नि कुंड, ऋषि श्राप और पति का चित्र
 
 रास के आरंभ में श्रीकृष्ण ने गोपियों को पातिव्रत धर्म की दो कथाएँ सुनाईं — पर गोपियों ने तीसरी कथा सुनाकर ऐसा तर्क दिया कि स्वयं भगवान निरुत्तर हो गए! सुनिए भक्ति और पातिव्रत का अनूठा संवाद।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 09 - कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम
+
+- **Video:** [09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4 (358.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4)
+- **Description File:** [09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.txt)
+
+```text
+✨ कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम
+
+अभिमानी कामदेव श्रीकृष्ण की एक तिरछी चितवन मात्र से मूर्छित होकर गिर पड़ा! और हज करने जा रही ताज बेगम ने मथुरा में ठाकुर जी के दर्शन किए तो बोल उठीं — "मैं तो मुगलानी से हिंदानी बन यहीं रहूँगी!"
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 6)
