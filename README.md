@@ -6,7 +6,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 
 - **Repository:** `https://github.com/chaitanyaprembhakti/prembhakti-clips`
 - **Total Releases:** 8 (1 per folder)
-- **Total Assets Hosted:** 332 files (162 `.mp4` clips, 170 `.txt` files, 10729.8 MB total)
+- **Total Assets Hosted:** 334 files (163 `.mp4` clips, 171 `.txt` files, 10626.7 MB total)
 - **Production Workflow:** [docs/WORKFLOW.md](docs/WORKFLOW.md)
 
 ---
@@ -21,7 +21,7 @@ Curated 9:16 vertical short clips and Hindi descriptions from discourses of **�
 | [Day 3 - Shrimad Bhagwat Katha](docs/day-3-shrimad-bhagwat-katha.md) | [`day-3-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-3-shrimad-bhagwat-katha) | 22 clips | 45 files | 1901.8 MB |
 | [Day 4 - Shrimad Bhagwat Katha](docs/day-4-shrimad-bhagwat-katha.md) | [`day-4-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-4-shrimad-bhagwat-katha) | 17 clips | 35 files | 1694.1 MB |
 | [Day 5 - Shrimad Bhagwat Katha](docs/day-5-shrimad-bhagwat-katha.md) | [`day-5-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha) | 18 clips | 37 files | 1583.0 MB |
-| [Day 6 - Shrimad Bhagwat Katha](docs/day-6-shrimad-bhagwat-katha.md) | [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha) | 11 clips | 23 files | 1439.7 MB |
+| [Day 6 - Shrimad Bhagwat Katha](docs/day-6-shrimad-bhagwat-katha.md) | [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha) | 12 clips | 25 files | 1336.5 MB |
 | [Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj](docs/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj.md) | [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj) | 45 clips | 91 files | 1871.6 MB |
 
 ---
@@ -204,9 +204,9 @@ Direct download links to every video and description file in each GitHub Release
 
 ### Day 6 - Shrimad Bhagwat Katha
 
-- **Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha) (23 files, 1439.7 MB)
+- **Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha) (25 files, 1336.5 MB)
 - **Detailed Descriptions:** [docs/day-6-shrimad-bhagwat-katha.md](docs/day-6-shrimad-bhagwat-katha.md)
-- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (11.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Combined Descriptions Index:** [_All_WhatsApp_Messages.txt (13.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 | # | Video Title | Video | Description |
 |---|---|---|---|
@@ -220,7 +220,8 @@ Direct download links to every video and description file in each GitHub Release
 | 08 | [पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.mp4) | [MP4 (108.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.txt) |
 | 09 | [कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4) | [MP4 (108.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.mp4) | [TXT (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem.txt) |
 | 10 | [भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho.mp4) | [MP4 (108.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho.mp4) | [TXT (0.7 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho.txt) |
-| 11 | [संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4) | [MP4 (363.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4) | [TXT (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.txt) |
+| 11 | [संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4) | [MP4 (107.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4) | [TXT (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.txt) |
+| 12 | [अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa.mp4) | [MP4 (153.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa.mp4) | [TXT (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa.txt) |
 
 ---
 

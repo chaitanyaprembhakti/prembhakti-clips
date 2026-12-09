@@ -1,9 +1,9 @@
 # Day 6 - Shrimad Bhagwat Katha
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
-- **Total Files:** 23 (11 `.mp4` clips, 11 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1439.7 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (11.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
+- **Total Files:** 25 (12 `.mp4` clips, 12 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1336.5 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (13.1 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -160,13 +160,28 @@
 
 ### 11 - संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'
 
-- **Video:** [11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4 (363.7 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4)
+- **Video:** [11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4 (107.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.mp4)
 - **Description File:** [11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa.txt)
 
 ```text
 ✨ संकीर्तन व भजन — 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'
 
 सप्त कोसी परिक्रमा के आनंद से सराबोर ब्रज भजन "मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा" और श्री गिरिराज महाराज के जयकारों का पावन संकीर्तन।
+
+श्रीमद् भागवत कथा (दिवस 6)
+🌐 chaitanyaprembhakti.org
+```
+
+### 12 - अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा
+
+- **Video:** [12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa.mp4 (153.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa.mp4)
+- **Description File:** [12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa.txt (1.0 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa.txt)
+
+```text
+✨ अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा
+
+बैल के रूप में आए अरिष्टासुर का वध करने पर गोपियों ने कृष्ण को गो-हत्या का दोष बताकर स्पर्श से रोका, तब ठाकुर जी ने बंसी से खोदकर श्याम कुंड और राधा रानी ने कंगन से श्री राधा कुंड प्रकट किया! जानिए यहाँ भजन की महिमा।
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 6)
 🌐 chaitanyaprembhakti.org
