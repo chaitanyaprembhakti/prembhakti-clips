@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
 - **Total Files:** 19 (9 `.mp4` clips, 9 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1481.8 MB
+- **Total Size:** 1217.8 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (10.2 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -101,7 +101,7 @@
 
 ### 07 - प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी
 
-- **Video:** [07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.mp4 (285.0 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.mp4)
+- **Video:** [07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.mp4 (108.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.mp4)
 - **Description File:** [07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee.txt)
 
 ```text
@@ -116,7 +116,7 @@
 
 ### 08 - पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र
 
-- **Video:** [08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.mp4 (195.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.mp4)
+- **Video:** [08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.mp4 (108.8 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.mp4)
 - **Description File:** [08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr.txt)
 
 ```text
