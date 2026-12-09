@@ -2,7 +2,7 @@
 
 - **GitHub Release:** [`day-6-shrimad-bhagwat-katha`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-6-shrimad-bhagwat-katha)
 - **Total Files:** 13 (6 `.mp4` clips, 6 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1054.5 MB
+- **Total Size:** 642.4 MB
 - **Combined Index:** [_All_WhatsApp_Messages.txt (6.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/_All_WhatsApp_Messages.txt)
 
 ---
@@ -71,7 +71,7 @@
 
 ### 05 - गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी
 
-- **Video:** [05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.mp4 (272.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.mp4)
+- **Video:** [05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.mp4 (108.2 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.mp4)
 - **Description File:** [05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee.txt)
 
 ```text
@@ -86,7 +86,7 @@
 
 ### 06 - इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा
 
-- **Video:** [06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.mp4 (356.5 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.mp4)
+- **Video:** [06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.mp4 (108.4 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.mp4)
 - **Description File:** [06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.txt (0.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa.txt)
 
 ```text

@@ -1,9 +1,9 @@
 # Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj
 
 - **GitHub Release:** [`shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj`](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
-- **Total Files:** 81 (40 `.mp4` clips, 40 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
-- **Total Size:** 1764.6 MB
-- **Combined Index:** [_All_WhatsApp_Messages.txt (39.9 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
+- **Total Files:** 87 (43 `.mp4` clips, 43 `.txt` descriptions, 1 `_All_WhatsApp_Messages.txt`)
+- **Total Size:** 1830.6 MB
+- **Combined Index:** [_All_WhatsApp_Messages.txt (42.3 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/_All_WhatsApp_Messages.txt)
 
 ---
 
@@ -611,4 +611,43 @@
 नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत सारगर्भित उपदेश — असली प्रेम तो भगवान से होता है, वही Divine Love है। 🙏🚩
 
 #BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #DivineLove #Hinauta
+```
+
+### 41 - भगवान सिर्फ प्रेम के बंधन में बंधते हैं — क्यों पड़ा नाम 'दामोदर'
+
+- **Video:** [41-bhagavaan-sirph-prem-ke-bandhan-men-bandhate-hain-kyon-paraa-naam-daamodar.mp4 (24.3 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-bhagavaan-sirph-prem-ke-bandhan-men-bandhate-hain-kyon-paraa-naam-daamodar.mp4)
+- **Description File:** [41-bhagavaan-sirph-prem-ke-bandhan-men-bandhate-hain-kyon-paraa-naam-daamodar.txt (0.5 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-bhagavaan-sirph-prem-ke-bandhan-men-bandhate-hain-kyon-paraa-naam-daamodar.txt)
+
+```text
+🪢 परमेश्वर को कौन बांध सकता है? सिर्फ प्रेम का बंधन!
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज द्वारा दामोदर लीला का मधुर वर्णन। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #DamodarLeela #Hinauta
+```
+
+### 42 - बंसी की तपस्या — दिन-रात श्रीकृष्ण के अधरों पर विराजने का रहस्य
+
+- **Video:** [42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy.mp4 (23.6 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy.mp4)
+- **Description File:** [42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy.txt)
+
+```text
+🪈 अरे बंसी! तुमने कौन-सी तपस्या करी जो दिन-रात श्रीकृष्ण के अधरों पर विराजती हो?
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज के श्रीमुख से बंसी की तपस्या का अद्भुत प्रसंग। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #Bansi #Hinauta
+```
+
+### 43 - प्रीति करे पर्दा करे, प्रीति नहीं अनरीति — भगवान से निष्कपट प्रेम!
+
+- **Video:** [43-preeti-kare-pardaa-kare-preeti-naheen-anareeti-bhagavaan-se-nishkapat-prem.mp4 (18.1 MB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-preeti-kare-pardaa-kare-preeti-naheen-anareeti-bhagavaan-se-nishkapat-prem.mp4)
+- **Description File:** [43-preeti-kare-pardaa-kare-preeti-naheen-anareeti-bhagavaan-se-nishkapat-prem.txt (0.6 KB)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-preeti-kare-pardaa-kare-preeti-naheen-anareeti-bhagavaan-se-nishkapat-prem.txt)
+
+```text
+❤️ 'प्रीति करे पर्दा करे, प्रीति नहीं अनरीति' — निष्कपट होकर भगवान से प्रेम किया जाता है!
+
+नित्य लीला प्रविष्ट श्री श्रील गुरुदेव 'भक्तिशास्त्री' जी महाराज का अत्यंत गूढ़ उपदेश। 🙏🚩
+
+#BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #Bhakti #Hinauta
 ```
