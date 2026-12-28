@@ -1,10 +1,10 @@
 # Source Video & Clip Coverage Ledger
 
-> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T16:12:24Z`
+> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T17:17:16Z`
 > **Rule for all AI Agents:** Before cutting clips from any YouTube video, check this ledger (or run `ledger.py check-overlap`) so no timestamp range or topic is ever cut twice.
 
 - **Total tracked source videos:** 44
-- **Total tracked segments:** 199
+- **Total tracked segments:** 212
 
 | Source Video ID | Series / Title | Speaker | Clips Cut | Ranges Covered |
 |---|---|---|---:|---|
@@ -36,7 +36,7 @@
 | [`retrWmTAD2U`](https://www.youtube.com/watch?v=retrWmTAD2U) | Day 3 \| श्रीमद् भागवत कथा दमोह \| वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | 22 | `11:38–12:52`, `22:23–26:31`, `29:02–33:05`, `36:10–39:12`, `42:36–46:02`, `46:19–48:50`, `56:03–58:36`, `1:08:01–1:11:25` … (+14 more) |
 | [`Y13qrskZeqo`](https://www.youtube.com/watch?v=Y13qrskZeqo) | Day 4 \| श्रीमद् भागवत कथा दमोह \| वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | 17 | `11:23–14:23`, `16:17–23:05`, `26:15–33:06`, `34:12–35:42`, `36:26–39:30`, `54:19–1:01:06`, `1:01:18–1:08:01`, `1:08:22–1:10:24` … (+9 more) |
 | [`YW9m7Grjwoc`](https://www.youtube.com/watch?v=YW9m7Grjwoc) | Day 5 \| श्रीमद् भागवत कथा दमोह \| वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | 18 | `09:40–12:52`, `34:48–36:53`, `37:10–38:24`, `38:26–44:05`, `1:01:12–1:02:00`, `1:17:02–1:18:12`, `1:19:30–1:21:10`, `1:33:07–1:42:37` … (+10 more) |
-| [`m9cEJ-SWXRo`](https://www.youtube.com/watch?v=m9cEJ-SWXRo) | Day 6 \| श्रीमद् भागवत कथा दमोह \| वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | 36 | `11:55–13:33`, `11:55–15:10`, `13:32–15:14`, `16:12–18:33`, `16:12–20:49`, `18:31–20:50`, `20:48–30:20`, `30:19–32:10` … (+28 more) |
+| [`m9cEJ-SWXRo`](https://www.youtube.com/watch?v=m9cEJ-SWXRo) | Day 6 \| श्रीमद् भागवत कथा दमोह \| वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | 49 | `11:55–13:33`, `11:55–15:10`, `13:32–15:14`, `16:12–18:33`, `16:12–20:49`, `18:31–20:50`, `20:48–23:04`, `20:48–30:20` … (+41 more) |
 | [`22YYCpHSkmc`](https://www.youtube.com/watch?v=22YYCpHSkmc) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 3 | `26:07–26:49`, `26:49–27:53`, `29:35–30:35` |
 | [`AgHY0uWVYYA`](https://www.youtube.com/watch?v=AgHY0uWVYYA) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 5 | `11:43–13:00`, `19:51–21:42`, `23:52–24:53`, `33:00–33:28`, `34:45–35:24` |
 | [`BkpKwfpGVHY`](https://www.youtube.com/watch?v=BkpKwfpGVHY) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `09:54–12:18`, `12:22–14:28` |
