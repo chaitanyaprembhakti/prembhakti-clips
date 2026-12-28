@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T11:41:39Z",
+  "updatedAt": "2026-12-28T12:32:32Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -453,43 +453,120 @@
       "clippedSegments": [
         {
           "clipId": "day-2-shrimad-bhagwat-katha/02-javaanee-se-hee-bhajan-kaa-abhyaas-kyon-zarooree-hai-burhaape-men-bhajan-naheen-hotaa",
-          "clipNumber": "02",
           "startSec": 461.5,
           "endSec": 519.4,
           "topic": "जवानी से ही भजन का अभ्यास क्यों ज़रूरी है बुढ़ापे में भजन नहीं होता",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:54:42Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/13-kuntee-maataa-kee-bhaavapoorn-stuti-he-prabhu-vipattiyaan-rahen-par-aapakaa-sang-banaa-rahe",
+          "startSec": 461.5,
+          "endSec": 519.4,
+          "topic": "कुंती माता की भावपूर्ण स्तुति - हे प्रभु, विपत्तियाँ रहें पर आपका संग बना रहे",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:10:42Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/01-do-baaten-kabhee-mat-bhoolanaa-ek-mrityu-ko-dooje-shree-bhagavaan-ko",
-          "clipNumber": "01",
           "startSec": 1146.3,
           "endSec": 1188.0,
           "topic": "दो बातें कभी मत भूलना - एक मृत्यु को, दूजे श्री भगवान को",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:53:09Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-bhajan-ke-lie-hai-kisane-dekhaa-svarg-narak-kyaa-kisee-ne-whatsapp-stetas",
+          "startSec": 1146.3,
+          "endSec": 1188.0,
+          "topic": "मनुष्य जीवन भजन के लिए है - 'किसने देखा स्वर्ग-नरक क्या किसी ने WhatsApp स्टेटस",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:09:02Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/03-duniyaa-kee-plaaning-pal-bhar-men-dharee-rah-jaatee-hai-jeevan-kaa-ek-kshan-bhee-nishchit-naheen",
-          "clipNumber": "03",
-          "startSec": 4490.0,
-          "endSec": 4681.42,
+          "startSec": 2204.4,
+          "endSec": 2253.16,
           "topic": "दुनिया की प्लानिंग पल भर में धरी रह जाती है - जीवन का एक क्षण भी निश्चित नहीं",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:56:10Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain-deh-aur-sansaar-kaa-saty",
-          "clipNumber": "04",
-          "startSec": 4805.0,
-          "endSec": 4956.25,
+          "startSec": 2370.4,
+          "endSec": 2436.9,
           "topic": "जा दिन ये मन पंछी उड़ जइहैं - देह और संसार का सत्य",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:57:49Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/06-bhagavaan-se-sabako-chaahie-par-bhagavaan-svayan-kisee-ko-naheen-chaahie",
+          "startSec": 3123.1,
+          "endSec": 3174.11,
+          "topic": "भगवान से सबको चाहिए, पर भगवान स्वयं किसी को नहीं चाहिए",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:59:10Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai-shree-bhagavaan-hee-sabake-mool-hain",
+          "startSec": 3331.4,
+          "endSec": 3383.36,
+          "topic": "जड़ सींचने से पूरा वृक्ष तृप्त होता है - श्री भगवान ही सबके मूल हैं",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:00:50Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/08-sanaatan-dharm-men-deepak-prajvalit-kiyaa-jaataa-hai-bujhaayaa-naheen-jaataa-janmadin-kaa",
+          "startSec": 3463.0,
+          "endSec": 3507.35,
+          "topic": "सनातन धर्म में दीपक प्रज्वलित किया जाता है, बुझाया नहीं जाता - जन्मदिन का",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:02:05Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-ke-udaaharan-se-samajhen-bhagavaan-maayaa-ke-adheen-naheen-maayaadheesh-hain",
+          "startSec": 4062.9,
+          "endSec": 4107.77,
+          "topic": "जेलर और कैदी के उदाहरण से समझें - भगवान माया के अधीन नहीं, मायाधीश हैं",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:04:04Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/14-bhaag-1-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men",
+          "startSec": 4490.0,
+          "endSec": 4588.25,
+          "topic": "सुई के छेद से हाथी निकालने की कथा - भगवान तर्क से नहीं, केवल भक्ति से समझ में",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:13:10Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/14-bhaag-2-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men",
+          "startSec": 4587.5,
+          "endSec": 4682.72,
+          "topic": "सुई के छेद से हाथी निकालने की कथा - भगवान तर्क से नहीं, केवल भक्ति से समझ में",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:15:56Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/15-paavan-bhajan-o-praanee-bhaj-le-raadhe-shyaam-kaam-tere-koee-naa-aavego-sanpoorn-dohon-v",
+          "startSec": 4805.0,
+          "endSec": 4956.25,
+          "topic": "पावन भजन - 'ओ प्राणी भज ले राधे श्याम, काम तेरे कोई ना आवेगो।' (संपूर्ण दोहों व",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:18:50Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/05-jo-praarabdh-men-hai-vo-jangal-men-bhee-mil-jaaegaa-aavashyakataa-se-adhik-moh-kyon",
@@ -502,84 +579,76 @@
           "uploaded": true
         },
         {
-          "clipId": "day-2-shrimad-bhagwat-katha/06-bhagavaan-se-sabako-chaahie-par-bhagavaan-svayan-kisee-ko-naheen-chaahie",
-          "clipNumber": "06",
+          "clipId": "day-2-shrimad-bhagwat-katha/16-jab-sansaar-kaa-naam-hee-dukhaalay-hai-to-yahaan-sthaayee-sukh-kahaan-jaise-aushadhaalay-men-davaa",
+          "startSec": 6953.0,
+          "endSec": 7042.65,
+          "topic": "जब संसार का नाम ही 'दुखालय' है, तो यहाँ स्थायी सुख कहाँ जैसे औषधालय में दवा",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:21:16Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/17-shreeman-nityaanand-prabhu-aur-haridaas-thaakur-kee-ghar-ghar-harinaam-bhikshaa-leelaa-bolo",
           "startSec": 8461.5,
-          "endSec": 8545.18,
-          "topic": "भगवान से सबको चाहिए, पर भगवान स्वयं किसी को नहीं चाहिए",
+          "endSec": 8546.3,
+          "topic": "श्रीमन् नित्यानंद प्रभु और हरिदास ठाकुर की घर-घर हरिनाम भिक्षा लीला - 'बोलो",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai-shree-bhagavaan-hee-sabake-mool-hain",
-          "clipNumber": "07",
-          "startSec": 10939.5,
-          "endSec": 11018.5,
-          "topic": "जड़ सींचने से पूरा वृक्ष तृप्त होता है - श्री भगवान ही सबके मूल हैं",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/08-sanaatan-dharm-men-deepak-prajvalit-kiyaa-jaataa-hai-bujhaayaa-naheen-jaataa-janmadin-kaa",
-          "clipNumber": "08",
-          "startSec": 11355.0,
-          "endSec": 11416.25,
-          "topic": "सनातन धर्म में दीपक प्रज्वलित किया जाता है, बुझाया नहीं जाता - जन्मदिन का",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-ke-udaaharan-se-samajhen-bhagavaan-maayaa-ke-adheen-naheen-maayaadheesh-hain",
-          "clipNumber": "09",
-          "startSec": 15112.4,
-          "endSec": 15252.18,
-          "topic": "जेलर और कैदी के उदाहरण से समझें - भगवान माया के अधीन नहीं, मायाधीश हैं",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:23:29Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/10-janm-maran-mitaane-vaale-bhagavaan-se-naashavaan-sansaar-kyon-maanganaa",
-          "clipNumber": "10",
-          "startSec": 15252.3,
-          "endSec": 15355.2,
+          "startSec": 8856.6,
+          "endSec": 8936.94,
           "topic": "जन्म-मरण मिटाने वाले भगवान से नाशवान संसार क्यों मांगना",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:06:20Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho-jab-bhagavaan-ke-charanon-kaa-shreshth-ras-mile",
-          "clipNumber": "11",
-          "startSec": null,
-          "endSec": null,
+          "startSec": 10620.4,
+          "endSec": 10662.55,
           "topic": "मन की चंचलता कैसे शांत हो जब भगवान के चरणों का श्रेष्ठ रस मिले",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:07:44Z"
         },
         {
-          "clipId": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-bhajan-ke-lie-hai-kisane-dekhaa-svarg-narak-kyaa-kisee-ne-whatsapp-stetas",
-          "clipNumber": "12",
-          "startSec": null,
-          "endSec": null,
-          "topic": "मनुष्य जीवन भजन के लिए है - 'किसने देखा स्वर्ग-नरक क्या किसी ने WhatsApp स्टेटस",
+          "clipId": "day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang-sansaar-kee-aasakti-ko-hataakar-shree-bhagavaan-v-bhakton",
+          "startSec": 10939.5,
+          "endSec": 11018.5,
+          "topic": "वल्लभाचार्य जी का दिव्य प्रसंग - संसार की आसक्ति को हटाकर श्री भगवान व भक्तों",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:25:34Z"
         },
         {
-          "clipId": "day-2-shrimad-bhagwat-katha/13-kuntee-maataa-kee-bhaavapoorn-stuti-he-prabhu-vipattiyaan-rahen-par-aapakaa-sang-banaa-rahe",
-          "clipNumber": "13",
-          "startSec": null,
-          "endSec": null,
-          "topic": "कुंती माता की भावपूर्ण स्तुति - हे प्रभु, विपत्तियाँ रहें पर आपका संग बना रहे",
+          "clipId": "day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-kaa-bhaavapoorn-charitr-sab-ko-ganne-baantakar-antim-ganne-ke-do",
+          "startSec": 11355.0,
+          "endSec": 11417.34,
+          "topic": "संत तुकाराम जी का भावपूर्ण चरित्र - सब को गन्ने बाँटकर अंतिम गन्ने के दो",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:27:10Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-sanpoorn-divy-aaratee-aaratee-ati-paavan-puraan-kee",
+          "startSec": 15112.4,
+          "endSec": 15252.61,
+          "topic": "श्रीमद् भागवत महापुराण की संपूर्ण दिव्य आरती - 'आरती अति पावन पुराण की।'",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:30:14Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/21-divy-shree-harinaam-sankeertan-hare-krishn-hare-krishn-krishn-krishn-hare-hare-gaur",
+          "startSec": 15252.3,
+          "endSec": 15355.2,
+          "topic": "दिव्य श्री हरिनाम संकीर्तन - 'हरे कृष्ण हरे कृष्ण, कृष्ण कृष्ण हरे हरे।' - गौर",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:32:32Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men",
@@ -587,76 +656,6 @@
           "startSec": null,
           "endSec": null,
           "topic": "सुई के छेद से हाथी निकालने की कथा - भगवान तर्क से नहीं, केवल भक्ति से समझ में",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/15-paavan-bhajan-o-praanee-bhaj-le-raadhe-shyaam-kaam-tere-koee-naa-aavego-sanpoorn-dohon-v",
-          "clipNumber": "15",
-          "startSec": null,
-          "endSec": null,
-          "topic": "पावन भजन - 'ओ प्राणी भज ले राधे श्याम, काम तेरे कोई ना आवेगो।' (संपूर्ण दोहों व",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/16-jab-sansaar-kaa-naam-hee-dukhaalay-hai-to-yahaan-sthaayee-sukh-kahaan-jaise-aushadhaalay-men-davaa",
-          "clipNumber": "16",
-          "startSec": null,
-          "endSec": null,
-          "topic": "जब संसार का नाम ही 'दुखालय' है, तो यहाँ स्थायी सुख कहाँ जैसे औषधालय में दवा",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/17-shreeman-nityaanand-prabhu-aur-haridaas-thaakur-kee-ghar-ghar-harinaam-bhikshaa-leelaa-bolo",
-          "clipNumber": "17",
-          "startSec": null,
-          "endSec": null,
-          "topic": "श्रीमन् नित्यानंद प्रभु और हरिदास ठाकुर की घर-घर हरिनाम भिक्षा लीला - 'बोलो",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang-sansaar-kee-aasakti-ko-hataakar-shree-bhagavaan-v-bhakton",
-          "clipNumber": "18",
-          "startSec": null,
-          "endSec": null,
-          "topic": "वल्लभाचार्य जी का दिव्य प्रसंग - संसार की आसक्ति को हटाकर श्री भगवान व भक्तों",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-kaa-bhaavapoorn-charitr-sab-ko-ganne-baantakar-antim-ganne-ke-do",
-          "clipNumber": "19",
-          "startSec": null,
-          "endSec": null,
-          "topic": "संत तुकाराम जी का भावपूर्ण चरित्र - सब को गन्ने बाँटकर अंतिम गन्ने के दो",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-sanpoorn-divy-aaratee-aaratee-ati-paavan-puraan-kee",
-          "clipNumber": "20",
-          "startSec": null,
-          "endSec": null,
-          "topic": "श्रीमद् भागवत महापुराण की संपूर्ण दिव्य आरती - 'आरती अति पावन पुराण की।'",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-2-shrimad-bhagwat-katha/21-divy-shree-harinaam-sankeertan-hare-krishn-hare-krishn-krishn-krishn-hare-hare-gaur",
-          "clipNumber": "21",
-          "startSec": null,
-          "endSec": null,
-          "topic": "दिव्य श्री हरिनाम संकीर्तन - 'हरे कृष्ण हरे कृष्ण, कृष्ण कृष्ण हरे हरे।' - गौर",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
