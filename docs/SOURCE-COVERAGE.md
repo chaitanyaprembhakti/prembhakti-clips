@@ -1,6 +1,6 @@
 # Source Video & Clip Coverage Ledger
 
-> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T11:05:03Z`
+> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T11:32:23Z`
 > **Rule for all AI Agents:** Before cutting clips from any YouTube video, check this ledger (or run `ledger.py check-overlap`) so no timestamp range or topic is ever cut twice.
 
 - **Total tracked source videos:** 44
@@ -9,12 +9,12 @@
 | Source Video ID | Series / Title | Speaker | Clips Cut | Ranges Covered |
 |---|---|---|---:|---|
 | [`Cal8D-LKMHI`](https://www.youtube.com/watch?v=Cal8D-LKMHI) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `00:15–01:16`, `01:13–02:44` |
-| [`Fmk0o9NqAzs`](https://www.youtube.com/watch?v=Fmk0o9NqAzs) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `09:32–11:21` |
-| [`Mcoq5GRb9AA`](https://www.youtube.com/watch?v=Mcoq5GRb9AA) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:24–02:34` |
+| [`Fmk0o9NqAzs`](https://www.youtube.com/watch?v=Fmk0o9NqAzs) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `09:32–11:24` |
+| [`Mcoq5GRb9AA`](https://www.youtube.com/watch?v=Mcoq5GRb9AA) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:24–02:36` |
 | [`O-0qDiWGCXU`](https://www.youtube.com/watch?v=O-0qDiWGCXU) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:17–01:40` |
 | [`Q0--AVli6TE`](https://www.youtube.com/watch?v=Q0--AVli6TE) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:17–01:40` |
 | [`QsIL6NUwqCY`](https://www.youtube.com/watch?v=QsIL6NUwqCY) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:13–01:09` |
-| [`R2rqraqZhOA`](https://www.youtube.com/watch?v=R2rqraqZhOA) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `07:05–09:25` |
+| [`R2rqraqZhOA`](https://www.youtube.com/watch?v=R2rqraqZhOA) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `07:05–09:27` |
 | [`T-ZjM7mfF94`](https://www.youtube.com/watch?v=T-ZjM7mfF94) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:17–02:47` |
 | [`exHRiFIosBc`](https://www.youtube.com/watch?v=exHRiFIosBc) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `00:14–01:55`, `01:56–02:45` |
 | [`jJAKz9hANVg`](https://www.youtube.com/watch?v=jJAKz9hANVg) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:16–01:42` |
@@ -22,7 +22,7 @@
 | [`u-ZEgDf2uOQ`](https://www.youtube.com/watch?v=u-ZEgDf2uOQ) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `00:15–01:59`, `02:58–04:25` |
 | [`w13AXToaS1g`](https://www.youtube.com/watch?v=w13AXToaS1g) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:15–01:21` |
 | [`y_gwa0WTxKM`](https://www.youtube.com/watch?v=y_gwa0WTxKM) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 3 | `00:46–01:47`, `01:48–02:31`, `02:32–03:34` |
-| [`yveIwKTLAMc`](https://www.youtube.com/watch?v=yveIwKTLAMc) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `05:34–06:51`, `08:36–11:06` |
+| [`yveIwKTLAMc`](https://www.youtube.com/watch?v=yveIwKTLAMc) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `05:34–06:51`, `08:36–11:07` |
 | `local-prabhuji-v01` | WhatsApp Video 2026-12-27 at 6.27.18 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:00–01:09` |
 | `local-prabhuji-v02` | WhatsApp Video 2026-12-27 at 6.27.54 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:01–01:16` |
 | `local-prabhuji-v03` | WhatsApp Video 2026-12-27 at 6.32.19 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:02–01:15` |
