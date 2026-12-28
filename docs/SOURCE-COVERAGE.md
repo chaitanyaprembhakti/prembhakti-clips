@@ -1,6 +1,6 @@
 # Source Video & Clip Coverage Ledger
 
-> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T12:32:32Z`
+> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T14:14:56Z`
 > **Rule for all AI Agents:** Before cutting clips from any YouTube video, check this ledger (or run `ledger.py check-overlap`) so no timestamp range or topic is ever cut twice.
 
 - **Total tracked source videos:** 44
@@ -38,17 +38,17 @@
 | [`YW9m7Grjwoc`](https://www.youtube.com/watch?v=YW9m7Grjwoc) | Day 5 \| श्रीमद् भागवत कथा दमोह \| वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | 18 | `09:40–12:52`, `34:48–36:53`, `37:10–38:24`, `38:26–44:05`, `1:01:12–1:02:00`, `1:17:02–1:18:12`, `1:19:30–1:21:10`, `1:33:07–1:42:37` … (+10 more) |
 | [`m9cEJ-SWXRo`](https://www.youtube.com/watch?v=m9cEJ-SWXRo) | Day 6 \| श्रीमद् भागवत कथा दमोह \| वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज | 12 | `11:55–15:10`, `16:12–20:49`, `20:48–30:20`, `30:19–34:10`, `34:10–41:50`, `43:24–51:29`, `55:26–1:01:47`, `1:01:54–1:07:30` … (+4 more) |
 | [`22YYCpHSkmc`](https://www.youtube.com/watch?v=22YYCpHSkmc) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 3 | `26:07–26:49`, `26:49–27:53`, `29:35–30:35` |
-| [`AgHY0uWVYYA`](https://www.youtube.com/watch?v=AgHY0uWVYYA) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 5 | `11:43–13:00`, `19:51–21:40`, `23:52–24:50`, `33:00–33:26`, `34:45–35:24` |
+| [`AgHY0uWVYYA`](https://www.youtube.com/watch?v=AgHY0uWVYYA) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 5 | `11:43–13:00`, `19:51–21:42`, `23:52–24:53`, `33:00–33:28`, `34:45–35:24` |
 | [`BkpKwfpGVHY`](https://www.youtube.com/watch?v=BkpKwfpGVHY) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `09:54–12:18`, `12:22–14:28` |
-| [`RaAeZ27VBZI`](https://www.youtube.com/watch?v=RaAeZ27VBZI) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 6 | `14:46–16:44`, `16:44–18:12`, `20:59–21:35`, `23:57–24:58`, `37:51–39:01`, `53:58–54:47` |
-| [`TWEDE_Ze8yA`](https://www.youtube.com/watch?v=TWEDE_Ze8yA) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 4 | `00:27–02:35`, `05:54–07:55`, `08:05–09:24`, `09:24–10:06` |
+| [`RaAeZ27VBZI`](https://www.youtube.com/watch?v=RaAeZ27VBZI) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 6 | `14:46–16:44`, `16:44–18:12`, `20:59–21:36`, `23:57–24:59`, `37:51–39:02`, `53:58–54:48` |
+| [`TWEDE_Ze8yA`](https://www.youtube.com/watch?v=TWEDE_Ze8yA) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 4 | `00:27–02:35`, `05:54–07:55`, `08:05–09:24`, `09:24–10:07` |
 | [`Wf6l9OR7V6o`](https://www.youtube.com/watch?v=Wf6l9OR7V6o) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `01:40–03:39`, `03:40–05:08` |
-| [`ery2sHY4m5o`](https://www.youtube.com/watch?v=ery2sHY4m5o) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 4 | `15:37–16:12`, `19:32–20:24`, `24:22–24:56`, `27:00–27:43` |
-| [`g2vpSxSm018`](https://www.youtube.com/watch?v=g2vpSxSm018) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `25:04–26:17`, `32:07–34:28` |
+| [`ery2sHY4m5o`](https://www.youtube.com/watch?v=ery2sHY4m5o) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 4 | `15:37–16:12`, `19:32–20:24`, `24:22–24:57`, `27:00–27:47` |
+| [`g2vpSxSm018`](https://www.youtube.com/watch?v=g2vpSxSm018) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `25:04–26:18`, `32:07–34:28` |
 | [`imOop9D_mbA`](https://www.youtube.com/watch?v=imOop9D_mbA) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `12:23–13:30`, `13:31–16:22` |
 | [`kefOTZr0B58`](https://www.youtube.com/watch?v=kefOTZr0B58) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `02:35–04:58`, `04:58–05:41` |
 | [`r9b4DAqtPeo`](https://www.youtube.com/watch?v=r9b4DAqtPeo) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `01:46–04:12`, `16:30–17:58` |
-| [`uMQslpS9Kp4`](https://www.youtube.com/watch?v=uMQslpS9Kp4) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 3 | `08:18–09:44`, `32:07–33:06`, `39:15–41:44` |
+| [`uMQslpS9Kp4`](https://www.youtube.com/watch?v=uMQslpS9Kp4) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 3 | `08:18–09:44`, `32:07–33:07`, `39:15–41:44` |
 | [`uq9x5vkUI8E`](https://www.youtube.com/watch?v=uq9x5vkUI8E) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 2 | `10:02–12:04`, `24:08–24:54` |
 | [`vWV62DNG-40`](https://www.youtube.com/watch?v=vWV62DNG-40) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 5 | `00:42–01:44`, `18:49–20:03`, `43:57–45:29`, `48:22–49:59`, `52:12–53:30` |
 | [`yny5nGnbY38`](https://www.youtube.com/watch?v=yny5nGnbY38) | Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj | श्रील भक्तिशास्त्री जी महाराज | 1 | `40:27–42:35` |

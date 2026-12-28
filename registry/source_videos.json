@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T12:32:32Z",
+  "updatedAt": "2026-12-28T14:14:56Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -1574,13 +1574,12 @@
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1",
-          "clipNumber": "05",
           "startSec": 2636.8,
           "endSec": 2729.4,
           "topic": "पावन महामंत्र संकीर्तन — हरे कृष्ण हरे राम (हिनौता भाग 1)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:43:23Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai",
@@ -1634,33 +1633,30 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-bhee-shaakaahaaree-hotaa-hai-raasaayanik-andon-kaa-yathaarth",
-          "clipNumber": "07",
           "startSec": 1567.0,
           "endSec": 1608.55,
           "topic": "क्या अंडा भी 'शाकाहारी' होता है रासायनिक अंडों का यथार्थ",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:50:02Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab",
-          "clipNumber": "08",
           "startSec": 1609.15,
-          "endSec": 1672.9,
+          "endSec": 1673.26,
           "topic": "नवरात्रि के 9 दिन व्रत, 10वें दिन अंडा और विसर्जन में शराब",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:51:26Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole",
-          "clipNumber": "09",
           "startSec": 1774.8,
           "endSec": 1835.4,
           "topic": "भागवत वाले पंडित जी दुकान में सिगरेट पीते पकड़े गए तो क्या बोले",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:52:52Z"
         }
       ]
     },
@@ -1684,13 +1680,12 @@
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai",
-          "clipNumber": "11",
           "startSec": 1447.75,
           "endSec": 1493.5,
           "topic": "क्रिकेट-टीवी मन की खुराक है — पर आत्मा की खुराक क्या है",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T12:56:54Z"
         }
       ]
     },
@@ -1704,13 +1699,12 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai",
-          "clipNumber": "12",
           "startSec": 743.25,
           "endSec": 810.4,
           "topic": "तपती सड़क और रेगिस्तान की चमक — यह संसार 'मृगतृष्णा' कैसे है",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:00:49Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj",
@@ -1744,13 +1738,12 @@
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah",
-          "clipNumber": "15",
           "startSec": 220.2,
           "endSec": 308.15,
           "topic": "असली संत-भक्त के 5 लक्षण क्या हैं ('तितिक्षवः कारुणिकाः...')",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:07:29Z"
         }
       ]
     },
@@ -1764,13 +1757,12 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/16-par-upadesh-kushal-bahutere-ham-kisee-ke-kalyaan-ke-thekedaar-naheen-aacharan-hee-asalee-bhaashan",
-          "clipNumber": "16",
           "startSec": 1504.0,
-          "endSec": 1577.15,
+          "endSec": 1577.51,
           "topic": "'पर उपदेश कुशल बहुतेरे' — हम किसी के कल्याण के ठेकेदार नहीं! आचरण ही असली भाषण",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:14:30Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/17-bhagavaan-kee-kripaa-sab-par-baraabar-barasatee-hai-par-ulte-rakhe-ghare-men-paanee-kaise-bhare",
@@ -1794,23 +1786,21 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/18-jeene-ke-lie-khaanaa-vs-khaane-ke-lie-jeenaa-sansaar-kaa-nashaa-banaam-bhagavaan-kee-kathaa",
-          "clipNumber": "18",
           "startSec": 105.9,
-          "endSec": 251.5,
+          "endSec": 251.72,
           "topic": "जीने के लिए खाना vs खाने के लिए जीना — संसार का नशा बनाम भगवान की कथा",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:20:24Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you",
-          "clipNumber": "19",
           "startSec": 989.6,
           "endSec": 1077.5,
           "topic": "बर्थडे और स्वर्ण जयंती मनाते हैं — पर क्या सच में उम्र घट नहीं रही ('Happy Birthday to You",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:22:40Z"
         }
       ]
     },
@@ -1824,43 +1814,39 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/20-meeraabaaee-kaa-ajar-amar-suhaag-aise-pati-ko-kyaa-varoon-jo-janme-mar-jaae",
-          "clipNumber": "20",
           "startSec": 27.45,
           "endSec": 154.8,
           "topic": "मीराबाई का अजर-अमर सुहाग 'ऐसे पति को क्या वरूँ जो जन्मे-मर जाए!'",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:27:57Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/22-jaake-priy-n-raam-vaidehee-prahlaad-vibheeshan-aur-bharat-jee-kaa-anany-tyaag",
-          "clipNumber": "22",
           "startSec": 354.5,
           "endSec": 474.85,
           "topic": "जाके प्रिय न राम वैदेही — प्रह्लाद, विभीषण और भरत जी का अनन्य त्याग",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:32:16Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/23-bali-ne-guru-shukraachaary-kee-baat-kyon-n-maanee-bhagavaan-vaaman-kaa-prasang",
-          "clipNumber": "23",
           "startSec": 484.8,
           "endSec": 564.45,
           "topic": "बलि ने गुरु शुक्राचार्य की बात क्यों न मानी भगवान वामन का प्रसंग",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:34:27Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/21-jindaa-guru-bane-hain-bhagavaan-aur-bhar-rahe-hain-jel-dharm-paakhand-naheen-ham-paakhandee-hain",
-          "clipNumber": "21",
           "startSec": 564.45,
-          "endSec": 606.43,
+          "endSec": 606.74,
           "topic": "जिंदा गुरु बने हैं भगवान और भर रहे हैं जेल — धर्म पाखंड नहीं, हम पाखंडी हैं!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:29:04Z"
         }
       ]
     },
@@ -1884,13 +1870,12 @@
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam",
-          "clipNumber": "25",
           "startSec": 741.6,
-          "endSec": 867.75,
+          "endSec": 868.08,
           "topic": "कुत्ता-बिल्ली भी बनूँ तो आपके भक्त के घर जन्म हो! ('ममोत्तमश्लोकजनेषु सख्यम्')",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:41:50Z"
         }
       ]
     },
@@ -1934,33 +1919,30 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang",
-          "clipNumber": "28",
           "startSec": 498.3,
           "endSec": 584.2,
           "topic": "भक्त के आधीन भगवान — 'निरपेक्षं मुनिं शांतं' (अम्बरीष और दुर्वासा प्रसंग)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:44:14Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-tab-aataa-hai-jab-sabakaa-ek-hee-uddeshy-ho-bhagavaan",
-          "clipNumber": "29",
           "startSec": 1927.3,
-          "endSec": 1986.5,
+          "endSec": 1987.01,
           "topic": "रामराज्य तब आता है जब सबका एक ही उद्देश्य हो — भगवान!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:45:53Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai",
-          "clipNumber": "30",
           "startSec": 2354.8,
-          "endSec": 2504.0,
+          "endSec": 2504.38,
           "topic": "तुलसीदास जी ने राम और कृष्ण में भेद नहीं किया — 'मथुरा' में भी 'राम' है!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:50:03Z"
         }
       ]
     },
@@ -1974,53 +1956,48 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-aajakal-log-eksarasaaij-ko-hee-bhajan-samajh-baithe-hain-bhajan-kyaa-hotaa-hai",
-          "clipNumber": "31",
           "startSec": 702.6,
-          "endSec": 780.2,
+          "endSec": 780.36,
           "topic": "आजकल लोग एक्सरसाइज को ही भजन समझ बैठे हैं — भजन क्या होता है",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:51:50Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa",
-          "clipNumber": "32",
           "startSec": 1191.0,
-          "endSec": 1300.1,
+          "endSec": 1302.49,
           "topic": "बंदर और बया चिड़िया की कथा — कुपात्र को उपदेश देने का फल ('सीख न दीजै बाँदरा')",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:54:52Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa",
-          "clipNumber": "33",
           "startSec": 1432.5,
-          "endSec": 1489.8,
+          "endSec": 1492.95,
           "topic": "मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी ने कंस को क्या समझाया",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:56:16Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan",
-          "clipNumber": "34",
           "startSec": 1980.4,
-          "endSec": 2006.4,
+          "endSec": 2007.58,
           "topic": "भगवान तो मदारियों के भी महामदारी हैं! (द्रौपदी चीर और रूमाल का उदाहरण)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:57:10Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate",
-          "clipNumber": "35",
           "startSec": 2085.0,
           "endSec": 2124.2,
           "topic": "वृन्दावनं परित्यज्य पादमेकं न गच्छति — नंद-नंदन श्रीकृष्ण वृन्दावन क्यों नहीं छोड़ते",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T13:58:08Z"
         }
       ]
     },
@@ -2034,63 +2011,57 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang",
-          "clipNumber": "36",
           "startSec": 886.1,
-          "endSec": 1004.0,
+          "endSec": 1004.08,
           "topic": "पूतना को देखकर श्रीकृष्ण ने आँखें क्यों बंद कर लीं (रत्नावली का पूर्वजन्म प्रसंग)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:01:04Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang",
-          "clipNumber": "37",
           "startSec": 1004.2,
           "endSec": 1092.5,
           "topic": "माखन-मिश्री खाने आया हूँ, पहले ही ज़हर पिलाने आ गई! — श्रीकृष्ण और भोलेनाथ वाला प्रसंग",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:03:16Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh",
-          "clipNumber": "38",
           "startSec": 1259.05,
-          "endSec": 1295.35,
+          "endSec": 1295.74,
           "topic": "राक्षसी पूतना की चिता से अगर-तगर की सुगंध क्यों आई — भगवान का स्पर्श",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:04:20Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain",
-          "clipNumber": "39",
           "startSec": 1437.05,
-          "endSec": 1497.95,
+          "endSec": 1498.84,
           "topic": "तृणावर्त दैत्य क्यों घबराया — 'मेरे भक्त पत्थर में भी भगवान देखते हैं!'",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:06:01Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love",
-          "clipNumber": "40",
           "startSec": 2270.65,
-          "endSec": 2341.45,
+          "endSec": 2341.92,
           "topic": "आज कहते 'I Love You', कल कहते 'I Leave You' — भगवान से असली Divine Love!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:07:59Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-bhagavaan-sirph-prem-ke-bandhan-men-bandhate-hain-kyon-paraa-naam-daamodar",
-          "clipNumber": "41",
           "startSec": 3237.9,
-          "endSec": 3286.95,
+          "endSec": 3288.12,
           "topic": "भगवान सिर्फ प्रेम के बंधन में बंधते हैं — क्यों पड़ा नाम 'दामोदर'",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:09:41Z"
         }
       ]
     },
@@ -2104,43 +2075,39 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/44-saanp-kee-aankh-se-kaimaraa-aur-daant-se-injekshan-kee-suee-kaa-aavishkaar",
-          "clipNumber": "44",
           "startSec": 937.4,
-          "endSec": 971.55,
+          "endSec": 972.32,
           "topic": "सांप की आंख से कैमरा और दांत से इंजेक्शन की सुई का आविष्कार!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:13:33Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy",
-          "clipNumber": "42",
           "startSec": 1172.1,
           "endSec": 1224.25,
           "topic": "बंसी की तपस्या — दिन-रात श्रीकृष्ण के अधरों पर विराजने का रहस्य",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:11:14Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-preeti-kare-pardaa-kare-preeti-naheen-anareeti-bhagavaan-se-nishkapat-prem",
-          "clipNumber": "43",
           "startSec": 1462.35,
-          "endSec": 1496.05,
+          "endSec": 1496.58,
           "topic": "प्रीति करे पर्दा करे, प्रीति नहीं अनरीति — भगवान से निष्कपट प्रेम!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:12:25Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain",
-          "clipNumber": "45",
           "startSec": 1620.15,
-          "endSec": 1662.75,
+          "endSec": 1666.65,
           "topic": "देवी-देवता और साक्षात भगवान में क्या अंतर है — प्रेम और मोक्ष केवल भगवान देते हैं!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:14:56Z"
         }
       ]
     }
