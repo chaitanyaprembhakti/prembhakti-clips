@@ -1,6 +1,6 @@
 # Source Video & Clip Coverage Ledger
 
-> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T11:32:23Z`
+> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T11:41:39Z`
 > **Rule for all AI Agents:** Before cutting clips from any YouTube video, check this ledger (or run `ledger.py check-overlap`) so no timestamp range or topic is ever cut twice.
 
 - **Total tracked source videos:** 44
@@ -8,7 +8,7 @@
 
 | Source Video ID | Series / Title | Speaker | Clips Cut | Ranges Covered |
 |---|---|---|---:|---|
-| [`Cal8D-LKMHI`](https://www.youtube.com/watch?v=Cal8D-LKMHI) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `00:15–01:16`, `01:13–02:44` |
+| [`Cal8D-LKMHI`](https://www.youtube.com/watch?v=Cal8D-LKMHI) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `00:15–01:19`, `01:13–02:44` |
 | [`Fmk0o9NqAzs`](https://www.youtube.com/watch?v=Fmk0o9NqAzs) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `09:32–11:24` |
 | [`Mcoq5GRb9AA`](https://www.youtube.com/watch?v=Mcoq5GRb9AA) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:24–02:36` |
 | [`O-0qDiWGCXU`](https://www.youtube.com/watch?v=O-0qDiWGCXU) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:17–01:40` |

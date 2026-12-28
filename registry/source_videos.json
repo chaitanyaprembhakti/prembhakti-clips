@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T11:32:23Z",
+  "updatedAt": "2026-12-28T11:41:39Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -109,13 +109,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-short-updesh/07-harinaam-men-hamase-ye-10-naamaaparaadh-kaise-ho-jaate-hain",
-          "clipNumber": "07",
           "startSec": 15.2,
-          "endSec": 76.0,
+          "endSec": 78.77,
           "topic": "हरिनाम में हमसे ये 10 नामापराध कैसे हो जाते हैं",
           "releaseTag": "bhaktishastri-short-updesh",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:38:55Z"
         },
         {
           "clipId": "bhaktishastri-short-updesh/08-naamaaparaadh-se-vishuddh-harinaam-tak-kaise-pahunchen",
@@ -198,13 +197,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-short-updesh/12-chaar-yug-aur-bhagavatpraapti-ke-4-mahaasaadhan-kaliyug-kee-sabase-baree-kripaa",
-          "clipNumber": "12",
           "startSec": 15.1,
-          "endSec": 119.2,
+          "endSec": 119.44,
           "topic": "चार युग और भगवत्प्राप्ति के 4 महासाधन — कलियुग की सबसे बड़ी कृपा",
           "releaseTag": "bhaktishastri-short-updesh",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:41:39Z"
         },
         {
           "clipId": "bhaktishastri-short-updesh/13-krishn-aur-raam-anaadi-hain-kaliyug-ke-hare-krishn-mahaamantr-kaa-marm",
