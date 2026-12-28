@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T10:10:20Z",
+  "updatedAt": "2026-12-28T11:05:03Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -381,14 +381,40 @@
           "uploaded": true
         },
         {
-          "clipId": "day-1-shrimad-bhagwat-katha/02-shreemad-bhaagavat-kaa-asalee-marm-bhagavaan-aur-bhakti-tathaa-chaar-svayan-pratishthit-shree",
-          "clipNumber": "02",
-          "startSec": 305.0,
-          "endSec": 523.02,
-          "topic": "श्रीमद् भागवत का असली मर्म (भगवान और भक्ति) तथा चार स्वयं प्रतिष्ठित श्री",
+          "clipId": "day-1-shrimad-bhagwat-katha/07-kaun-saa-dharm-sahee-aur-kaun-saa-paakhand-ved-shreemad-bhaagavat-geetaa-aur-raamacharitamaanas-kee",
+          "startSec": 45.5,
+          "endSec": 131.55,
+          "topic": "कौन सा धर्म सही और कौन सा पाखंड वेद, श्रीमद् भागवत, गीता और रामचरितमानस की",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:05:03Z"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/03-bhaag-1-shankheshvar-mahaaraaj-kaa-adbhut-drishtaant-binaa-soche-samajhe-bherachaal-aur-andhavishvaas",
+          "startSec": 305.0,
+          "endSec": 419.08,
+          "topic": "'शंखेश्वर महाराज' का अद्भुत दृष्टांत - बिना सोचे-समझे भेड़चाल और अंधविश्वास",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:59:18Z"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/03-bhaag-2-shankheshvar-mahaaraaj-kaa-adbhut-drishtaant-binaa-soche-samajhe-bherachaal-aur-andhavishvaas",
+          "startSec": 415.88,
+          "endSec": 524.19,
+          "topic": "'शंखेश्वर महाराज' का अद्भुत दृष्टांत - बिना सोचे-समझे भेड़चाल और अंधविश्वास",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:01:52Z"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/01-kyaa-mahaabhaarat-ghar-men-rakhane-se-laraaee-hotee-hai-is-kudhaaranaa-kaa-shaastrasammat-saty-jaanen",
+          "startSec": 676.0,
+          "endSec": 700.6,
+          "topic": "क्या महाभारत घर में रखने से लड़ाई होती है इस कुधारणा का शास्त्रसम्मत सत्य जानें",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:52:45Z"
         },
         {
           "clipId": "day-1-shrimad-bhagwat-katha/05-kathaa-manoranjan-ke-lie-naheen-aatmaranjan-aur-aatm-kalyaan-ke-lie-hotee-hai",
@@ -412,33 +438,21 @@
         },
         {
           "clipId": "day-1-shrimad-bhagwat-katha/06-chaaron-vedon-kaa-saar-navaneet-makkhan-hee-shreemad-bhaagavat-mahaapuraan-hai",
-          "clipNumber": "06",
           "startSec": 1519.0,
-          "endSec": 1561.7,
+          "endSec": 1558.67,
           "topic": "चारों वेदों का सार नवनीत (मक्खन) ही श्रीमद् भागवत महापुराण है",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T11:02:59Z"
         },
         {
-          "clipId": "day-1-shrimad-bhagwat-katha/01-kyaa-mahaabhaarat-ghar-men-rakhane-se-laraaee-hotee-hai-is-kudhaaranaa-kaa-shaastrasammat-saty-jaanen",
-          "clipNumber": "01",
+          "clipId": "day-1-shrimad-bhagwat-katha/02-shreemad-bhaagavat-kaa-asalee-marm-bhagavaan-aur-bhakti-tathaa-chaar-svayan-pratishthit-shree",
           "startSec": 1559.8,
           "endSec": 1641.95,
-          "topic": "क्या महाभारत घर में रखने से लड़ाई होती है इस कुधारणा का शास्त्रसम्मत सत्य जानें",
+          "topic": "श्रीमद् भागवत का असली मर्म (भगवान और भक्ति) तथा चार स्वयं प्रतिष्ठित श्री",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
-        },
-        {
-          "clipId": "day-1-shrimad-bhagwat-katha/07-kaun-saa-dharm-sahee-aur-kaun-saa-paakhand-ved-shreemad-bhaagavat-geetaa-aur-raamacharitamaanas-kee",
-          "clipNumber": "07",
-          "startSec": null,
-          "endSec": null,
-          "topic": "कौन सा धर्म सही और कौन सा पाखंड वेद, श्रीमद् भागवत, गीता और रामचरितमानस की",
-          "releaseTag": "day-1-shrimad-bhagwat-katha",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:56:05Z"
         }
       ]
     },
