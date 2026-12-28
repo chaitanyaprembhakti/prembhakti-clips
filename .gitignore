@@ -1,8 +1,11 @@
 # Ignore everything by default so video clips, caches, local scripts, and secrets are never committed.
 *
 
-# Allowlist only documentation and repository config
+# Allowlist only documentation, agent rules, and lightweight JSON registries
 !.gitignore
 !README.md
+!AGENTS.md
 !docs/
 !docs/**
+!registry/
+!registry/*.json

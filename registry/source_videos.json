@@ -1,0 +1,2156 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-28T09:01:40Z",
+  "videos": {
+    "y_gwa0WTxKM": {
+      "videoId": "y_gwa0WTxKM",
+      "url": "https://www.youtube.com/watch?v=y_gwa0WTxKM",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/01-teerthon-men-jaane-se-shaanti-kyon-naheen-milatee",
+          "clipNumber": "01",
+          "startSec": 46.26,
+          "endSec": 107.0,
+          "topic": "तीर्थों में जाने से शांति क्यों नहीं मिलती",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/02-jab-naarad-jee-kaliyug-ke-aashramon-men-pahunche-to-kyaa-dekhaa",
+          "clipNumber": "02",
+          "startSec": 107.75,
+          "endSec": 151.4,
+          "topic": "जब नारद जी कलियुग के आश्रमों में पहुँचे — तो क्या देखा",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/03-kaliyug-kaa-grihasth-jeevan-ghar-men-saale-saahab-salaahakaar",
+          "clipNumber": "03",
+          "startSec": 152.35,
+          "endSec": 213.7,
+          "topic": "कलियुग का गृहस्थ जीवन — घर में साले साहब सलाहकार!",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "QsIL6NUwqCY": {
+      "videoId": "QsIL6NUwqCY",
+      "url": "https://www.youtube.com/watch?v=QsIL6NUwqCY",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/04-jeev-kaa-param-dharm-kyaa-hai-shreemadbhaagavat-kaa-mool-sootr",
+          "clipNumber": "04",
+          "startSec": 13.45,
+          "endSec": 69.1,
+          "topic": "जीव का परम धर्म क्या है श्रीमद्भागवत का मूल सूत्र",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "O-0qDiWGCXU": {
+      "videoId": "O-0qDiWGCXU",
+      "url": "https://www.youtube.com/watch?v=O-0qDiWGCXU",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/05-maan-pratham-guru-naaree-sammaan-aur-ghar-men-sadgun-kaise-aate-hain",
+          "clipNumber": "05",
+          "startSec": 16.95,
+          "endSec": 100.4,
+          "topic": "माँ प्रथम गुरु — नारी सम्मान और घर में सद्गुण कैसे आते हैं",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "Q0--AVli6TE": {
+      "videoId": "Q0--AVli6TE",
+      "url": "https://www.youtube.com/watch?v=Q0--AVli6TE",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/06-vivaah-kaa-asalee-uddeshy-kyaa-hai-jananee-jane-to-bhaktajan",
+          "clipNumber": "06",
+          "startSec": 16.55,
+          "endSec": 100.15,
+          "topic": "विवाह का असली उद्देश्य क्या है — 'जननी जने तो भक्तजन'",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "Cal8D-LKMHI": {
+      "videoId": "Cal8D-LKMHI",
+      "url": "https://www.youtube.com/watch?v=Cal8D-LKMHI",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/07-harinaam-men-hamase-ye-10-naamaaparaadh-kaise-ho-jaate-hain",
+          "clipNumber": "07",
+          "startSec": 15.2,
+          "endSec": 76.0,
+          "topic": "हरिनाम में हमसे ये 10 नामापराध कैसे हो जाते हैं",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/08-naamaaparaadh-se-vishuddh-harinaam-tak-kaise-pahunchen",
+          "clipNumber": "08",
+          "startSec": 73.1,
+          "endSec": 164.25,
+          "topic": "नामापराध से विशुद्ध हरिनाम तक कैसे पहुँचें",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "w13AXToaS1g": {
+      "videoId": "w13AXToaS1g",
+      "url": "https://www.youtube.com/watch?v=w13AXToaS1g",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/09-bhagavaan-ko-bhog-kyon-lagaaen-jab-vo-khaate-naheen-to",
+          "clipNumber": "09",
+          "startSec": 15.25,
+          "endSec": 81.1,
+          "topic": "भगवान को भोग क्यों लगाएँ जब वो खाते नहीं तो!",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "sI-o9jfUQc4": {
+      "videoId": "sI-o9jfUQc4",
+      "url": "https://www.youtube.com/watch?v=sI-o9jfUQc4",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/10-naukaree-vyaapaar-karate-hue-bhagavaan-kee-bhakti-kaise-karen",
+          "clipNumber": "10",
+          "startSec": 13.7,
+          "endSec": 62.45,
+          "topic": "नौकरी-व्यापार करते हुए भगवान की भक्ति कैसे करें",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "jJAKz9hANVg": {
+      "videoId": "jJAKz9hANVg",
+      "url": "https://www.youtube.com/watch?v=jJAKz9hANVg",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/11-bhagavaan-keval-prem-ke-bhookhe-hain-last-naheen-divaain-lav",
+          "clipNumber": "11",
+          "startSec": 16.35,
+          "endSec": 101.6,
+          "topic": "भगवान केवल प्रेम के भूखे हैं — लस्ट नहीं, डिवाइन लव!",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "u-ZEgDf2uOQ": {
+      "videoId": "u-ZEgDf2uOQ",
+      "url": "https://www.youtube.com/watch?v=u-ZEgDf2uOQ",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/12-chaar-yug-aur-bhagavatpraapti-ke-4-mahaasaadhan-kaliyug-kee-sabase-baree-kripaa",
+          "clipNumber": "12",
+          "startSec": 15.1,
+          "endSec": 119.2,
+          "topic": "चार युग और भगवत्प्राप्ति के 4 महासाधन — कलियुग की सबसे बड़ी कृपा",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/13-krishn-aur-raam-anaadi-hain-kaliyug-ke-hare-krishn-mahaamantr-kaa-marm",
+          "clipNumber": "13",
+          "startSec": 178.15,
+          "endSec": 265.05,
+          "topic": "कृष्ण और राम अनादि हैं — कलियुग के 'हरे कृष्ण महामंत्र' का मर्म",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "exHRiFIosBc": {
+      "videoId": "exHRiFIosBc",
+      "url": "https://www.youtube.com/watch?v=exHRiFIosBc",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/14-shareer-man-aur-aatmaa-kee-khuraak-bhaagavat-kathaa-kise-achchhee-lagatee-hai",
+          "clipNumber": "14",
+          "startSec": 13.8,
+          "endSec": 114.8,
+          "topic": "शरीर, मन और आत्मा की खुराक — भागवत कथा किसे अच्छी लगती है",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen",
+          "clipNumber": "15",
+          "startSec": 115.6,
+          "endSec": 165.45,
+          "topic": "मैं शरीर नहीं हूँ — मेरा हाथ दुखता है, मैं नहीं!",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "R2rqraqZhOA": {
+      "videoId": "R2rqraqZhOA",
+      "url": "https://www.youtube.com/watch?v=R2rqraqZhOA",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/16-bhagavaan-jagannaath-jee-ke-bare-netr-aur-adhoore-haathon-kaa-adbhut-rahasy",
+          "clipNumber": "16",
+          "startSec": 424.9,
+          "endSec": 564.85,
+          "topic": "भगवान जगन्नाथ जी के बड़े नेत्र और अधूरे हाथों का अद्भुत रहस्य!",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "T-ZjM7mfF94": {
+      "videoId": "T-ZjM7mfF94",
+      "url": "https://www.youtube.com/watch?v=T-ZjM7mfF94",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/17-hindoo-panchaang-kaa-adbhut-vijnyaan-adhikamaas-kyon-aataa-hai",
+          "clipNumber": "17",
+          "startSec": 17.0,
+          "endSec": 166.75,
+          "topic": "हिन्दू पंचांग का अद्भुत विज्ञान — अधिकमास क्यों आता है",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "Mcoq5GRb9AA": {
+      "videoId": "Mcoq5GRb9AA",
+      "url": "https://www.youtube.com/watch?v=Mcoq5GRb9AA",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan",
+          "clipNumber": "18",
+          "startSec": 24.5,
+          "endSec": 154.4,
+          "topic": "गुरुदेव कृपा बिन्दु दिया करो — परम पावन वैष्णव भजन एवं आशीर्वचन",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "yveIwKTLAMc": {
+      "videoId": "yveIwKTLAMc",
+      "url": "https://www.youtube.com/watch?v=yveIwKTLAMc",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai",
+          "clipNumber": "19",
+          "startSec": 334.2,
+          "endSec": 411.05,
+          "topic": "एकादशी में अन्न व फलाहार का असली शास्त्रीय नियम क्या है",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai",
+          "clipNumber": "20",
+          "startSec": 515.75,
+          "endSec": 665.6,
+          "topic": "निर्जला एकादशी का वास्तविक व वैज्ञानिक रहस्य — 'उपवास' क्या है",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "Fmk0o9NqAzs": {
+      "videoId": "Fmk0o9NqAzs",
+      "url": "https://www.youtube.com/watch?v=Fmk0o9NqAzs",
+      "title": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran",
+          "clipNumber": "21",
+          "startSec": 572.2,
+          "endSec": 681.35,
+          "topic": "भागीरथ की तपस्या व माँ गंगा का शिव जी की जटाओं में अवतरण",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "5aDpCb1Onps": {
+      "videoId": "5aDpCb1Onps",
+      "url": "https://www.youtube.com/watch?v=5aDpCb1Onps",
+      "title": "Day 1 | श्रीमद् भागवत कथा दमोह | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "speaker": "वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "series": "Day 1 - Shrimad Bhagwat Katha",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/04-shreeman-chaitany-mahaaprabhu-jee-kaa-paavan-avataran-kaliyug-dharm-harinaam-sankeertan-aur",
+          "clipNumber": "04",
+          "startSec": 45.5,
+          "endSec": 131.55,
+          "topic": "श्रीमन् चैतन्य महाप्रभु जी का पावन अवतरण, कलियुग धर्म हरिनाम संकीर्तन और",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/02-shreemad-bhaagavat-kaa-asalee-marm-bhagavaan-aur-bhakti-tathaa-chaar-svayan-pratishthit-shree",
+          "clipNumber": "02",
+          "startSec": 305.0,
+          "endSec": 523.02,
+          "topic": "श्रीमद् भागवत का असली मर्म (भगवान और भक्ति) तथा चार स्वयं प्रतिष्ठित श्री",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/05-kathaa-manoranjan-ke-lie-naheen-aatmaranjan-aur-aatm-kalyaan-ke-lie-hotee-hai",
+          "clipNumber": "05",
+          "startSec": 1062.8,
+          "endSec": 1157.5,
+          "topic": "कथा मनोरंजन के लिए नहीं, आत्मरंजन और आत्म-कल्याण के लिए होती है",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-kaa-adbhut-drishtaant-binaa-soche-samajhe-bherachaal-aur-andhavishvaas",
+          "clipNumber": "03",
+          "startSec": 1519.0,
+          "endSec": 1558.55,
+          "topic": "'शंखेश्वर महाराज' का अद्भुत दृष्टांत - बिना सोचे-समझे भेड़चाल और अंधविश्वास",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/06-chaaron-vedon-kaa-saar-navaneet-makkhan-hee-shreemad-bhaagavat-mahaapuraan-hai",
+          "clipNumber": "06",
+          "startSec": 1519.0,
+          "endSec": 1561.7,
+          "topic": "चारों वेदों का सार नवनीत (मक्खन) ही श्रीमद् भागवत महापुराण है",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/01-kyaa-mahaabhaarat-ghar-men-rakhane-se-laraaee-hotee-hai-is-kudhaaranaa-kaa-shaastrasammat-saty-jaanen",
+          "clipNumber": "01",
+          "startSec": 1559.8,
+          "endSec": 1641.95,
+          "topic": "क्या महाभारत घर में रखने से लड़ाई होती है इस कुधारणा का शास्त्रसम्मत सत्य जानें",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/07-kaun-saa-dharm-sahee-aur-kaun-saa-paakhand-ved-shreemad-bhaagavat-geetaa-aur-raamacharitamaanas-kee",
+          "clipNumber": "07",
+          "startSec": null,
+          "endSec": null,
+          "topic": "कौन सा धर्म सही और कौन सा पाखंड वेद, श्रीमद् भागवत, गीता और रामचरितमानस की",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "VOA5GyQ2hpA": {
+      "videoId": "VOA5GyQ2hpA",
+      "url": "https://www.youtube.com/watch?v=VOA5GyQ2hpA",
+      "title": "Day 2 | श्रीमद् भागवत कथा दमोह | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "speaker": "वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "series": "Day 2 - Shrimad Bhagwat Katha",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/02-javaanee-se-hee-bhajan-kaa-abhyaas-kyon-zarooree-hai-burhaape-men-bhajan-naheen-hotaa",
+          "clipNumber": "02",
+          "startSec": 461.5,
+          "endSec": 519.4,
+          "topic": "जवानी से ही भजन का अभ्यास क्यों ज़रूरी है बुढ़ापे में भजन नहीं होता",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/01-do-baaten-kabhee-mat-bhoolanaa-ek-mrityu-ko-dooje-shree-bhagavaan-ko",
+          "clipNumber": "01",
+          "startSec": 1146.3,
+          "endSec": 1188.0,
+          "topic": "दो बातें कभी मत भूलना - एक मृत्यु को, दूजे श्री भगवान को",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/03-duniyaa-kee-plaaning-pal-bhar-men-dharee-rah-jaatee-hai-jeevan-kaa-ek-kshan-bhee-nishchit-naheen",
+          "clipNumber": "03",
+          "startSec": 4490.0,
+          "endSec": 4681.42,
+          "topic": "दुनिया की प्लानिंग पल भर में धरी रह जाती है - जीवन का एक क्षण भी निश्चित नहीं",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain-deh-aur-sansaar-kaa-saty",
+          "clipNumber": "04",
+          "startSec": 4805.0,
+          "endSec": 4956.25,
+          "topic": "जा दिन ये मन पंछी उड़ जइहैं - देह और संसार का सत्य",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/05-jo-praarabdh-men-hai-vo-jangal-men-bhee-mil-jaaegaa-aavashyakataa-se-adhik-moh-kyon",
+          "clipNumber": "05",
+          "startSec": 6953.0,
+          "endSec": 7040.12,
+          "topic": "जो प्रारब्ध में है वो जंगल में भी मिल जाएगा - आवश्यकता से अधिक मोह क्यों",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/06-bhagavaan-se-sabako-chaahie-par-bhagavaan-svayan-kisee-ko-naheen-chaahie",
+          "clipNumber": "06",
+          "startSec": 8461.5,
+          "endSec": 8545.18,
+          "topic": "भगवान से सबको चाहिए, पर भगवान स्वयं किसी को नहीं चाहिए",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai-shree-bhagavaan-hee-sabake-mool-hain",
+          "clipNumber": "07",
+          "startSec": 10939.5,
+          "endSec": 11018.5,
+          "topic": "जड़ सींचने से पूरा वृक्ष तृप्त होता है - श्री भगवान ही सबके मूल हैं",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/08-sanaatan-dharm-men-deepak-prajvalit-kiyaa-jaataa-hai-bujhaayaa-naheen-jaataa-janmadin-kaa",
+          "clipNumber": "08",
+          "startSec": 11355.0,
+          "endSec": 11416.25,
+          "topic": "सनातन धर्म में दीपक प्रज्वलित किया जाता है, बुझाया नहीं जाता - जन्मदिन का",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-ke-udaaharan-se-samajhen-bhagavaan-maayaa-ke-adheen-naheen-maayaadheesh-hain",
+          "clipNumber": "09",
+          "startSec": 15112.4,
+          "endSec": 15252.18,
+          "topic": "जेलर और कैदी के उदाहरण से समझें - भगवान माया के अधीन नहीं, मायाधीश हैं",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/10-janm-maran-mitaane-vaale-bhagavaan-se-naashavaan-sansaar-kyon-maanganaa",
+          "clipNumber": "10",
+          "startSec": 15252.3,
+          "endSec": 15355.2,
+          "topic": "जन्म-मरण मिटाने वाले भगवान से नाशवान संसार क्यों मांगना",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho-jab-bhagavaan-ke-charanon-kaa-shreshth-ras-mile",
+          "clipNumber": "11",
+          "startSec": null,
+          "endSec": null,
+          "topic": "मन की चंचलता कैसे शांत हो जब भगवान के चरणों का श्रेष्ठ रस मिले",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-bhajan-ke-lie-hai-kisane-dekhaa-svarg-narak-kyaa-kisee-ne-whatsapp-stetas",
+          "clipNumber": "12",
+          "startSec": null,
+          "endSec": null,
+          "topic": "मनुष्य जीवन भजन के लिए है - 'किसने देखा स्वर्ग-नरक क्या किसी ने WhatsApp स्टेटस",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/13-kuntee-maataa-kee-bhaavapoorn-stuti-he-prabhu-vipattiyaan-rahen-par-aapakaa-sang-banaa-rahe",
+          "clipNumber": "13",
+          "startSec": null,
+          "endSec": null,
+          "topic": "कुंती माता की भावपूर्ण स्तुति - हे प्रभु, विपत्तियाँ रहें पर आपका संग बना रहे",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men",
+          "clipNumber": "14",
+          "startSec": null,
+          "endSec": null,
+          "topic": "सुई के छेद से हाथी निकालने की कथा - भगवान तर्क से नहीं, केवल भक्ति से समझ में",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/15-paavan-bhajan-o-praanee-bhaj-le-raadhe-shyaam-kaam-tere-koee-naa-aavego-sanpoorn-dohon-v",
+          "clipNumber": "15",
+          "startSec": null,
+          "endSec": null,
+          "topic": "पावन भजन - 'ओ प्राणी भज ले राधे श्याम, काम तेरे कोई ना आवेगो।' (संपूर्ण दोहों व",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/16-jab-sansaar-kaa-naam-hee-dukhaalay-hai-to-yahaan-sthaayee-sukh-kahaan-jaise-aushadhaalay-men-davaa",
+          "clipNumber": "16",
+          "startSec": null,
+          "endSec": null,
+          "topic": "जब संसार का नाम ही 'दुखालय' है, तो यहाँ स्थायी सुख कहाँ जैसे औषधालय में दवा",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/17-shreeman-nityaanand-prabhu-aur-haridaas-thaakur-kee-ghar-ghar-harinaam-bhikshaa-leelaa-bolo",
+          "clipNumber": "17",
+          "startSec": null,
+          "endSec": null,
+          "topic": "श्रीमन् नित्यानंद प्रभु और हरिदास ठाकुर की घर-घर हरिनाम भिक्षा लीला - 'बोलो",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang-sansaar-kee-aasakti-ko-hataakar-shree-bhagavaan-v-bhakton",
+          "clipNumber": "18",
+          "startSec": null,
+          "endSec": null,
+          "topic": "वल्लभाचार्य जी का दिव्य प्रसंग - संसार की आसक्ति को हटाकर श्री भगवान व भक्तों",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-kaa-bhaavapoorn-charitr-sab-ko-ganne-baantakar-antim-ganne-ke-do",
+          "clipNumber": "19",
+          "startSec": null,
+          "endSec": null,
+          "topic": "संत तुकाराम जी का भावपूर्ण चरित्र - सब को गन्ने बाँटकर अंतिम गन्ने के दो",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-sanpoorn-divy-aaratee-aaratee-ati-paavan-puraan-kee",
+          "clipNumber": "20",
+          "startSec": null,
+          "endSec": null,
+          "topic": "श्रीमद् भागवत महापुराण की संपूर्ण दिव्य आरती - 'आरती अति पावन पुराण की।'",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/21-divy-shree-harinaam-sankeertan-hare-krishn-hare-krishn-krishn-krishn-hare-hare-gaur",
+          "clipNumber": "21",
+          "startSec": null,
+          "endSec": null,
+          "topic": "दिव्य श्री हरिनाम संकीर्तन - 'हरे कृष्ण हरे कृष्ण, कृष्ण कृष्ण हरे हरे।' - गौर",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "retrWmTAD2U": {
+      "videoId": "retrWmTAD2U",
+      "url": "https://www.youtube.com/watch?v=retrWmTAD2U",
+      "title": "Day 3 | श्रीमद् भागवत कथा दमोह | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "speaker": "वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "series": "Day 3 - Shrimad Bhagwat Katha",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/01-bayaa-chiriyaa-aur-bandar-kee-kathaa-har-kisee-ko-seekh-mat-do",
+          "clipNumber": "01",
+          "startSec": 698.5,
+          "endSec": 771.9,
+          "topic": "बया चिड़िया और बंदर की कथा - हर किसी को सीख मत दो",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/02-moksh-komaa-jaisee-avasthaa-hai-prithu-mahaaraaj-ne-kyon-maange-10-000-kaan",
+          "clipNumber": "02",
+          "startSec": 1343.05,
+          "endSec": 1590.7,
+          "topic": "मोक्ष कोमा जैसी अवस्था है पृथु महाराज ने क्यों मांगे १०,००० कान",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/03-maansaahaar-saatvik-bhog-aur-chaay-prasaad-par-sateek-prahaar",
+          "clipNumber": "03",
+          "startSec": 1741.7,
+          "endSec": 1985.3,
+          "topic": "मांसाहार, सात्विक भोग और 'चाय प्रसाद' पर सटीक प्रहार",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/04-gurukul-ke-shishy-aur-kuen-kee-kathaa-grihasth-kab-andhakoop-ban-jaataa-hai",
+          "clipNumber": "04",
+          "startSec": 2170.2,
+          "endSec": 2351.8,
+          "topic": "गुरुकुल के शिष्य और कुएँ की कथा - गृहस्थ कब अंधकूप बन जाता है",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/05-jaise-vriksh-kee-jar-seenchanaa-vaise-bhagavaan-kee-bhakti-sabhee-devataa-prasann",
+          "clipNumber": "05",
+          "startSec": 2556.5,
+          "endSec": 2761.55,
+          "topic": "जैसे वृक्ष की जड़ सींचना, वैसे भगवान की भक्ति - सभी देवता प्रसन्न!",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/06-raajaa-peepaajee-ko-devee-maan-kaa-sandesh-mukti-keval-bhagavaan-kee-bhakti-se",
+          "clipNumber": "06",
+          "startSec": 2779.0,
+          "endSec": 2929.6,
+          "topic": "राजा पीपाजी को देवी माँ का संदेश - मुक्ति केवल भगवान की भक्ति से",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/07-rishabhadev-jee-kaa-upadesh-jo-bhakti-n-sikhaae-vah-guru-pitaa-maataa-naheen",
+          "clipNumber": "07",
+          "startSec": 3362.8,
+          "endSec": 3516.0,
+          "topic": "ऋषभदेव जी का उपदेश - जो भक्ति न सिखाए वह गुरु, पिता, माता नहीं",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/08-kanjoos-seth-jee-aur-antim-samay-bhajan-ko-burhaape-par-mat-taalo",
+          "clipNumber": "08",
+          "startSec": 4081.2,
+          "endSec": 4284.6,
+          "topic": "कंजूस सेठ जी और अंतिम समय - भजन को बुढ़ापे पर मत टालो",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/09-deen-dukhiyon-kee-sevaa-banaam-maadhav-sevaa-jar-bharat-jee-kaa-shaastreey-samaadhaan",
+          "clipNumber": "09",
+          "startSec": 5054.3,
+          "endSec": 5277.6,
+          "topic": "दीन-दुखियों की सेवा बनाम माधव सेवा - जड़ भरत जी का शास्त्रीय समाधान",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/10-parivaar-kaa-kartaa-kaun-aur-shivaajee-samarth-guru-raamadaas-jee-kaa-patthar-men-keeraa-prasang",
+          "clipNumber": "10",
+          "startSec": 5627.7,
+          "endSec": 5755.7,
+          "topic": "परिवार का कर्ता कौन और शिवाजी-समर्थ गुरु रामदास जी का पत्थर में कीड़ा प्रसंग",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete",
+          "clipNumber": "11",
+          "startSec": 5854.0,
+          "endSec": 6463.2,
+          "topic": "भावपूर्ण संकीर्तन भजन - 'कृष्ण गोविंद गोपाल गाते चलो, काम करते रहो नाम लेते",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/12-kaalasootr-narak-maataa-pitaa-se-bair-aur-binaa-bhagavaan-ko-bhog-lagaae-bhojan",
+          "clipNumber": "12",
+          "startSec": 6747.1,
+          "endSec": 6904.7,
+          "topic": "कालसूत्र नरक - माता-पिता से बैर और बिना भगवान को भोग लगाए भोजन",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/13-praanarodh-narak-kuttaa-paalanaa-banaam-gausevaa-aur-tulaseedaas-jee-dvaaraa-gau-rakshaa",
+          "clipNumber": "13",
+          "startSec": 7007.1,
+          "endSec": 7225.15,
+          "topic": "प्राणरोध नरक - कुत्ता पालना बनाम गौसेवा और तुलसीदास जी द्वारा गौ-रक्षा",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/14-akabar-aur-beerabal-kaa-mazedaar-prasang-jab-chuppee-bhee-pol-khol-detee-hai",
+          "clipNumber": "14",
+          "startSec": 8190.9,
+          "endSec": 8293.7,
+          "topic": "अकबर और बीरबल का मज़ेदार प्रसंग - जब चुप्पी भी पोल खोल देती है",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/15-davaaee-tabhee-asar-karegee-jab-parahez-hogaa-10-naamaaparaadh-jinase-naam-jap-men-bachanaa-chaahie",
+          "clipNumber": "15",
+          "startSec": 8876.3,
+          "endSec": 9170.1,
+          "topic": "दवाई तभी असर करेगी जब परहेज़ होगा - १० नामापराध जिनसे नाम जप में बचना चाहिए",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/16-indr-aur-guru-brihaspati-kaa-prasang-maalaa-jap-bhee-chhor-kar-santon-kaa-satkaar-karen",
+          "clipNumber": "16",
+          "startSec": 9353.95,
+          "endSec": 9447.95,
+          "topic": "इंद्र और गुरु बृहस्पति का प्रसंग - माला जप भी छोड़ कर संतों का सत्कार करें",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/17-shreevaas-pandit-jee-ke-putr-kaa-dehaant-aur-shree-chaitany-mahaaprabhu-kaa-adbhut",
+          "clipNumber": "17",
+          "startSec": 10263.4,
+          "endSec": 10464.95,
+          "topic": "श्रीवास पंडित जी के पुत्र का देहांत और श्री चैतन्य महाप्रभु का अद्भुत",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar",
+          "clipNumber": "21",
+          "startSec": 10614.6,
+          "endSec": 11345.6,
+          "topic": "भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/18-garbh-sanskaar-kaa-vijnyaan-maan-ke-aacharan-aur-dhaarmik-granthon-kaa-santaan-par-prabhaav",
+          "clipNumber": "18",
+          "startSec": 13326.0,
+          "endSec": 13393.55,
+          "topic": "गर्भ संस्कार का विज्ञान - माँ के आचरण और धार्मिक ग्रंथों का संतान पर प्रभाव",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/19-prahlaad-jee-kaa-atal-vishvaas-vipatti-men-bhee-bhajan-kabhee-mat-chhoro",
+          "clipNumber": "19",
+          "startSec": 13516.5,
+          "endSec": 13567.35,
+          "topic": "प्रह्लाद जी का अटल विश्वास - विपत्ति में भी भजन कभी मत छोड़ो",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/20-brahmaa-jee-ke-saare-varadaan-bachaakar-shree-nrisinh-bhagavaan-kaa-praakaty-v-ghar-kee-deharee",
+          "clipNumber": "20",
+          "startSec": 13569.8,
+          "endSec": 13990.4,
+          "topic": "ब्रह्मा जी के सारे वरदान बचाकर श्री नृसिंह भगवान का प्राकट्य व घर की देहरी",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3",
+          "clipNumber": "22",
+          "startSec": 14934.5,
+          "endSec": 15343.5,
+          "topic": "दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "Y13qrskZeqo": {
+      "videoId": "Y13qrskZeqo",
+      "url": "https://www.youtube.com/watch?v=Y13qrskZeqo",
+      "title": "Day 4 | श्रीमद् भागवत कथा दमोह | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "speaker": "वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "series": "Day 4 - Shrimad Bhagwat Katha",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/01-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate",
+          "clipNumber": "01",
+          "startSec": 683.0,
+          "endSec": 862.6,
+          "topic": "भक्त सद्‌न कसाई की कथा - भगवान तर्क या विद्वत्ता से नहीं, केवल भक्ति से रीझते",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/02-kroor-vyaadh-aur-devarshi-naarad-jee-paapakarm-kaa-phal-akele-hee-bhoganaa-parataa-hai",
+          "clipNumber": "02",
+          "startSec": 976.6,
+          "endSec": 1384.9,
+          "topic": "क्रूर व्याध और देवर्षि नारद जी - पापकर्म का फल अकेले ही भोगना पड़ता है",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain",
+          "clipNumber": "03",
+          "startSec": 1574.8,
+          "endSec": 1986.2,
+          "topic": "मृगतृष्णा और अंधकूप संसार - विषय भोग सुख नहीं, रोग और दुख का कारण हैं",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant",
+          "clipNumber": "04",
+          "startSec": 2051.7,
+          "endSec": 2142.2,
+          "topic": "जब भगवान मिल जाएँ तो बाकी सब अपने आप मिल जाता है - अद्भुत दृष्टांत",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/05-bhagavaan-manachaahaa-naheen-hamaaraa-kalyaanakaaree-var-dete-hain-maan-aur-baalak-kaa-drishtaant",
+          "clipNumber": "05",
+          "startSec": 2185.9,
+          "endSec": 2369.5,
+          "topic": "भगवान मनचाहा नहीं, हमारा कल्याणकारी वर देते हैं - माँ और बालक का दृष्टांत",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan",
+          "clipNumber": "06",
+          "startSec": 3259.2,
+          "endSec": 3666.0,
+          "topic": "भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa",
+          "clipNumber": "07",
+          "startSec": 3678.4,
+          "endSec": 4080.95,
+          "topic": "संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa",
+          "clipNumber": "08",
+          "startSec": 4102.2,
+          "endSec": 4223.6,
+          "topic": "सब गुरु बनना चाहते हैं पर शिष्य कोई नहीं - आलसी शिष्य हरिदास की हास्य कथा",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh",
+          "clipNumber": "09",
+          "startSec": 4424.7,
+          "endSec": 4671.0,
+          "topic": "दत्तात्रेय मुनि के दो गुरु - अजगर और मधुमक्खी से वैराग्य व संतोष की सीख",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek",
+          "clipNumber": "10",
+          "startSec": 4884.3,
+          "endSec": 5097.5,
+          "topic": "धन्य गृहस्थ आश्रम कब है - ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan",
+          "clipNumber": "11",
+          "startSec": 5181.2,
+          "endSec": 6093.0,
+          "topic": "भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa",
+          "clipNumber": "12",
+          "startSec": 6845.0,
+          "endSec": 7224.2,
+          "topic": "भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant",
+          "clipNumber": "13",
+          "startSec": 7239.5,
+          "endSec": 7483.8,
+          "topic": "भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko",
+          "clipNumber": "14",
+          "startSec": 9585.8,
+          "endSec": 9935.6,
+          "topic": "क्या गुरु या स्वजन भी त्याज्य हो सकते हैं - मीराबाई का तुलसीदास जी को",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
+          "clipNumber": "15",
+          "startSec": 10272.2,
+          "endSec": 11589.5,
+          "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen",
+          "clipNumber": "16",
+          "startSec": 12527.0,
+          "endSec": 13182.5,
+          "topic": "राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4",
+          "clipNumber": "17",
+          "startSec": 14284.0,
+          "endSec": 14818.3,
+          "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "YW9m7Grjwoc": {
+      "videoId": "YW9m7Grjwoc",
+      "url": "https://www.youtube.com/watch?v=YW9m7Grjwoc",
+      "title": "Day 5 | श्रीमद् भागवत कथा दमोह | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "speaker": "वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "series": "Day 5 - Shrimad Bhagwat Katha",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/01-raajaa-nimi-aur-maharshi-vashishth-jee-kaa-paraspar-shraap-palak-jhapakanaa-v-videh-janak-kaise",
+          "clipNumber": "01",
+          "startSec": 579.6,
+          "endSec": 772.1,
+          "topic": "राजा निमि और महर्षि वशिष्ठ जी का परस्पर श्राप - पलक झपकना व 'विदेह' जनक कैसे",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa",
+          "clipNumber": "02",
+          "startSec": 2088.2,
+          "endSec": 2213.2,
+          "topic": "उत्तम, मध्यम व अधम पुत्र और पूर्व जन्म का कर्ज़ा - संतान से जीवन भर का",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai",
+          "clipNumber": "03",
+          "startSec": 2229.8,
+          "endSec": 2304.5,
+          "topic": "भोग वासना कभी भोगने से नहीं मिटती - जैसे घी डालने से अग्नि और भड़कती है",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa",
+          "clipNumber": "04",
+          "startSec": 2305.8,
+          "endSec": 2645.3,
+          "topic": "जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग - गुरु की क्रिया में संशय का",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy",
+          "clipNumber": "05",
+          "startSec": 3672.2,
+          "endSec": 3720.2,
+          "topic": "लोग कहते हैं नारद जी भिड़ाने वाले हैं - सत्य क्या है देवताओं का गूढ़ रहस्य",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal",
+          "clipNumber": "06",
+          "startSec": 4621.5,
+          "endSec": 4692.2,
+          "topic": "कंस की कुटिल नीति और सनातन धर्म की जड़ - वेद, गौ, ब्राह्मण व संतों के अपमान का फल",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee",
+          "clipNumber": "07",
+          "startSec": 4769.5,
+          "endSec": 4869.8,
+          "topic": "सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद - नंद बाबा की 80 वर्ष की",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar",
+          "clipNumber": "08",
+          "startSec": 5587.0,
+          "endSec": 6157.1,
+          "topic": "नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan",
+          "clipNumber": "09",
+          "startSec": 6157.2,
+          "endSec": 6622.5,
+          "topic": "नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate",
+          "clipNumber": "10",
+          "startSec": 6623.0,
+          "endSec": 7090.6,
+          "topic": "नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho",
+          "clipNumber": "11",
+          "startSec": 7090.7,
+          "endSec": 7505.0,
+          "topic": "नंद महोत्सव महासंकीर्तन (भाग 4) - 'बधाई है नंद घर' व 'यशोदा के भये नंदलाल हो'",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree",
+          "clipNumber": "12",
+          "startSec": 7750.2,
+          "endSec": 8185.1,
+          "topic": "पूतना चरित्र - 'कृष्ण सूर्य सम, माया अंधकार' व पूर्वजन्म में बलि की पुत्री",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn",
+          "clipNumber": "13",
+          "startSec": 9211.8,
+          "endSec": 9455.4,
+          "topic": "भगवान श्रीकृष्ण ने माखन चोरी क्यों की आक्षेपों का शास्त्रीय और भावपूर्ण",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal",
+          "clipNumber": "14",
+          "startSec": 10383.1,
+          "endSec": 10520.6,
+          "topic": "दामोदर लीला - मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh",
+          "clipNumber": "15",
+          "startSec": 10741.5,
+          "endSec": 10856.7,
+          "topic": "वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके - भक्त मोक्ष",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant",
+          "clipNumber": "16",
+          "startSec": 11074.8,
+          "endSec": 11135.3,
+          "topic": "फल बेचने वाली और नन्हे कन्हैया - भगवान की सेवा में कुछ अर्पित करने का अनंत",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee",
+          "clipNumber": "17",
+          "startSec": 13386.1,
+          "endSec": 13634.1,
+          "topic": "सौभरि ऋषि और गरुड़ जी का प्रसंग - श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5",
+          "clipNumber": "18",
+          "startSec": 14048.0,
+          "endSec": 14394.5,
+          "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व हरिनाम संकीर्तन (दिवस 5)",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "m9cEJ-SWXRo": {
+      "videoId": "m9cEJ-SWXRo",
+      "url": "https://www.youtube.com/watch?v=m9cEJ-SWXRo",
+      "title": "Day 6 | श्रीमद् भागवत कथा दमोह | वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "speaker": "वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज",
+      "series": "Day 6 - Shrimad Bhagwat Katha",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/01-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa",
+          "clipNumber": "01",
+          "startSec": 715.2,
+          "endSec": 910.2,
+          "topic": "श्रीकृष्ण का वृंदावन प्रवेश, वेणु-माधुरी और ब्रज रज की अद्भुत महिमा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa",
+          "clipNumber": "02",
+          "startSec": 972.5,
+          "endSec": 1248.6,
+          "topic": "कात्यायनी व्रत और चीर हरण लीला - गोपियों का पूर्ण समर्पण और शास्त्र मर्यादा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa",
+          "clipNumber": "03",
+          "startSec": 1248.0,
+          "endSec": 1819.9,
+          "topic": "वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/04-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad",
+          "clipNumber": "04",
+          "startSec": 1818.8,
+          "endSec": 2049.5,
+          "topic": "कर्म का सिद्धांत और गोवर्धन पूजा - नंद बाबा व श्रीकृष्ण का संवाद",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
+          "clipNumber": "05",
+          "startSec": 2050.5,
+          "endSec": 2510.3,
+          "topic": "गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
+          "clipNumber": "06",
+          "startSec": 2603.5,
+          "endSec": 3088.8,
+          "topic": "इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
+          "clipNumber": "07",
+          "startSec": 3326.5,
+          "endSec": 3707.2,
+          "topic": "प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
+          "clipNumber": "08",
+          "startSec": 3713.5,
+          "endSec": 4049.8,
+          "topic": "पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
+          "clipNumber": "09",
+          "startSec": 4577.5,
+          "endSec": 4993.3,
+          "topic": "कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
+          "clipNumber": "10",
+          "startSec": 5098.0,
+          "endSec": 5569.7,
+          "topic": "भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa",
+          "clipNumber": "11",
+          "startSec": 5570.0,
+          "endSec": 6135.6,
+          "topic": "संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa",
+          "clipNumber": "12",
+          "startSec": 6459.0,
+          "endSec": 6629.1,
+          "topic": "अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v01": {
+      "videoId": "local-prabhuji-v01",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.27.18 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/01-duniyaavee-daan-banaam-shree-chaitany-mahaaprabhu-kaa-krishn-prem-daan-namo-mahaavadaanyaay",
+          "clipNumber": "01",
+          "startSec": 0.35,
+          "endSec": 68.55,
+          "topic": "दुनियावी दान बनाम श्री चैतन्य महाप्रभु का कृष्ण प्रेम दान — नमो महावदान्याय",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v02": {
+      "videoId": "local-prabhuji-v02",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.27.54 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/02-bhagavaan-koee-naheen-ban-sakataa-bhagavaan-kaa-bananaa-hai-ahan-brahmaasmi-kaa-asalee-saty",
+          "clipNumber": "02",
+          "startSec": 1.45,
+          "endSec": 75.4,
+          "topic": "भगवान कोई नहीं बन सकता, भगवान का बनना है — अहं ब्रह्मास्मि का असली सत्य",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v03": {
+      "videoId": "local-prabhuji-v03",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.32.19 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/03-srishti-men-do-prakaar-ke-praanee-daivee-aur-aasuree-sanpadaa-kee-pahachaan",
+          "clipNumber": "03",
+          "startSec": 1.55,
+          "endSec": 75.18,
+          "topic": "सृष्टि में दो प्रकार के प्राणी — दैवी और आसुरी संपदा की पहचान",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v04": {
+      "videoId": "local-prabhuji-v04",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.35.58 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/04-daan-kise-aur-kyon-karanaa-chaahie-satpaatr-v-kupaatr-daan-kaa-parinaam",
+          "clipNumber": "04",
+          "startSec": 1.35,
+          "endSec": 73.75,
+          "topic": "दान किसे और क्यों करना चाहिए — सत्पात्र व कुपात्र दान का परिणाम",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v05": {
+      "videoId": "local-prabhuji-v05",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.39.35 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/05-bhagavaan-avataar-kyon-lete-hain-paritraanaay-saadhoonaam-kaa-bhaavaarth",
+          "clipNumber": "05",
+          "startSec": 0.15,
+          "endSec": 57.85,
+          "topic": "भगवान अवतार क्यों लेते हैं — 'परित्राणाय साधूनाम्' का भावार्थ",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v06": {
+      "videoId": "local-prabhuji-v06",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.40.49 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/06-bhagavaan-aankh-se-naheen-kaan-se-dikhate-hain-shravan-jnyaan-kaa-saral-udaaharan",
+          "clipNumber": "06",
+          "startSec": 0.1,
+          "endSec": 81.55,
+          "topic": "भगवान आँख से नहीं, कान से दिखते हैं — श्रवण ज्ञान का सरल उदाहरण",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v07": {
+      "videoId": "local-prabhuji-v07",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.44.25 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/07-bhagavaan-kee-leelaaon-kee-nakal-mat-karo-raasaleelaa-v-shankar-jee-kaa-prasang",
+          "clipNumber": "07",
+          "startSec": 0.0,
+          "endSec": 49.55,
+          "topic": "भगवान की लीलाओं की नकल मत करो — रासलीला व शंकर जी का प्रसंग",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "local-prabhuji-v08": {
+      "videoId": "local-prabhuji-v08",
+      "url": "",
+      "title": "WhatsApp Video 2026-12-27 at 6.44.55 PM.mp4",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Bhaktishastri Ji Maharaj - Short Updesh (Prabhuji Batch)",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/08-hanumaan-jee-ne-lankaa-jalaaee-par-kyon-milee-saraahanaa-uddeshy-aur-samarpan",
+          "clipNumber": "08",
+          "startSec": 0.8,
+          "endSec": 70.05,
+          "topic": "हनुमान जी ने लंका जलाई पर क्यों मिली सराहना — उद्देश्य और समर्पण",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "vWV62DNG-40": {
+      "videoId": "vWV62DNG-40",
+      "url": "https://www.youtube.com/watch?v=vWV62DNG-40",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/01-jo-bhaagavat-kathaa-men-ruchi-naheen-rakhate-devataa-bhee-kyaa-kahate-hain",
+          "clipNumber": "01",
+          "startSec": 41.8,
+          "endSec": 103.75,
+          "topic": "जो भागवत कथा में रुचि नहीं रखते — देवता भी क्या कहते हैं",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/02-maayaa-kyaa-hai-aur-isase-kaise-chhooten-gokarn-jee-kaa-upadesh",
+          "clipNumber": "02",
+          "startSec": 1128.75,
+          "endSec": 1203.4,
+          "topic": "माया क्या है और इससे कैसे छूटें — गोकर्ण जी का उपदेश",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1",
+          "clipNumber": "05",
+          "startSec": 2636.8,
+          "endSec": 2729.4,
+          "topic": "पावन महामंत्र संकीर्तन — हरे कृष्ण हरे राम (हिनौता भाग 1)",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai",
+          "clipNumber": "03",
+          "startSec": 2901.8,
+          "endSec": 2999.1,
+          "topic": "मोक्ष कोमा जैसी स्थिति है — असली पंचम पुरुषार्थ केवल प्रेम है!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee",
+          "clipNumber": "04",
+          "startSec": 3131.9,
+          "endSec": 3209.6,
+          "topic": "प्यासे को प्यास हो तो सवाल नहीं करता — तार्किक vs भगवत्प्रेमी",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "yny5nGnbY38": {
+      "videoId": "yny5nGnbY38",
+      "url": "https://www.youtube.com/watch?v=yny5nGnbY38",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen",
+          "clipNumber": "06",
+          "startSec": 2426.8,
+          "endSec": 2554.8,
+          "topic": "माँ भक्ति बुढ़ापे में भी वृन्दावन आकर फिर से जवान कैसे हो गईं",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "22YYCpHSkmc": {
+      "videoId": "22YYCpHSkmc",
+      "url": "https://www.youtube.com/watch?v=22YYCpHSkmc",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-bhee-shaakaahaaree-hotaa-hai-raasaayanik-andon-kaa-yathaarth",
+          "clipNumber": "07",
+          "startSec": 1567.0,
+          "endSec": 1608.55,
+          "topic": "क्या अंडा भी 'शाकाहारी' होता है रासायनिक अंडों का यथार्थ",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab",
+          "clipNumber": "08",
+          "startSec": 1609.15,
+          "endSec": 1672.9,
+          "topic": "नवरात्रि के 9 दिन व्रत, 10वें दिन अंडा और विसर्जन में शराब",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole",
+          "clipNumber": "09",
+          "startSec": 1774.8,
+          "endSec": 1835.4,
+          "topic": "भागवत वाले पंडित जी दुकान में सिगरेट पीते पकड़े गए तो क्या बोले",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "uq9x5vkUI8E": {
+      "videoId": "uq9x5vkUI8E",
+      "url": "https://www.youtube.com/watch?v=uq9x5vkUI8E",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste",
+          "clipNumber": "10",
+          "startSec": 601.55,
+          "endSec": 723.9,
+          "topic": "जीवन के लिए आवश्यक चीज़ें सस्ती क्यों हीरा-सोना महंगा, अन्न-हवा-जल सस्ते!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-kriket-teevee-man-kee-khuraak-hai-par-aatmaa-kee-khuraak-kyaa-hai",
+          "clipNumber": "11",
+          "startSec": 1447.75,
+          "endSec": 1493.5,
+          "topic": "क्रिकेट-टीवी मन की खुराक है — पर आत्मा की खुराक क्या है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "imOop9D_mbA": {
+      "videoId": "imOop9D_mbA",
+      "url": "https://www.youtube.com/watch?v=imOop9D_mbA",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai",
+          "clipNumber": "12",
+          "startSec": 743.25,
+          "endSec": 810.4,
+          "topic": "तपती सड़क और रेगिस्तान की चमक — यह संसार 'मृगतृष्णा' कैसे है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/13-raanee-kaa-heeron-kaa-haar-taalaab-men-dikhaa-par-nikalaa-cheel-ke-ghonsale-men-sansaar-men-sukh-kee-khoj",
+          "clipNumber": "13",
+          "startSec": 811.2,
+          "endSec": 981.75,
+          "topic": "रानी का हीरों का हार तालाब में दिखा, पर निकला चील के घोंसले में — संसार में सुख की खोज!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "Wf6l9OR7V6o": {
+      "videoId": "Wf6l9OR7V6o",
+      "url": "https://www.youtube.com/watch?v=Wf6l9OR7V6o",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/14-satsang-banaam-kusang-bhagavaan-kapil-devahuti-sanvaad-dusht-sang-se-narak-bhalaa",
+          "clipNumber": "14",
+          "startSec": 99.8,
+          "endSec": 219.0,
+          "topic": "सत्संग बनाम कुसंग — भगवान कपिल देवहुति संवाद ('दुष्ट संग से नरक भला')",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah",
+          "clipNumber": "15",
+          "startSec": 220.2,
+          "endSec": 308.15,
+          "topic": "असली संत-भक्त के 5 लक्षण क्या हैं ('तितिक्षवः कारुणिकाः...')",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "g2vpSxSm018": {
+      "videoId": "g2vpSxSm018",
+      "url": "https://www.youtube.com/watch?v=g2vpSxSm018",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/16-par-upadesh-kushal-bahutere-ham-kisee-ke-kalyaan-ke-thekedaar-naheen-aacharan-hee-asalee-bhaashan",
+          "clipNumber": "16",
+          "startSec": 1504.0,
+          "endSec": 1577.15,
+          "topic": "'पर उपदेश कुशल बहुतेरे' — हम किसी के कल्याण के ठेकेदार नहीं! आचरण ही असली भाषण",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/17-bhagavaan-kee-kripaa-sab-par-baraabar-barasatee-hai-par-ulte-rakhe-ghare-men-paanee-kaise-bhare",
+          "clipNumber": "17",
+          "startSec": 1926.8,
+          "endSec": 2067.5,
+          "topic": "भगवान की कृपा सब पर बराबर बरसती है — पर उल्टे रखे घड़े में पानी कैसे भरे",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": true
+        }
+      ]
+    },
+    "r9b4DAqtPeo": {
+      "videoId": "r9b4DAqtPeo",
+      "url": "https://www.youtube.com/watch?v=r9b4DAqtPeo",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/18-jeene-ke-lie-khaanaa-vs-khaane-ke-lie-jeenaa-sansaar-kaa-nashaa-banaam-bhagavaan-kee-kathaa",
+          "clipNumber": "18",
+          "startSec": 105.9,
+          "endSec": 251.5,
+          "topic": "जीने के लिए खाना vs खाने के लिए जीना — संसार का नशा बनाम भगवान की कथा",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you",
+          "clipNumber": "19",
+          "startSec": 989.6,
+          "endSec": 1077.5,
+          "topic": "बर्थडे और स्वर्ण जयंती मनाते हैं — पर क्या सच में उम्र घट नहीं रही ('Happy Birthday to You",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "TWEDE_Ze8yA": {
+      "videoId": "TWEDE_Ze8yA",
+      "url": "https://www.youtube.com/watch?v=TWEDE_Ze8yA",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/20-meeraabaaee-kaa-ajar-amar-suhaag-aise-pati-ko-kyaa-varoon-jo-janme-mar-jaae",
+          "clipNumber": "20",
+          "startSec": 27.45,
+          "endSec": 154.8,
+          "topic": "मीराबाई का अजर-अमर सुहाग 'ऐसे पति को क्या वरूँ जो जन्मे-मर जाए!'",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/22-jaake-priy-n-raam-vaidehee-prahlaad-vibheeshan-aur-bharat-jee-kaa-anany-tyaag",
+          "clipNumber": "22",
+          "startSec": 354.5,
+          "endSec": 474.85,
+          "topic": "जाके प्रिय न राम वैदेही — प्रह्लाद, विभीषण और भरत जी का अनन्य त्याग",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/23-bali-ne-guru-shukraachaary-kee-baat-kyon-n-maanee-bhagavaan-vaaman-kaa-prasang",
+          "clipNumber": "23",
+          "startSec": 484.8,
+          "endSec": 564.45,
+          "topic": "बलि ने गुरु शुक्राचार्य की बात क्यों न मानी भगवान वामन का प्रसंग",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/21-jindaa-guru-bane-hain-bhagavaan-aur-bhar-rahe-hain-jel-dharm-paakhand-naheen-ham-paakhandee-hain",
+          "clipNumber": "21",
+          "startSec": 564.45,
+          "endSec": 606.43,
+          "topic": "जिंदा गुरु बने हैं भगवान और भर रहे हैं जेल — धर्म पाखंड नहीं, हम पाखंडी हैं!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "BkpKwfpGVHY": {
+      "videoId": "BkpKwfpGVHY",
+      "url": "https://www.youtube.com/watch?v=BkpKwfpGVHY",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/24-mangal-aaratee-ke-4-shlok-kisake-hain-vritraasur-kee-adbhut-praarthanaa-n-naakaprishthan-n-ch-paarameshthyam",
+          "clipNumber": "24",
+          "startSec": 594.45,
+          "endSec": 738.2,
+          "topic": "मंगल आरती के 4 श्लोक किसके हैं वृत्रासुर की अद्भुत प्रार्थना ('न नाकपृष्ठं न च पारमेष्ठ्यम",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam",
+          "clipNumber": "25",
+          "startSec": 741.6,
+          "endSec": 867.75,
+          "topic": "कुत्ता-बिल्ली भी बनूँ तो आपके भक्त के घर जन्म हो! ('ममोत्तमश्लोकजनेषु सख्यम्')",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "kefOTZr0B58": {
+      "videoId": "kefOTZr0B58",
+      "url": "https://www.youtube.com/watch?v=kefOTZr0B58",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/26-ahan-brahmaasmi-aur-brahm-men-leen-hone-kaa-asalee-arth-kyaa-hai-cheenee-banaam-mithaas",
+          "clipNumber": "26",
+          "startSec": 155.1,
+          "endSec": 298.0,
+          "topic": "'अहं ब्रह्मास्मि' और ब्रह्म में 'लीन' होने का असली अर्थ क्या है (चीनी बनाम मिठास)",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": true
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty",
+          "clipNumber": "27",
+          "startSec": 298.5,
+          "endSec": 341.3,
+          "topic": "हम शरीर से प्रेम करते हैं या भीतर बैठे परमात्मा से (कड़वा सत्य)",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "uMQslpS9Kp4": {
+      "videoId": "uMQslpS9Kp4",
+      "url": "https://www.youtube.com/watch?v=uMQslpS9Kp4",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang",
+          "clipNumber": "28",
+          "startSec": 498.3,
+          "endSec": 584.2,
+          "topic": "भक्त के आधीन भगवान — 'निरपेक्षं मुनिं शांतं' (अम्बरीष और दुर्वासा प्रसंग)",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-tab-aataa-hai-jab-sabakaa-ek-hee-uddeshy-ho-bhagavaan",
+          "clipNumber": "29",
+          "startSec": 1927.3,
+          "endSec": 1986.5,
+          "topic": "रामराज्य तब आता है जब सबका एक ही उद्देश्य हो — भगवान!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai",
+          "clipNumber": "30",
+          "startSec": 2354.8,
+          "endSec": 2504.0,
+          "topic": "तुलसीदास जी ने राम और कृष्ण में भेद नहीं किया — 'मथुरा' में भी 'राम' है!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "AgHY0uWVYYA": {
+      "videoId": "AgHY0uWVYYA",
+      "url": "https://www.youtube.com/watch?v=AgHY0uWVYYA",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-aajakal-log-eksarasaaij-ko-hee-bhajan-samajh-baithe-hain-bhajan-kyaa-hotaa-hai",
+          "clipNumber": "31",
+          "startSec": 702.6,
+          "endSec": 780.2,
+          "topic": "आजकल लोग एक्सरसाइज को ही भजन समझ बैठे हैं — भजन क्या होता है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa",
+          "clipNumber": "32",
+          "startSec": 1191.0,
+          "endSec": 1300.1,
+          "topic": "बंदर और बया चिड़िया की कथा — कुपात्र को उपदेश देने का फल ('सीख न दीजै बाँदरा')",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa",
+          "clipNumber": "33",
+          "startSec": 1432.5,
+          "endSec": 1489.8,
+          "topic": "मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी ने कंस को क्या समझाया",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan",
+          "clipNumber": "34",
+          "startSec": 1980.4,
+          "endSec": 2006.4,
+          "topic": "भगवान तो मदारियों के भी महामदारी हैं! (द्रौपदी चीर और रूमाल का उदाहरण)",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate",
+          "clipNumber": "35",
+          "startSec": 2085.0,
+          "endSec": 2124.2,
+          "topic": "वृन्दावनं परित्यज्य पादमेकं न गच्छति — नंद-नंदन श्रीकृष्ण वृन्दावन क्यों नहीं छोड़ते",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "RaAeZ27VBZI": {
+      "videoId": "RaAeZ27VBZI",
+      "url": "https://www.youtube.com/watch?v=RaAeZ27VBZI",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang",
+          "clipNumber": "36",
+          "startSec": 886.1,
+          "endSec": 1004.0,
+          "topic": "पूतना को देखकर श्रीकृष्ण ने आँखें क्यों बंद कर लीं (रत्नावली का पूर्वजन्म प्रसंग)",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang",
+          "clipNumber": "37",
+          "startSec": 1004.2,
+          "endSec": 1092.5,
+          "topic": "माखन-मिश्री खाने आया हूँ, पहले ही ज़हर पिलाने आ गई! — श्रीकृष्ण और भोलेनाथ वाला प्रसंग",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh",
+          "clipNumber": "38",
+          "startSec": 1259.05,
+          "endSec": 1295.35,
+          "topic": "राक्षसी पूतना की चिता से अगर-तगर की सुगंध क्यों आई — भगवान का स्पर्श",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain",
+          "clipNumber": "39",
+          "startSec": 1437.05,
+          "endSec": 1497.95,
+          "topic": "तृणावर्त दैत्य क्यों घबराया — 'मेरे भक्त पत्थर में भी भगवान देखते हैं!'",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love",
+          "clipNumber": "40",
+          "startSec": 2270.65,
+          "endSec": 2341.45,
+          "topic": "आज कहते 'I Love You', कल कहते 'I Leave You' — भगवान से असली Divine Love!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-bhagavaan-sirph-prem-ke-bandhan-men-bandhate-hain-kyon-paraa-naam-daamodar",
+          "clipNumber": "41",
+          "startSec": 3237.9,
+          "endSec": 3286.95,
+          "topic": "भगवान सिर्फ प्रेम के बंधन में बंधते हैं — क्यों पड़ा नाम 'दामोदर'",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    },
+    "ery2sHY4m5o": {
+      "videoId": "ery2sHY4m5o",
+      "url": "https://www.youtube.com/watch?v=ery2sHY4m5o",
+      "title": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "speaker": "श्रील भक्तिशास्त्री जी महाराज",
+      "series": "Shrimad Bhagwat Katha Hinauta - Bhaktishastri Ji Maharaj",
+      "status": "partially_clipped",
+      "clippedSegments": [
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/44-saanp-kee-aankh-se-kaimaraa-aur-daant-se-injekshan-kee-suee-kaa-aavishkaar",
+          "clipNumber": "44",
+          "startSec": 937.4,
+          "endSec": 971.55,
+          "topic": "सांप की आंख से कैमरा और दांत से इंजेक्शन की सुई का आविष्कार!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy",
+          "clipNumber": "42",
+          "startSec": 1172.1,
+          "endSec": 1224.25,
+          "topic": "बंसी की तपस्या — दिन-रात श्रीकृष्ण के अधरों पर विराजने का रहस्य",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-preeti-kare-pardaa-kare-preeti-naheen-anareeti-bhagavaan-se-nishkapat-prem",
+          "clipNumber": "43",
+          "startSec": 1462.35,
+          "endSec": 1496.05,
+          "topic": "प्रीति करे पर्दा करे, प्रीति नहीं अनरीति — भगवान से निष्कपट प्रेम!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain",
+          "clipNumber": "45",
+          "startSec": 1620.15,
+          "endSec": 1662.75,
+          "topic": "देवी-देवता और साक्षात भगवान में क्या अंतर है — प्रेम और मोक्ष केवल भगवान देते हैं!",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v1",
+          "uploaded": false
+        }
+      ]
+    }
+  }
+}
