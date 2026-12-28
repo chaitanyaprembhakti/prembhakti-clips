@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T14:14:56Z",
+  "updatedAt": "2026-12-28T15:44:00Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -1271,6 +1271,15 @@
       "status": "partially_clipped",
       "clippedSegments": [
         {
+          "clipId": "day-6-shrimad-bhagwat-katha/01-bhaag-1-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa",
+          "startSec": 715.2,
+          "endSec": 812.58,
+          "topic": "श्रीकृष्ण का वृंदावन प्रवेश, वेणु-माधुरी और ब्रज रज की अद्भुत महिमा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:26:33Z"
+        },
+        {
           "clipId": "day-6-shrimad-bhagwat-katha/01-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa",
           "clipNumber": "01",
           "startSec": 715.2,
@@ -1279,6 +1288,24 @@
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/01-bhaag-2-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa",
+          "startSec": 811.85,
+          "endSec": 914.04,
+          "topic": "श्रीकृष्ण का वृंदावन प्रवेश, वेणु-माधुरी और ब्रज रज की अद्भुत महिमा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:29:49Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/02-bhaag-1-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa",
+          "startSec": 972.5,
+          "endSec": 1113.1,
+          "topic": "कात्यायनी व्रत और चीर हरण लीला - गोपियों का पूर्ण समर्पण और शास्त्र मर्यादा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:33:51Z"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa",
@@ -1291,6 +1318,15 @@
           "uploaded": false
         },
         {
+          "clipId": "day-6-shrimad-bhagwat-katha/02-bhaag-2-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa",
+          "startSec": 1111.19,
+          "endSec": 1249.99,
+          "topic": "कात्यायनी व्रत और चीर हरण लीला - गोपियों का पूर्ण समर्पण और शास्त्र मर्यादा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:38:33Z"
+        },
+        {
           "clipId": "day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa",
           "clipNumber": "03",
           "startSec": 1248.0,
@@ -1299,6 +1335,15 @@
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/04-bhaag-1-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad",
+          "startSec": 1818.8,
+          "endSec": 1929.74,
+          "topic": "कर्म का सिद्धांत और गोवर्धन पूजा - नंद बाबा व श्रीकृष्ण का संवाद",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:42:23Z"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/04-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad",
@@ -1311,6 +1356,24 @@
           "uploaded": false
         },
         {
+          "clipId": "day-6-shrimad-bhagwat-katha/04-bhaag-2-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad",
+          "startSec": 1926.72,
+          "endSec": 2049.5,
+          "topic": "कर्म का सिद्धांत और गोवर्धन पूजा - नंद बाबा व श्रीकृष्ण का संवाद",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:45:58Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/05-bhaag-1-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
+          "startSec": 2050.5,
+          "endSec": 2195.1,
+          "topic": "गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:49:43Z"
+        },
+        {
           "clipId": "day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
           "clipNumber": "05",
           "startSec": 2050.5,
@@ -1319,6 +1382,15 @@
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/05-bhaag-2-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
+          "startSec": 2191.6,
+          "endSec": 2335.58,
+          "topic": "गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:53:26Z"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
@@ -1331,6 +1403,33 @@
           "uploaded": false
         },
         {
+          "clipId": "day-6-shrimad-bhagwat-katha/06-bhaag-2-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
+          "startSec": 2775.36,
+          "endSec": 2946.63,
+          "topic": "इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T14:58:19Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/06-bhaag-3-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
+          "startSec": 2943.7,
+          "endSec": 3088.8,
+          "topic": "इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:02:07Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/07-bhaag-1-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
+          "startSec": 3326.5,
+          "endSec": 3449.18,
+          "topic": "प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:05:06Z"
+        },
+        {
           "clipId": "day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
           "clipNumber": "07",
           "startSec": 3326.5,
@@ -1339,6 +1438,33 @@
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/07-bhaag-2-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
+          "startSec": 3446.04,
+          "endSec": 3567.72,
+          "topic": "प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:08:23Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/07-bhaag-3-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
+          "startSec": 3566.11,
+          "endSec": 3707.2,
+          "topic": "प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:11:49Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/08-bhaag-1-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
+          "startSec": 3713.5,
+          "endSec": 3838.39,
+          "topic": "पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:15:02Z"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
@@ -1351,6 +1477,33 @@
           "uploaded": false
         },
         {
+          "clipId": "day-6-shrimad-bhagwat-katha/08-bhaag-2-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
+          "startSec": 3836.8,
+          "endSec": 3970.88,
+          "topic": "पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:18:35Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/08-bhaag-3-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
+          "startSec": 3969.9,
+          "endSec": 4049.8,
+          "topic": "पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:20:32Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/09-bhaag-1-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
+          "startSec": 4577.5,
+          "endSec": 4706.82,
+          "topic": "कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:23:52Z"
+        },
+        {
           "clipId": "day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
           "clipNumber": "09",
           "startSec": 4577.5,
@@ -1359,6 +1512,24 @@
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/09-bhaag-2-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
+          "startSec": 4706.82,
+          "endSec": 4843.75,
+          "topic": "कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:27:46Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/09-bhaag-3-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
+          "startSec": 4841.06,
+          "endSec": 4994.38,
+          "topic": "कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:32:07Z"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
@@ -1371,6 +1542,24 @@
           "uploaded": false
         },
         {
+          "clipId": "day-6-shrimad-bhagwat-katha/10-bhaag-2-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
+          "startSec": 5431.69,
+          "endSec": 5452.5,
+          "topic": "भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:33:30Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/10-bhaag-3-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
+          "startSec": 5452.5,
+          "endSec": 5569.7,
+          "topic": "भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:36:03Z"
+        },
+        {
           "clipId": "day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa",
           "clipNumber": "11",
           "startSec": 5570.0,
@@ -1381,6 +1570,15 @@
           "uploaded": false
         },
         {
+          "clipId": "day-6-shrimad-bhagwat-katha/11-bhaag-2-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa",
+          "startSec": 5842.65,
+          "endSec": 5866.39,
+          "topic": "संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:38:27Z"
+        },
+        {
           "clipId": "day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa",
           "clipNumber": "12",
           "startSec": 6459.0,
@@ -1389,6 +1587,24 @@
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/12-bhaag-1-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa",
+          "startSec": 6459.0,
+          "endSec": 6564.21,
+          "topic": "अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:41:30Z"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/12-bhaag-2-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa",
+          "startSec": 6563.22,
+          "endSec": 6631.3,
+          "topic": "अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:44:00Z"
         }
       ]
     },
