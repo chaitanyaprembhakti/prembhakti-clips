@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T15:44:00Z",
+  "updatedAt": "2026-12-28T16:12:24Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -1799,13 +1799,12 @@
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai",
-          "clipNumber": "03",
           "startSec": 2901.8,
-          "endSec": 2999.1,
+          "endSec": 3001.42,
           "topic": "मोक्ष कोमा जैसी स्थिति है — असली पंचम पुरुषार्थ केवल प्रेम है!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T15:59:12Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee",
@@ -1829,13 +1828,12 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen",
-          "clipNumber": "06",
           "startSec": 2426.8,
           "endSec": 2554.8,
           "topic": "माँ भक्ति बुढ़ापे में भी वृन्दावन आकर फिर से जवान कैसे हो गईं",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T16:02:56Z"
         }
       ]
     },
@@ -1944,13 +1942,12 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/14-satsang-banaam-kusang-bhagavaan-kapil-devahuti-sanvaad-dusht-sang-se-narak-bhalaa",
-          "clipNumber": "14",
           "startSec": 99.8,
-          "endSec": 219.0,
+          "endSec": 221.81,
           "topic": "सत्संग बनाम कुसंग — भगवान कपिल देवहुति संवाद ('दुष्ट संग से नरक भला')",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T16:06:45Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah",
@@ -2076,13 +2073,12 @@
       "clippedSegments": [
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/24-mangal-aaratee-ke-4-shlok-kisake-hain-vritraasur-kee-adbhut-praarthanaa-n-naakaprishthan-n-ch-paarameshthyam",
-          "clipNumber": "24",
           "startSec": 594.45,
           "endSec": 738.2,
           "topic": "मंगल आरती के 4 श्लोक किसके हैं वृत्रासुर की अद्भुत प्रार्थना ('न नाकपृष्ठं न च पारमेष्ठ्यम",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T16:11:10Z"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam",
@@ -2115,13 +2111,12 @@
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty",
-          "clipNumber": "27",
           "startSec": 298.5,
           "endSec": 341.3,
           "topic": "हम शरीर से प्रेम करते हैं या भीतर बैठे परमात्मा से (कड़वा सत्य)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T16:12:24Z"
         }
       ]
     },
