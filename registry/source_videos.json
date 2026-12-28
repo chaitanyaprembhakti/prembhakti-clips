@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T09:01:40Z",
+  "updatedAt": "2026-12-28T10:10:20Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -1402,13 +1402,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/01-duniyaavee-daan-banaam-shree-chaitany-mahaaprabhu-kaa-krishn-prem-daan-namo-mahaavadaanyaay",
-          "clipNumber": "01",
           "startSec": 0.35,
           "endSec": 68.55,
           "topic": "दुनियावी दान बनाम श्री चैतन्य महाप्रभु का कृष्ण प्रेम दान — नमो महावदान्याय",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:04:01Z"
         }
       ]
     },
@@ -1422,13 +1421,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/02-bhagavaan-koee-naheen-ban-sakataa-bhagavaan-kaa-bananaa-hai-ahan-brahmaasmi-kaa-asalee-saty",
-          "clipNumber": "02",
           "startSec": 1.45,
-          "endSec": 75.4,
+          "endSec": 75.64,
           "topic": "भगवान कोई नहीं बन सकता, भगवान का बनना है — अहं ब्रह्मास्मि का असली सत्य",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:05:03Z"
         }
       ]
     },
@@ -1442,13 +1440,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/03-srishti-men-do-prakaar-ke-praanee-daivee-aur-aasuree-sanpadaa-kee-pahachaan",
-          "clipNumber": "03",
           "startSec": 1.55,
           "endSec": 75.18,
           "topic": "सृष्टि में दो प्रकार के प्राणी — दैवी और आसुरी संपदा की पहचान",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:06:00Z"
         }
       ]
     },
@@ -1462,13 +1459,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/04-daan-kise-aur-kyon-karanaa-chaahie-satpaatr-v-kupaatr-daan-kaa-parinaam",
-          "clipNumber": "04",
           "startSec": 1.35,
           "endSec": 73.75,
           "topic": "दान किसे और क्यों करना चाहिए — सत्पात्र व कुपात्र दान का परिणाम",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:06:55Z"
         }
       ]
     },
@@ -1482,13 +1478,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/05-bhagavaan-avataar-kyon-lete-hain-paritraanaay-saadhoonaam-kaa-bhaavaarth",
-          "clipNumber": "05",
           "startSec": 0.15,
           "endSec": 57.85,
           "topic": "भगवान अवतार क्यों लेते हैं — 'परित्राणाय साधूनाम्' का भावार्थ",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:07:44Z"
         }
       ]
     },
@@ -1502,13 +1497,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/06-bhagavaan-aankh-se-naheen-kaan-se-dikhate-hain-shravan-jnyaan-kaa-saral-udaaharan",
-          "clipNumber": "06",
           "startSec": 0.1,
           "endSec": 81.55,
           "topic": "भगवान आँख से नहीं, कान से दिखते हैं — श्रवण ज्ञान का सरल उदाहरण",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:08:45Z"
         }
       ]
     },
@@ -1522,13 +1516,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/07-bhagavaan-kee-leelaaon-kee-nakal-mat-karo-raasaleelaa-v-shankar-jee-kaa-prasang",
-          "clipNumber": "07",
           "startSec": 0.0,
           "endSec": 49.55,
           "topic": "भगवान की लीलाओं की नकल मत करो — रासलीला व शंकर जी का प्रसंग",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:09:26Z"
         }
       ]
     },
@@ -1542,13 +1535,12 @@
       "clippedSegments": [
         {
           "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/08-hanumaan-jee-ne-lankaa-jalaaee-par-kyon-milee-saraahanaa-uddeshy-aur-samarpan",
-          "clipNumber": "08",
           "startSec": 0.8,
           "endSec": 70.05,
           "topic": "हनुमान जी ने लंका जलाई पर क्यों मिली सराहना — उद्देश्य और समर्पण",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
-          "qualityVersion": "v1",
-          "uploaded": false
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-28T10:10:20Z"
         }
       ]
     },

@@ -1,6 +1,6 @@
 # Source Video & Clip Coverage Ledger
 
-> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T09:01:40Z`
+> Auto-generated from `registry/source_videos.json` — Last updated: `2026-12-28T10:10:20Z`
 > **Rule for all AI Agents:** Before cutting clips from any YouTube video, check this ledger (or run `ledger.py check-overlap`) so no timestamp range or topic is ever cut twice.
 
 - **Total tracked source videos:** 44
@@ -24,7 +24,7 @@
 | [`y_gwa0WTxKM`](https://www.youtube.com/watch?v=y_gwa0WTxKM) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 3 | `00:46–01:47`, `01:48–02:31`, `02:32–03:34` |
 | [`yveIwKTLAMc`](https://www.youtube.com/watch?v=yveIwKTLAMc) | Bhaktishastri Ji Maharaj - Short Updesh | श्रील भक्तिशास्त्री जी महाराज | 2 | `05:34–06:51`, `08:36–11:06` |
 | `local-prabhuji-v01` | WhatsApp Video 2026-12-27 at 6.27.18 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:00–01:09` |
-| `local-prabhuji-v02` | WhatsApp Video 2026-12-27 at 6.27.54 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:01–01:15` |
+| `local-prabhuji-v02` | WhatsApp Video 2026-12-27 at 6.27.54 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:01–01:16` |
 | `local-prabhuji-v03` | WhatsApp Video 2026-12-27 at 6.32.19 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:02–01:15` |
 | `local-prabhuji-v04` | WhatsApp Video 2026-12-27 at 6.35.58 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:01–01:14` |
 | `local-prabhuji-v05` | WhatsApp Video 2026-12-27 at 6.39.35 PM.mp4 | श्रील भक्तिशास्त्री जी महाराज | 1 | `00:00–00:58` |
