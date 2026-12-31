@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T02:03:51Z",
+  "updatedAt": "2026-12-31T17:48:32Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -452,15 +452,6 @@
       "status": "partially_clipped",
       "clippedSegments": [
         {
-          "clipId": "day-2-shrimad-bhagwat-katha/02-javaanee-se-hee-bhajan-kaa-abhyaas-kyon-zarooree-hai-burhaape-men-bhajan-naheen-hotaa",
-          "startSec": 461.5,
-          "endSec": 519.4,
-          "topic": "जवानी से ही भजन का अभ्यास क्यों ज़रूरी है बुढ़ापे में भजन नहीं होता",
-          "releaseTag": "day-2-shrimad-bhagwat-katha",
-          "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:54:42Z"
-        },
-        {
           "clipId": "day-2-shrimad-bhagwat-katha/13-kuntee-maataa-kee-bhaavapoorn-stuti-he-prabhu-vipattiyaan-rahen-par-aapakaa-sang-banaa-rahe",
           "startSec": 461.5,
           "endSec": 519.4,
@@ -471,12 +462,12 @@
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/01-do-baaten-kabhee-mat-bhoolanaa-ek-mrityu-ko-dooje-shree-bhagavaan-ko",
-          "startSec": 1146.3,
-          "endSec": 1188.0,
+          "startSec": 817.65,
+          "endSec": 855.45,
           "topic": "दो बातें कभी मत भूलना - एक मृत्यु को, दूजे श्री भगवान को",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:53:09Z"
+          "updatedAt": "2026-12-31T17:48:32Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-bhajan-ke-lie-hai-kisane-dekhaa-svarg-narak-kyaa-kisee-ne-whatsapp-stetas",
@@ -486,6 +477,15 @@
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
           "updatedAt": "2026-12-28T12:09:02Z"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/02-javaanee-se-hee-bhajan-kaa-abhyaas-kyon-zarooree-hai-burhaape-men-bhajan-naheen-hotaa",
+          "startSec": 1437.02,
+          "endSec": 1486.68,
+          "topic": "जवानी से ही भजन का अभ्यास क्यों ज़रूरी है बुढ़ापे में भजन नहीं होता",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2026-12-31T17:48:32Z"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/03-duniyaa-kee-plaaning-pal-bhar-men-dharee-rah-jaatee-hai-jeevan-kaa-ek-kshan-bhee-nishchit-naheen",
