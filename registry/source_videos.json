@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T17:48:32Z",
+  "updatedAt": "2027-01-01T23:43:50Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -95,7 +95,20 @@
           "topic": "विवाह का असली उद्देश्य क्या है — 'जननी जने तो भक्तजन'",
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:10:58Z"
+          "updatedAt": "2026-12-28T11:10:58Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-short-updesh/06-vivaah-kaa-uddeshy"
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/06-vivaah-kaa-uddeshy",
+          "clipNumber": "06",
+          "startSec": 26.76,
+          "endSec": 99.88,
+          "topic": "विवाह का उद्देश्य",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "bhaktishastri-short-updesh/06-vivaah-kaa-asalee-uddeshy-kyaa-hai-jananee-jane-to-bhaktajan"
         }
       ]
     },
@@ -114,7 +127,9 @@
           "topic": "हरिनाम में हमसे ये 10 नामापराध कैसे हो जाते हैं",
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:38:55Z"
+          "updatedAt": "2026-12-28T11:38:55Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-short-updesh/07-das-naamaaparaadh"
         },
         {
           "clipId": "bhaktishastri-short-updesh/08-naamaaparaadh-se-vishuddh-harinaam-tak-kaise-pahunchen",
@@ -125,6 +140,17 @@
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v1",
           "uploaded": true
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/07-das-naamaaparaadh",
+          "clipNumber": "07",
+          "startSec": 16.73,
+          "endSec": 76.06,
+          "topic": "दस नामापराध",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "bhaktishastri-short-updesh/07-harinaam-men-hamase-ye-10-naamaaparaadh-kaise-ho-jaate-hain"
         }
       ]
     },
@@ -163,7 +189,20 @@
           "topic": "नौकरी-व्यापार करते हुए भगवान की भक्ति कैसे करें",
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:12:25Z"
+          "updatedAt": "2026-12-28T11:12:25Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-short-updesh/10-grihasth-jeevan-men-bhakti"
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/10-grihasth-jeevan-men-bhakti",
+          "clipNumber": "10",
+          "startSec": 14.17,
+          "endSec": 62.43,
+          "topic": "गृहस्थ जीवन में भक्ति",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "bhaktishastri-short-updesh/10-naukaree-vyaapaar-karate-hue-bhagavaan-kee-bhakti-kaise-karen"
         }
       ]
     },
@@ -231,7 +270,9 @@
           "topic": "शरीर, मन और आत्मा की खुराक — भागवत कथा किसे अच्छी लगती है",
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:14:31Z"
+          "updatedAt": "2026-12-28T11:14:31Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-short-updesh/14-aatmaa-kee-khuraak-kyaa-hai"
         },
         {
           "clipId": "bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen",
@@ -241,6 +282,17 @@
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
           "updatedAt": "2026-12-28T11:15:36Z"
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/14-aatmaa-kee-khuraak-kyaa-hai",
+          "clipNumber": "14",
+          "startSec": 16.05,
+          "endSec": 114.4,
+          "topic": "आत्मा की खुराक क्या है",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "bhaktishastri-short-updesh/14-shareer-man-aur-aatmaa-kee-khuraak-bhaagavat-kathaa-kise-achchhee-lagatee-hai"
         }
       ]
     },
@@ -278,7 +330,20 @@
           "topic": "हिन्दू पंचांग का अद्भुत विज्ञान — अधिकमास क्यों आता है",
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:23:16Z"
+          "updatedAt": "2026-12-28T11:23:16Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-short-updesh/17-adhikamaas-kyon-aataa-hai"
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/17-adhikamaas-kyon-aataa-hai",
+          "clipNumber": "17",
+          "startSec": 17,
+          "endSec": 166.84,
+          "topic": "अधिकमास क्यों आता है",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "bhaktishastri-short-updesh/17-hindoo-panchaang-kaa-adbhut-vijnyaan-adhikamaas-kyon-aataa-hai"
         }
       ]
     },
@@ -297,7 +362,20 @@
           "topic": "गुरुदेव कृपा बिन्दु दिया करो — परम पावन वैष्णव भजन एवं आशीर्वचन",
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:25:59Z"
+          "updatedAt": "2026-12-28T11:25:59Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo"
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo",
+          "clipNumber": "18",
+          "startSec": 32.72,
+          "endSec": 154.28,
+          "topic": "गुरुदेव कृपा बिन्दु दिया करो",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-param-paavan-vaishnav-bhajan-evan-aasheervachan"
         }
       ]
     },
@@ -326,7 +404,20 @@
           "topic": "निर्जला एकादशी का वास्तविक व वैज्ञानिक रहस्य — 'उपवास' क्या है",
           "releaseTag": "bhaktishastri-short-updesh",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:29:36Z"
+          "updatedAt": "2026-12-28T11:29:36Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-short-updesh/20-upavaas-kaa-arth"
+        },
+        {
+          "clipId": "bhaktishastri-short-updesh/20-upavaas-kaa-arth",
+          "clipNumber": "20",
+          "startSec": 515.75,
+          "endSec": 665.66,
+          "topic": "उपवास का अर्थ",
+          "releaseTag": "bhaktishastri-short-updesh",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "bhaktishastri-short-updesh/20-nirjalaa-ekaadashee-kaa-vaastavik-v-vaijnyaanik-rahasy-upavaas-kyaa-hai"
         }
       ]
     },
@@ -374,7 +465,9 @@
           "topic": "कौन सा धर्म सही और कौन सा पाखंड वेद, श्रीमद् भागवत, गीता और रामचरितमानस की",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:05:03Z"
+          "updatedAt": "2026-12-28T11:05:03Z",
+          "archived": true,
+          "supersededBy": "day-1-shrimad-bhagwat-katha/07-kaun-saa-dharm-sahee-aur-kaun-saa-paakhand"
         },
         {
           "clipId": "day-1-shrimad-bhagwat-katha/03-bhaag-1-shankheshvar-mahaaraaj-kaa-adbhut-drishtaant-binaa-soche-samajhe-bherachaal-aur-andhavishvaas",
@@ -383,7 +476,9 @@
           "topic": "'शंखेश्वर महाराज' का अद्भुत दृष्टांत - बिना सोचे-समझे भेड़चाल और अंधविश्वास",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T10:59:18Z"
+          "updatedAt": "2026-12-28T10:59:18Z",
+          "archived": true,
+          "supersededBy": "day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-kee-kathaa"
         },
         {
           "clipId": "day-1-shrimad-bhagwat-katha/03-bhaag-2-shankheshvar-mahaaraaj-kaa-adbhut-drishtaant-binaa-soche-samajhe-bherachaal-aur-andhavishvaas",
@@ -392,7 +487,9 @@
           "topic": "'शंखेश्वर महाराज' का अद्भुत दृष्टांत - बिना सोचे-समझे भेड़चाल और अंधविश्वास",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:01:52Z"
+          "updatedAt": "2026-12-28T11:01:52Z",
+          "archived": true,
+          "supersededBy": "day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-kee-kathaa"
         },
         {
           "clipId": "day-1-shrimad-bhagwat-katha/01-kyaa-mahaabhaarat-ghar-men-rakhane-se-laraaee-hotee-hai-is-kudhaaranaa-kaa-shaastrasammat-saty-jaanen",
@@ -430,7 +527,9 @@
           "topic": "चारों वेदों का सार नवनीत (मक्खन) ही श्रीमद् भागवत महापुराण है",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:02:59Z"
+          "updatedAt": "2026-12-28T11:02:59Z",
+          "archived": true,
+          "supersededBy": "day-1-shrimad-bhagwat-katha/06-chaaron-vedon-kaa-saar"
         },
         {
           "clipId": "day-1-shrimad-bhagwat-katha/02-shreemad-bhaagavat-kaa-asalee-marm-bhagavaan-aur-bhakti-tathaa-chaar-svayan-pratishthit-shree",
@@ -439,7 +538,64 @@
           "topic": "श्रीमद् भागवत का असली मर्म (भगवान और भक्ति) तथा चार स्वयं प्रतिष्ठित श्री",
           "releaseTag": "day-1-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T10:56:05Z"
+          "updatedAt": "2026-12-28T10:56:05Z",
+          "archived": true,
+          "supersededBy": "day-1-shrimad-bhagwat-katha/02-shreemadbhaagavat-kaa-marm"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/02-shreemadbhaagavat-kaa-marm",
+          "clipNumber": "02",
+          "startSec": 1560.025,
+          "endSec": 1641.33,
+          "topic": "श्रीमद्भागवत का मर्म",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-1-shrimad-bhagwat-katha/02-shreemad-bhaagavat-kaa-asalee-marm-bhagavaan-aur-bhakti-tathaa-chaar-svayan-pratishthit-shree"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-kee-kathaa",
+          "clipNumber": "03",
+          "startSec": 306.42,
+          "endSec": 407.94,
+          "topic": "शंखेश्वर महाराज की कथा",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-1-shrimad-bhagwat-katha/03-bhaag-1-shankheshvar-mahaaraaj-kaa-adbhut-drishtaant-binaa-soche-samajhe-bherachaal-aur-andhavishvaas"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-kee-kathaa",
+          "clipNumber": "03",
+          "startSec": 459.02,
+          "endSec": 523.07,
+          "topic": "शंखेश्वर महाराज की कथा",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-1-shrimad-bhagwat-katha/03-bhaag-2-shankheshvar-mahaaraaj-kaa-adbhut-drishtaant-binaa-soche-samajhe-bherachaal-aur-andhavishvaas"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/06-chaaron-vedon-kaa-saar",
+          "clipNumber": "06",
+          "startSec": 1525.25,
+          "endSec": 1558.38,
+          "topic": "चारों वेदों का सार",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-1-shrimad-bhagwat-katha/06-chaaron-vedon-kaa-saar-navaneet-makkhan-hee-shreemad-bhaagavat-mahaapuraan-hai"
+        },
+        {
+          "clipId": "day-1-shrimad-bhagwat-katha/07-kaun-saa-dharm-sahee-aur-kaun-saa-paakhand",
+          "clipNumber": "07",
+          "startSec": 45.5,
+          "endSec": 131.55,
+          "topic": "कौन सा धर्म सही और कौन सा पाखंड",
+          "releaseTag": "day-1-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-1-shrimad-bhagwat-katha/07-kaun-saa-dharm-sahee-aur-kaun-saa-paakhand-ved-shreemad-bhaagavat-geetaa-aur-raamacharitamaanas-kee"
         }
       ]
     },
@@ -467,7 +623,9 @@
           "topic": "दो बातें कभी मत भूलना - एक मृत्यु को, दूजे श्री भगवान को",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-31T17:48:32Z"
+          "updatedAt": "2026-12-31T17:48:32Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/01-do-baaten-kabhee-mat-bhoolanaa"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-bhajan-ke-lie-hai-kisane-dekhaa-svarg-narak-kyaa-kisee-ne-whatsapp-stetas",
@@ -476,7 +634,9 @@
           "topic": "मनुष्य जीवन भजन के लिए है - 'किसने देखा स्वर्ग-नरक क्या किसी ने WhatsApp स्टेटस",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:09:02Z"
+          "updatedAt": "2026-12-28T12:09:02Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-kisalie-milaa"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/02-javaanee-se-hee-bhajan-kaa-abhyaas-kyon-zarooree-hai-burhaape-men-bhajan-naheen-hotaa",
@@ -494,7 +654,9 @@
           "topic": "दुनिया की प्लानिंग पल भर में धरी रह जाती है - जीवन का एक क्षण भी निश्चित नहीं",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:56:10Z"
+          "updatedAt": "2026-12-28T11:56:10Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/03-jeevan-kaa-ek-kshan-bhee-nishchit-naheen"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain-deh-aur-sansaar-kaa-saty",
@@ -503,7 +665,9 @@
           "topic": "जा दिन ये मन पंछी उड़ जइहैं - देह और संसार का सत्य",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T11:57:49Z"
+          "updatedAt": "2026-12-28T11:57:49Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/06-bhagavaan-se-sabako-chaahie-par-bhagavaan-svayan-kisee-ko-naheen-chaahie",
@@ -521,7 +685,9 @@
           "topic": "जड़ सींचने से पूरा वृक्ष तृप्त होता है - श्री भगवान ही सबके मूल हैं",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:00:50Z"
+          "updatedAt": "2026-12-28T12:00:50Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/08-sanaatan-dharm-men-deepak-prajvalit-kiyaa-jaataa-hai-bujhaayaa-naheen-jaataa-janmadin-kaa",
@@ -530,7 +696,9 @@
           "topic": "सनातन धर्म में दीपक प्रज्वलित किया जाता है, बुझाया नहीं जाता - जन्मदिन का",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:02:05Z"
+          "updatedAt": "2026-12-28T12:02:05Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/08-janmadin-par-deepak-kyon-jalaaen"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-ke-udaaharan-se-samajhen-bhagavaan-maayaa-ke-adheen-naheen-maayaadheesh-hain",
@@ -539,7 +707,9 @@
           "topic": "जेलर और कैदी के उदाहरण से समझें - भगवान माया के अधीन नहीं, मायाधीश हैं",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:04:04Z"
+          "updatedAt": "2026-12-28T12:04:04Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-kaa-udaaharan"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/14-bhaag-1-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men",
@@ -548,7 +718,9 @@
           "topic": "सुई के छेद से हाथी निकालने की कथा - भगवान तर्क से नहीं, केवल भक्ति से समझ में",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:13:10Z"
+          "updatedAt": "2026-12-28T12:13:10Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/14-bhaag-2-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men",
@@ -557,7 +729,9 @@
           "topic": "सुई के छेद से हाथी निकालने की कथा - भगवान तर्क से नहीं, केवल भक्ति से समझ में",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:15:56Z"
+          "updatedAt": "2026-12-28T12:15:56Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/15-paavan-bhajan-o-praanee-bhaj-le-raadhe-shyaam-kaam-tere-koee-naa-aavego-sanpoorn-dohon-v",
@@ -566,7 +740,9 @@
           "topic": "पावन भजन - 'ओ प्राणी भज ले राधे श्याम, काम तेरे कोई ना आवेगो।' (संपूर्ण दोहों व",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:18:50Z"
+          "updatedAt": "2026-12-28T12:18:50Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/15-o-praanee-bhaj-le-raadhe-shyaam"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/05-jo-praarabdh-men-hai-vo-jangal-men-bhee-mil-jaaegaa-aavashyakataa-se-adhik-moh-kyon",
@@ -585,7 +761,9 @@
           "topic": "जब संसार का नाम ही 'दुखालय' है, तो यहाँ स्थायी सुख कहाँ जैसे औषधालय में दवा",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:21:16Z"
+          "updatedAt": "2026-12-28T12:21:16Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sthaayee-sukh-kahaan"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/17-shreeman-nityaanand-prabhu-aur-haridaas-thaakur-kee-ghar-ghar-harinaam-bhikshaa-leelaa-bolo",
@@ -594,7 +772,9 @@
           "topic": "श्रीमन् नित्यानंद प्रभु और हरिदास ठाकुर की घर-घर हरिनाम भिक्षा लीला - 'बोलो",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:23:29Z"
+          "updatedAt": "2026-12-28T12:23:29Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-bhikshaa-kee-leelaa"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/10-janm-maran-mitaane-vaale-bhagavaan-se-naashavaan-sansaar-kyon-maanganaa",
@@ -603,7 +783,9 @@
           "topic": "जन्म-मरण मिटाने वाले भगवान से नाशवान संसार क्यों मांगना",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:06:20Z"
+          "updatedAt": "2026-12-28T12:06:20Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/10-bhagavaan-se-kyaa-maangen"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho-jab-bhagavaan-ke-charanon-kaa-shreshth-ras-mile",
@@ -612,7 +794,9 @@
           "topic": "मन की चंचलता कैसे शांत हो जब भगवान के चरणों का श्रेष्ठ रस मिले",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:07:44Z"
+          "updatedAt": "2026-12-28T12:07:44Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang-sansaar-kee-aasakti-ko-hataakar-shree-bhagavaan-v-bhakton",
@@ -621,7 +805,9 @@
           "topic": "वल्लभाचार्य जी का दिव्य प्रसंग - संसार की आसक्ति को हटाकर श्री भगवान व भक्तों",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:25:34Z"
+          "updatedAt": "2026-12-28T12:25:34Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-kaa-bhaavapoorn-charitr-sab-ko-ganne-baantakar-antim-ganne-ke-do",
@@ -630,7 +816,9 @@
           "topic": "संत तुकाराम जी का भावपूर्ण चरित्र - सब को गन्ने बाँटकर अंतिम गन्ने के दो",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:27:10Z"
+          "updatedAt": "2026-12-28T12:27:10Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-aur-ganne-kaa-prasang"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-sanpoorn-divy-aaratee-aaratee-ati-paavan-puraan-kee",
@@ -648,7 +836,9 @@
           "topic": "दिव्य श्री हरिनाम संकीर्तन - 'हरे कृष्ण हरे कृष्ण, कृष्ण कृष्ण हरे हरे।' - गौर",
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:32:32Z"
+          "updatedAt": "2026-12-28T12:32:32Z",
+          "archived": true,
+          "supersededBy": "day-2-shrimad-bhagwat-katha/21-harinaam-sankeertan"
         },
         {
           "clipId": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men",
@@ -659,6 +849,204 @@
           "releaseTag": "day-2-shrimad-bhagwat-katha",
           "qualityVersion": "v1",
           "uploaded": false
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/01-do-baaten-kabhee-mat-bhoolanaa",
+          "clipNumber": "01",
+          "startSec": 817.65,
+          "endSec": 849.9,
+          "topic": "दो बातें कभी मत भूलना",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/01-do-baaten-kabhee-mat-bhoolanaa-ek-mrityu-ko-dooje-shree-bhagavaan-ko"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/03-jeevan-kaa-ek-kshan-bhee-nishchit-naheen",
+          "clipNumber": "03",
+          "startSec": 2204.4,
+          "endSec": 2251.48,
+          "topic": "जीवन का एक क्षण भी निश्चित नहीं",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/03-duniyaa-kee-plaaning-pal-bhar-men-dharee-rah-jaatee-hai-jeevan-kaa-ek-kshan-bhee-nishchit-naheen"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain",
+          "clipNumber": "04",
+          "startSec": 2370.4,
+          "endSec": 2434.0,
+          "topic": "जा दिन ये मन पंछी उड़ जइहैं",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain-deh-aur-sansaar-kaa-saty"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai",
+          "clipNumber": "07",
+          "startSec": 3331.4,
+          "endSec": 3380.43,
+          "topic": "जड़ सींचने से पूरा वृक्ष तृप्त होता है",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai-shree-bhagavaan-hee-sabake-mool-hain"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/08-janmadin-par-deepak-kyon-jalaaen",
+          "clipNumber": "08",
+          "startSec": 3463,
+          "endSec": 3507.35,
+          "topic": "जन्मदिन पर दीपक क्यों जलाएँ",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/08-sanaatan-dharm-men-deepak-prajvalit-kiyaa-jaataa-hai-bujhaayaa-naheen-jaataa-janmadin-kaa"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-kaa-udaaharan",
+          "clipNumber": "09",
+          "startSec": 4062.9,
+          "endSec": 4106.68,
+          "topic": "जेलर और कैदी का उदाहरण",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-ke-udaaharan-se-samajhen-bhagavaan-maayaa-ke-adheen-naheen-maayaadheesh-hain"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/10-bhagavaan-se-kyaa-maangen",
+          "clipNumber": "10",
+          "startSec": 8856.6,
+          "endSec": 8935.84,
+          "topic": "भगवान से क्या माँगें",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/10-janm-maran-mitaane-vaale-bhagavaan-se-naashavaan-sansaar-kyon-maanganaa"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho",
+          "clipNumber": "11",
+          "startSec": 10621.31,
+          "endSec": 10662.5,
+          "topic": "मन की चंचलता कैसे शांत हो",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho-jab-bhagavaan-ke-charanon-kaa-shreshth-ras-mile"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-kisalie-milaa",
+          "clipNumber": "12",
+          "startSec": 1146.3,
+          "endSec": 1187.99,
+          "topic": "मनुष्य जीवन किसलिए मिला",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/12-manushy-jeevan-bhajan-ke-lie-hai-kisane-dekhaa-svarg-narak-kyaa-kisee-ne-whatsapp-stetas"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee",
+          "clipNumber": "14",
+          "startSec": 4490,
+          "endSec": 4588.15,
+          "topic": "सुई के छेद से हाथी",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/14-bhaag-1-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee",
+          "clipNumber": "14",
+          "startSec": 4588.41,
+          "endSec": 4626.54,
+          "topic": "सुई के छेद से हाथी",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/14-bhaag-2-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee",
+          "clipNumber": "14",
+          "startSec": 4664.44,
+          "endSec": 4681.57,
+          "topic": "सुई के छेद से हाथी",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/14-bhaag-2-suee-ke-chhed-se-haathee-nikaalane-kee-kathaa-bhagavaan-tark-se-naheen-keval-bhakti-se-samajh-men"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/15-o-praanee-bhaj-le-raadhe-shyaam",
+          "clipNumber": "15",
+          "startSec": 4805,
+          "endSec": 4956.25,
+          "topic": "ओ प्राणी भज ले राधे श्याम",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/15-paavan-bhajan-o-praanee-bhaj-le-raadhe-shyaam-kaam-tere-koee-naa-aavego-sanpoorn-dohon-v"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sthaayee-sukh-kahaan",
+          "clipNumber": "16",
+          "startSec": 6953,
+          "endSec": 7040.22,
+          "topic": "दुखालय में स्थायी सुख कहाँ",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/16-jab-sansaar-kaa-naam-hee-dukhaalay-hai-to-yahaan-sthaayee-sukh-kahaan-jaise-aushadhaalay-men-davaa"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-bhikshaa-kee-leelaa",
+          "clipNumber": "17",
+          "startSec": 8461.5,
+          "endSec": 8545.18,
+          "topic": "घर-घर हरिनाम भिक्षा की लीला",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/17-shreeman-nityaanand-prabhu-aur-haridaas-thaakur-kee-ghar-ghar-harinaam-bhikshaa-leelaa-bolo"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang",
+          "clipNumber": "18",
+          "startSec": 10939.5,
+          "endSec": 11018.5,
+          "topic": "वल्लभाचार्य जी का दिव्य प्रसंग",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang-sansaar-kee-aasakti-ko-hataakar-shree-bhagavaan-v-bhakton"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-aur-ganne-kaa-prasang",
+          "clipNumber": "19",
+          "startSec": 11355,
+          "endSec": 11416.27,
+          "topic": "संत तुकाराम जी और गन्ने का प्रसंग",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-kaa-bhaavapoorn-charitr-sab-ko-ganne-baantakar-antim-ganne-ke-do"
+        },
+        {
+          "clipId": "day-2-shrimad-bhagwat-katha/21-harinaam-sankeertan",
+          "clipNumber": "21",
+          "startSec": 15277.73,
+          "endSec": 15350.93,
+          "topic": "हरिनाम संकीर्तन",
+          "releaseTag": "day-2-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-2-shrimad-bhagwat-katha/21-divy-shree-harinaam-sankeertan-hare-krishn-hare-krishn-krishn-krishn-hare-hare-gaur"
         }
       ]
     },
@@ -677,7 +1065,9 @@
           "topic": "बया चिड़िया और बंदर की कथा - हर किसी को सीख मत दो",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:27:44Z"
+          "updatedAt": "2026-12-28T17:27:44Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/01-bayaa-aur-bandar-kee-kathaa"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/02-bhaag-1-moksh-komaa-jaisee-avasthaa-hai-prithu-mahaaraaj-ne-kyon-maange-10-000-kaan",
@@ -686,7 +1076,9 @@
           "topic": "मोक्ष कोमा जैसी अवस्था है पृथु महाराज ने क्यों मांगे १०,००० कान",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:31:26Z"
+          "updatedAt": "2026-12-28T17:31:26Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/02-prithu-mahaaraaj-ne-kyaa-maangaa"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/02-moksh-komaa-jaisee-avasthaa-hai-prithu-mahaaraaj-ne-kyon-maange-10-000-kaan",
@@ -705,7 +1097,9 @@
           "topic": "मोक्ष कोमा जैसी अवस्था है पृथु महाराज ने क्यों मांगे १०,००० कान",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:35:31Z"
+          "updatedAt": "2026-12-28T17:35:31Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/02-prithu-mahaaraaj-ne-kyaa-maangaa"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/03-bhaag-1-maansaahaar-saatvik-bhog-aur-chaay-prasaad-par-sateek-prahaar",
@@ -714,7 +1108,9 @@
           "topic": "मांसाहार, सात्विक भोग और 'चाय प्रसाद' पर सटीक प्रहार",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:38:34Z"
+          "updatedAt": "2026-12-28T17:38:34Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/03-saattvik-bhog-aur-prasaad"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/03-maansaahaar-saatvik-bhog-aur-chaay-prasaad-par-sateek-prahaar",
@@ -733,7 +1129,9 @@
           "topic": "मांसाहार, सात्विक भोग और 'चाय प्रसाद' पर सटीक प्रहार",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:42:53Z"
+          "updatedAt": "2026-12-28T17:42:53Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/03-saattvik-bhog-aur-prasaad"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/04-bhaag-1-gurukul-ke-shishy-aur-kuen-kee-kathaa-grihasth-kab-andhakoop-ban-jaataa-hai",
@@ -742,7 +1140,9 @@
           "topic": "गुरुकुल के शिष्य और कुएँ की कथा - गृहस्थ कब अंधकूप बन जाता है",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:45:23Z"
+          "updatedAt": "2026-12-28T17:45:23Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/04-gurukul-ke-shishy-aur-kuen-kee-kathaa"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/04-gurukul-ke-shishy-aur-kuen-kee-kathaa-grihasth-kab-andhakoop-ban-jaataa-hai",
@@ -761,7 +1161,9 @@
           "topic": "गुरुकुल के शिष्य और कुएँ की कथा - गृहस्थ कब अंधकूप बन जाता है",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:48:50Z"
+          "updatedAt": "2026-12-28T17:48:50Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/04-gurukul-ke-shishy-aur-kuen-kee-kathaa"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/05-bhaag-1-jaise-vriksh-kee-jar-seenchanaa-vaise-bhagavaan-kee-bhakti-sabhee-devataa-prasann",
@@ -770,7 +1172,9 @@
           "topic": "जैसे वृक्ष की जड़ सींचना, वैसे भगवान की भक्ति - सभी देवता प्रसन्न!",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:51:37Z"
+          "updatedAt": "2026-12-28T17:51:37Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/05-vriksh-kee-jar-aur-bhakti"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/05-jaise-vriksh-kee-jar-seenchanaa-vaise-bhagavaan-kee-bhakti-sabhee-devataa-prasann",
@@ -789,7 +1193,9 @@
           "topic": "जैसे वृक्ष की जड़ सींचना, वैसे भगवान की भक्ति - सभी देवता प्रसन्न!",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:54:53Z"
+          "updatedAt": "2026-12-28T17:54:53Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/05-vriksh-kee-jar-aur-bhakti"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/06-raajaa-peepaajee-ko-devee-maan-kaa-sandesh-mukti-keval-bhagavaan-kee-bhakti-se",
@@ -798,7 +1204,9 @@
           "topic": "राजा पीपाजी को देवी माँ का संदेश - मुक्ति केवल भगवान की भक्ति से",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:59:20Z"
+          "updatedAt": "2026-12-28T17:59:20Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/06-raajaa-peepaajee-kaa-prasang"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/07-rishabhadev-jee-kaa-upadesh-jo-bhakti-n-sikhaae-vah-guru-pitaa-maataa-naheen",
@@ -817,7 +1225,9 @@
           "topic": "कंजूस सेठ जी और अंतिम समय - भजन को बुढ़ापे पर मत टालो",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:03:07Z"
+          "updatedAt": "2026-12-28T18:03:07Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/08-kanjoos-seth-kaa-antim-samay"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/08-kanjoos-seth-jee-aur-antim-samay-bhajan-ko-burhaape-par-mat-taalo",
@@ -836,7 +1246,9 @@
           "topic": "कंजूस सेठ जी और अंतिम समय - भजन को बुढ़ापे पर मत टालो",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:05:35Z"
+          "updatedAt": "2026-12-28T18:05:35Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/08-kanjoos-seth-kaa-antim-samay"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/09-bhaag-1-deen-dukhiyon-kee-sevaa-banaam-maadhav-sevaa-jar-bharat-jee-kaa-shaastreey-samaadhaan",
@@ -845,7 +1257,9 @@
           "topic": "दीन-दुखियों की सेवा बनाम माधव सेवा - जड़ भरत जी का शास्त्रीय समाधान",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:09:08Z"
+          "updatedAt": "2026-12-28T18:09:08Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/09-sevaa-aur-bhakti"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/09-deen-dukhiyon-kee-sevaa-banaam-maadhav-sevaa-jar-bharat-jee-kaa-shaastreey-samaadhaan",
@@ -864,7 +1278,9 @@
           "topic": "दीन-दुखियों की सेवा बनाम माधव सेवा - जड़ भरत जी का शास्त्रीय समाधान",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:11:18Z"
+          "updatedAt": "2026-12-28T18:11:18Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/09-sevaa-aur-bhakti"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/10-parivaar-kaa-kartaa-kaun-aur-shivaajee-samarth-guru-raamadaas-jee-kaa-patthar-men-keeraa-prasang",
@@ -883,7 +1299,8 @@
           "topic": "भावपूर्ण संकीर्तन भजन - 'कृष्ण गोविंद गोपाल गाते चलो, काम करते रहो नाम लेते",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:13:49Z"
+          "updatedAt": "2026-12-28T18:13:49Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/11-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete",
@@ -902,7 +1319,8 @@
           "topic": "भावपूर्ण संकीर्तन भजन - 'कृष्ण गोविंद गोपाल गाते चलो, काम करते रहो नाम लेते",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:16:16Z"
+          "updatedAt": "2026-12-28T18:16:16Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/11-bhaag-3-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete",
@@ -911,7 +1329,8 @@
           "topic": "भावपूर्ण संकीर्तन भजन - 'कृष्ण गोविंद गोपाल गाते चलो, काम करते रहो नाम लेते",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:18:47Z"
+          "updatedAt": "2026-12-28T18:18:47Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/11-bhaag-4-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete",
@@ -920,7 +1339,8 @@
           "topic": "भावपूर्ण संकीर्तन भजन - 'कृष्ण गोविंद गोपाल गाते चलो, काम करते रहो नाम लेते",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:21:18Z"
+          "updatedAt": "2026-12-28T18:21:18Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/11-bhaag-5-bhaavapoorn-sankeertan-bhajan-krishn-govind-gopaal-gaate-chalo-kaam-karate-raho-naam-lete",
@@ -929,7 +1349,8 @@
           "topic": "भावपूर्ण संकीर्तन भजन - 'कृष्ण गोविंद गोपाल गाते चलो, काम करते रहो नाम लेते",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:23:54Z"
+          "updatedAt": "2026-12-28T18:23:54Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/12-kaalasootr-narak-maataa-pitaa-se-bair-aur-binaa-bhagavaan-ko-bhog-lagaae-bhojan",
@@ -938,7 +1359,9 @@
           "topic": "कालसूत्र नरक - माता-पिता से बैर और बिना भगवान को भोग लगाए भोजन",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:27:59Z"
+          "updatedAt": "2026-12-28T18:27:59Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/12-bhojan-aur-bhog"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/13-bhaag-1-praanarodh-narak-kuttaa-paalanaa-banaam-gausevaa-aur-tulaseedaas-jee-dvaaraa-gau-rakshaa",
@@ -947,7 +1370,9 @@
           "topic": "प्राणरोध नरक - कुत्ता पालना बनाम गौसेवा और तुलसीदास जी द्वारा गौ-रक्षा",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:30:43Z"
+          "updatedAt": "2026-12-28T18:30:43Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/13-aacharan-aur-saty-vachan"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/13-praanarodh-narak-kuttaa-paalanaa-banaam-gausevaa-aur-tulaseedaas-jee-dvaaraa-gau-rakshaa",
@@ -966,7 +1391,9 @@
           "topic": "प्राणरोध नरक - कुत्ता पालना बनाम गौसेवा और तुलसीदास जी द्वारा गौ-रक्षा",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:34:06Z"
+          "updatedAt": "2026-12-28T18:34:06Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/13-aacharan-aur-saty-vachan"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/14-akabar-aur-beerabal-kaa-mazedaar-prasang-jab-chuppee-bhee-pol-khol-detee-hai",
@@ -984,7 +1411,9 @@
           "topic": "दवाई तभी असर करेगी जब परहेज़ होगा - १० नामापराध जिनसे नाम जप में बचना चाहिए",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:40:51Z"
+          "updatedAt": "2026-12-28T18:40:51Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/15-davaaee-ke-saath-parahez"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/15-davaaee-tabhee-asar-karegee-jab-parahez-hogaa-10-naamaaparaadh-jinase-naam-jap-men-bachanaa-chaahie",
@@ -1003,7 +1432,9 @@
           "topic": "दवाई तभी असर करेगी जब परहेज़ होगा - १० नामापराध जिनसे नाम जप में बचना चाहिए",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:45:09Z"
+          "updatedAt": "2026-12-28T18:45:09Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/15-davaaee-ke-saath-parahez"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/16-indr-aur-guru-brihaspati-kaa-prasang-maalaa-jap-bhee-chhor-kar-santon-kaa-satkaar-karen",
@@ -1012,7 +1443,9 @@
           "topic": "इंद्र और गुरु बृहस्पति का प्रसंग - माला जप भी छोड़ कर संतों का सत्कार करें",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:47:40Z"
+          "updatedAt": "2026-12-28T18:47:40Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/16-satkaar-kaa-mahatv"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/17-bhaag-1-shreevaas-pandit-jee-ke-putr-kaa-dehaant-aur-shree-chaitany-mahaaprabhu-kaa-adbhut",
@@ -1021,7 +1454,9 @@
           "topic": "श्रीवास पंडित जी के पुत्र का देहांत और श्री चैतन्य महाप्रभु का अद्भुत",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:50:02Z"
+          "updatedAt": "2026-12-28T18:50:02Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/17-shreevaas-jee-kaa-vishvaas"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/17-shreevaas-pandit-jee-ke-putr-kaa-dehaant-aur-shree-chaitany-mahaaprabhu-kaa-adbhut",
@@ -1040,7 +1475,9 @@
           "topic": "श्रीवास पंडित जी के पुत्र का देहांत और श्री चैतन्य महाप्रभु का अद्भुत",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:53:18Z"
+          "updatedAt": "2026-12-28T18:53:18Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/17-shreevaas-jee-kaa-vishvaas"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/21-bhaag-1-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar",
@@ -1049,7 +1486,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:10:13Z"
+          "updatedAt": "2026-12-28T19:10:13Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/21-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar",
@@ -1068,7 +1506,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:12:53Z"
+          "updatedAt": "2026-12-28T19:12:53Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/21-bhaag-3-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar",
@@ -1077,7 +1516,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:21:14Z"
+          "updatedAt": "2026-12-28T19:21:14Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/21-bhaag-4-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar",
@@ -1086,7 +1526,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:24:27Z"
+          "updatedAt": "2026-12-28T19:24:27Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/21-bhaag-5-bhaktimay-sankeertan-bhajan-hare-krishn-hare-raam-naam-mukh-bol-re-sarv-dharm-shaastr-saar",
@@ -1095,7 +1536,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'हरे कृष्ण हरे राम नाम मुख बोल रे, सर्व धर्म शास्त्र सार",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:29:55Z"
+          "updatedAt": "2026-12-28T19:29:55Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/18-garbh-sanskaar-kaa-vijnyaan-maan-ke-aacharan-aur-dhaarmik-granthon-kaa-santaan-par-prabhaav",
@@ -1104,7 +1546,9 @@
           "topic": "गर्भ संस्कार का विज्ञान - माँ के आचरण और धार्मिक ग्रंथों का संतान पर प्रभाव",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:55:17Z"
+          "updatedAt": "2026-12-28T18:55:17Z",
+          "archived": true,
+          "supersededBy": "day-3-shrimad-bhagwat-katha/18-garbh-sanskaar"
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/19-prahlaad-jee-kaa-atal-vishvaas-vipatti-men-bhee-bhajan-kabhee-mat-chhoro",
@@ -1123,7 +1567,8 @@
           "topic": "ब्रह्मा जी के सारे वरदान बचाकर श्री नृसिंह भगवान का प्राकट्य व घर की देहरी",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T18:58:57Z"
+          "updatedAt": "2026-12-28T18:58:57Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/20-brahmaa-jee-ke-saare-varadaan-bachaakar-shree-nrisinh-bhagavaan-kaa-praakaty-v-ghar-kee-deharee",
@@ -1142,7 +1587,8 @@
           "topic": "ब्रह्मा जी के सारे वरदान बचाकर श्री नृसिंह भगवान का प्राकट्य व घर की देहरी",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:02:27Z"
+          "updatedAt": "2026-12-28T19:02:27Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/20-bhaag-3-brahmaa-jee-ke-saare-varadaan-bachaakar-shree-nrisinh-bhagavaan-kaa-praakaty-v-ghar-kee-deharee",
@@ -1151,7 +1597,8 @@
           "topic": "ब्रह्मा जी के सारे वरदान बचाकर श्री नृसिंह भगवान का प्राकट्य व घर की देहरी",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:06:57Z"
+          "updatedAt": "2026-12-28T19:06:57Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/22-bhaag-1-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3",
@@ -1160,7 +1607,8 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:32:38Z"
+          "updatedAt": "2026-12-28T19:32:38Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/22-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3",
@@ -1179,7 +1627,8 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:35:14Z"
+          "updatedAt": "2026-12-28T19:35:14Z",
+          "archived": true
         },
         {
           "clipId": "day-3-shrimad-bhagwat-katha/22-bhaag-3-divy-shreemad-bhaagavat-mahaapuraan-aaratee-divas-3",
@@ -1188,7 +1637,283 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती (दिवस 3)",
           "releaseTag": "day-3-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T19:38:01Z"
+          "updatedAt": "2026-12-28T19:38:01Z",
+          "archived": true
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/01-bayaa-aur-bandar-kee-kathaa",
+          "clipNumber": "01",
+          "startSec": 698.5,
+          "endSec": 771.85,
+          "topic": "बया और बंदर की कथा",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/01-bayaa-chiriyaa-aur-bandar-kee-kathaa-har-kisee-ko-seekh-mat-do"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/02-prithu-mahaaraaj-ne-kyaa-maangaa",
+          "clipNumber": "02",
+          "startSec": 1346.28,
+          "endSec": 1460.79,
+          "topic": "पृथु महाराज ने क्या माँगा",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/02-bhaag-1-moksh-komaa-jaisee-avasthaa-hai-prithu-mahaaraaj-ne-kyon-maange-10-000-kaan"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/02-prithu-mahaaraaj-ne-kyaa-maangaa",
+          "clipNumber": "02",
+          "startSec": 1460.79,
+          "endSec": 1492.81,
+          "topic": "पृथु महाराज ने क्या माँगा",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/02-bhaag-2-moksh-komaa-jaisee-avasthaa-hai-prithu-mahaaraaj-ne-kyon-maange-10-000-kaan"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/03-saattvik-bhog-aur-prasaad",
+          "clipNumber": "03",
+          "startSec": 1790.26,
+          "endSec": 1843.55,
+          "topic": "सात्त्विक भोग और प्रसाद",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/03-bhaag-1-maansaahaar-saatvik-bhog-aur-chaay-prasaad-par-sateek-prahaar"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/03-saattvik-bhog-aur-prasaad",
+          "clipNumber": "03",
+          "startSec": 1903.09,
+          "endSec": 1985.25,
+          "topic": "सात्त्विक भोग और प्रसाद",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/03-bhaag-2-maansaahaar-saatvik-bhog-aur-chaay-prasaad-par-sateek-prahaar"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/04-gurukul-ke-shishy-aur-kuen-kee-kathaa",
+          "clipNumber": "04",
+          "startSec": 2170.2,
+          "endSec": 2176.76,
+          "topic": "गुरुकुल के शिष्य और कुएँ की कथा",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/04-bhaag-1-gurukul-ke-shishy-aur-kuen-kee-kathaa-grihasth-kab-andhakoop-ban-jaataa-hai"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/04-gurukul-ke-shishy-aur-kuen-kee-kathaa",
+          "clipNumber": "04",
+          "startSec": 2211.9,
+          "endSec": 2250.09,
+          "topic": "गुरुकुल के शिष्य और कुएँ की कथा",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/04-bhaag-1-gurukul-ke-shishy-aur-kuen-kee-kathaa-grihasth-kab-andhakoop-ban-jaataa-hai"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/04-gurukul-ke-shishy-aur-kuen-kee-kathaa",
+          "clipNumber": "04",
+          "startSec": 2256.81,
+          "endSec": 2351.38,
+          "topic": "गुरुकुल के शिष्य और कुएँ की कथा",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/04-bhaag-2-gurukul-ke-shishy-aur-kuen-kee-kathaa-grihasth-kab-andhakoop-ban-jaataa-hai"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/05-vriksh-kee-jar-aur-bhakti",
+          "clipNumber": "05",
+          "startSec": 2556.5,
+          "endSec": 2652.96,
+          "topic": "वृक्ष की जड़ और भक्ति",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/05-bhaag-1-jaise-vriksh-kee-jar-seenchanaa-vaise-bhagavaan-kee-bhakti-sabhee-devataa-prasann"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/05-vriksh-kee-jar-aur-bhakti",
+          "clipNumber": "05",
+          "startSec": 2653.09,
+          "endSec": 2688.51,
+          "topic": "वृक्ष की जड़ और भक्ति",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/05-bhaag-2-jaise-vriksh-kee-jar-seenchanaa-vaise-bhagavaan-kee-bhakti-sabhee-devataa-prasann"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/05-vriksh-kee-jar-aur-bhakti",
+          "clipNumber": "05",
+          "startSec": 2728.02,
+          "endSec": 2758.33,
+          "topic": "वृक्ष की जड़ और भक्ति",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/05-bhaag-2-jaise-vriksh-kee-jar-seenchanaa-vaise-bhagavaan-kee-bhakti-sabhee-devataa-prasann"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/06-raajaa-peepaajee-kaa-prasang",
+          "clipNumber": "06",
+          "startSec": 2779,
+          "endSec": 2928.6,
+          "topic": "राजा पीपाजी का प्रसंग",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/06-raajaa-peepaajee-ko-devee-maan-kaa-sandesh-mukti-keval-bhagavaan-kee-bhakti-se"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/08-kanjoos-seth-kaa-antim-samay",
+          "clipNumber": "08",
+          "startSec": 4084.49,
+          "endSec": 4202.75,
+          "topic": "कंजूस सेठ का अंतिम समय",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/08-bhaag-1-kanjoos-seth-jee-aur-antim-samay-bhajan-ko-burhaape-par-mat-taalo"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/08-kanjoos-seth-kaa-antim-samay",
+          "clipNumber": "08",
+          "startSec": 4202.73,
+          "endSec": 4224.88,
+          "topic": "कंजूस सेठ का अंतिम समय",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/08-bhaag-2-kanjoos-seth-jee-aur-antim-samay-bhajan-ko-burhaape-par-mat-taalo"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/09-sevaa-aur-bhakti",
+          "clipNumber": "09",
+          "startSec": 5054.3,
+          "endSec": 5117.73,
+          "topic": "सेवा और भक्ति",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/09-bhaag-1-deen-dukhiyon-kee-sevaa-banaam-maadhav-sevaa-jar-bharat-jee-kaa-shaastreey-samaadhaan"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/09-sevaa-aur-bhakti",
+          "clipNumber": "09",
+          "startSec": 5191.51,
+          "endSec": 5277.68,
+          "topic": "सेवा और भक्ति",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/09-bhaag-2-deen-dukhiyon-kee-sevaa-banaam-maadhav-sevaa-jar-bharat-jee-kaa-shaastreey-samaadhaan"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/12-bhojan-aur-bhog",
+          "clipNumber": "12",
+          "startSec": 6747.1,
+          "endSec": 6900.26,
+          "topic": "भोजन और भोग",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/12-kaalasootr-narak-maataa-pitaa-se-bair-aur-binaa-bhagavaan-ko-bhog-lagaae-bhojan"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/13-aacharan-aur-saty-vachan",
+          "clipNumber": "13",
+          "startSec": 7007.1,
+          "endSec": 7067.16,
+          "topic": "आचरण और सत्य वचन",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/13-bhaag-1-praanarodh-narak-kuttaa-paalanaa-banaam-gausevaa-aur-tulaseedaas-jee-dvaaraa-gau-rakshaa"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/13-aacharan-aur-saty-vachan",
+          "clipNumber": "13",
+          "startSec": 7138.45,
+          "endSec": 7225.26,
+          "topic": "आचरण और सत्य वचन",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/13-bhaag-2-praanarodh-narak-kuttaa-paalanaa-banaam-gausevaa-aur-tulaseedaas-jee-dvaaraa-gau-rakshaa"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/15-davaaee-ke-saath-parahez",
+          "clipNumber": "15",
+          "startSec": 8876.3,
+          "endSec": 8926.83,
+          "topic": "दवाई के साथ परहेज़",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/15-bhaag-1-davaaee-tabhee-asar-karegee-jab-parahez-hogaa-10-naamaaparaadh-jinase-naam-jap-men-bachanaa-chaahie"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/15-davaaee-ke-saath-parahez",
+          "clipNumber": "15",
+          "startSec": 9025.05,
+          "endSec": 9130.09,
+          "topic": "दवाई के साथ परहेज़",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/15-bhaag-2-davaaee-tabhee-asar-karegee-jab-parahez-hogaa-10-naamaaparaadh-jinase-naam-jap-men-bachanaa-chaahie"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/16-satkaar-kaa-mahatv",
+          "clipNumber": "16",
+          "startSec": 9353.95,
+          "endSec": 9447.94,
+          "topic": "सत्कार का महत्व",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/16-indr-aur-guru-brihaspati-kaa-prasang-maalaa-jap-bhee-chhor-kar-santon-kaa-satkaar-karen"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/17-shreevaas-jee-kaa-vishvaas",
+          "clipNumber": "17",
+          "startSec": 10263.4,
+          "endSec": 10357.14,
+          "topic": "श्रीवास जी का विश्वास",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/17-bhaag-1-shreevaas-pandit-jee-ke-putr-kaa-dehaant-aur-shree-chaitany-mahaaprabhu-kaa-adbhut"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/17-shreevaas-jee-kaa-vishvaas",
+          "clipNumber": "17",
+          "startSec": 10356.81,
+          "endSec": 10419.69,
+          "topic": "श्रीवास जी का विश्वास",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/17-bhaag-2-shreevaas-pandit-jee-ke-putr-kaa-dehaant-aur-shree-chaitany-mahaaprabhu-kaa-adbhut"
+        },
+        {
+          "clipId": "day-3-shrimad-bhagwat-katha/18-garbh-sanskaar",
+          "clipNumber": "18",
+          "startSec": 13326,
+          "endSec": 13393.52,
+          "topic": "गर्भ संस्कार",
+          "releaseTag": "day-3-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-3-shrimad-bhagwat-katha/18-garbh-sanskaar-kaa-vijnyaan-maan-ke-aacharan-aur-dhaarmik-granthon-kaa-santaan-par-prabhaav"
         }
       ]
     },
@@ -1207,7 +1932,9 @@
           "topic": "भक्त सद्‌न कसाई की कथा - भगवान तर्क या विद्वत्ता से नहीं, केवल भक्ति से रीझते",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:00:22Z"
+          "updatedAt": "2026-12-28T20:00:22Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/01-bhakt-sadan-kee-kathaa"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/01-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate",
@@ -1226,7 +1953,9 @@
           "topic": "भक्त सद्‌न कसाई की कथा - भगवान तर्क या विद्वत्ता से नहीं, केवल भक्ति से रीझते",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:01:42Z"
+          "updatedAt": "2026-12-28T20:01:42Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/01-bhakt-sadan-kee-kathaa"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/02-bhaag-1-kroor-vyaadh-aur-devarshi-naarad-jee-paapakarm-kaa-phal-akele-hee-bhoganaa-parataa-hai",
@@ -1235,7 +1964,8 @@
           "topic": "क्रूर व्याध और देवर्षि नारद जी - पापकर्म का फल अकेले ही भोगना पड़ता है",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:05:19Z"
+          "updatedAt": "2026-12-28T20:05:19Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/02-kroor-vyaadh-aur-devarshi-naarad-jee-paapakarm-kaa-phal-akele-hee-bhoganaa-parataa-hai",
@@ -1254,7 +1984,8 @@
           "topic": "क्रूर व्याध और देवर्षि नारद जी - पापकर्म का फल अकेले ही भोगना पड़ता है",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:10:00Z"
+          "updatedAt": "2026-12-28T20:10:00Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/02-bhaag-3-kroor-vyaadh-aur-devarshi-naarad-jee-paapakarm-kaa-phal-akele-hee-bhoganaa-parataa-hai",
@@ -1263,7 +1994,8 @@
           "topic": "क्रूर व्याध और देवर्षि नारद जी - पापकर्म का फल अकेले ही भोगना पड़ता है",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:13:11Z"
+          "updatedAt": "2026-12-28T20:13:11Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/03-bhaag-1-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain",
@@ -1272,7 +2004,8 @@
           "topic": "मृगतृष्णा और अंधकूप संसार - विषय भोग सुख नहीं, रोग और दुख का कारण हैं",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:16:47Z"
+          "updatedAt": "2026-12-28T20:16:47Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/03-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain",
@@ -1291,7 +2024,8 @@
           "topic": "मृगतृष्णा और अंधकूप संसार - विषय भोग सुख नहीं, रोग और दुख का कारण हैं",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:19:56Z"
+          "updatedAt": "2026-12-28T20:19:56Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/03-bhaag-3-mrigatrishnaa-aur-andhakoop-sansaar-vishay-bhog-sukh-naheen-rog-aur-dukh-kaa-kaaran-hain",
@@ -1300,7 +2034,8 @@
           "topic": "मृगतृष्णा और अंधकूप संसार - विषय भोग सुख नहीं, रोग और दुख का कारण हैं",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:23:59Z"
+          "updatedAt": "2026-12-28T20:23:59Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant",
@@ -1309,7 +2044,9 @@
           "topic": "जब भगवान मिल जाएँ तो बाकी सब अपने आप मिल जाता है - अद्भुत दृष्टांत",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:26:20Z"
+          "updatedAt": "2026-12-28T20:26:20Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/05-bhagavaan-manachaahaa-naheen-hamaaraa-kalyaanakaaree-var-dete-hain-maan-aur-baalak-kaa-drishtaant",
@@ -1328,7 +2065,8 @@
           "topic": "भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:30:12Z"
+          "updatedAt": "2026-12-28T20:30:12Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/06-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan",
@@ -1347,7 +2085,8 @@
           "topic": "भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:33:51Z"
+          "updatedAt": "2026-12-28T20:33:51Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/06-bhaag-3-bhakt-upamanyu-kee-kathin-guru-sevaa-pareekshaa-aur-binaa-parhe-sanpoorn-vedon-kaa-jnyaan",
@@ -1356,7 +2095,8 @@
           "topic": "भक्त उपमन्यु की कठिन गुरु-सेवा परीक्षा और बिना पढ़े संपूर्ण वेदों का ज्ञान",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:36:56Z"
+          "updatedAt": "2026-12-28T20:36:56Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/07-bhaag-1-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa",
@@ -1365,7 +2105,8 @@
           "topic": "संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:41:14Z"
+          "updatedAt": "2026-12-28T20:41:14Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/07-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa",
@@ -1384,7 +2125,8 @@
           "topic": "संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:44:43Z"
+          "updatedAt": "2026-12-28T20:44:43Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/07-bhaag-3-sant-raamadaas-kaathiyaa-baabaa-aur-shishy-gareebadaas-jee-kee-kathor-guru-nishthaa",
@@ -1393,7 +2135,8 @@
           "topic": "संत रामदास काठिया बाबा और शिष्य गरीबदास जी की कठोर गुरु-निष्ठा",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:47:29Z"
+          "updatedAt": "2026-12-28T20:47:29Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa",
@@ -1402,7 +2145,9 @@
           "topic": "सब गुरु बनना चाहते हैं पर शिष्य कोई नहीं - आलसी शिष्य हरिदास की हास्य कथा",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:50:52Z"
+          "updatedAt": "2026-12-28T20:50:52Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/08-guru-aur-shishy"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/09-bhaag-1-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh",
@@ -1411,7 +2156,9 @@
           "topic": "दत्तात्रेय मुनि के दो गुरु - अजगर और मधुमक्खी से वैराग्य व संतोष की सीख",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:54:01Z"
+          "updatedAt": "2026-12-28T20:54:01Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/09-ajagar-aur-madhumakkhee-kee-seekh"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/09-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh",
@@ -1430,7 +2177,9 @@
           "topic": "दत्तात्रेय मुनि के दो गुरु - अजगर और मधुमक्खी से वैराग्य व संतोष की सीख",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T20:57:01Z"
+          "updatedAt": "2026-12-28T20:57:01Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/09-ajagar-aur-madhumakkhee-kee-seekh"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/10-bhaag-1-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek",
@@ -1439,7 +2188,9 @@
           "topic": "धन्य गृहस्थ आश्रम कब है - ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:00:29Z"
+          "updatedAt": "2026-12-28T21:00:29Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/10-grihasth-aashram-dhany-kab-hai"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/10-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek",
@@ -1458,7 +2209,9 @@
           "topic": "धन्य गृहस्थ आश्रम कब है - ईमानदारी, अतिथि-सेवा और 'पूँछ' (अभिमान) पर सटीक",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:02:39Z"
+          "updatedAt": "2026-12-28T21:02:39Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/10-grihasth-aashram-dhany-kab-hai"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/11-bhaag-1-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan",
@@ -1467,7 +2220,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:05:57Z"
+          "updatedAt": "2026-12-28T21:05:57Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/11-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan",
@@ -1486,7 +2240,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:09:02Z"
+          "updatedAt": "2026-12-28T21:09:02Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/11-bhaag-3-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan",
@@ -1495,7 +2250,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:11:40Z"
+          "updatedAt": "2026-12-28T21:11:40Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/11-bhaag-4-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan",
@@ -1504,7 +2260,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:20:11Z"
+          "updatedAt": "2026-12-28T21:20:11Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/11-bhaag-5-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan",
@@ -1513,7 +2270,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:25:58Z"
+          "updatedAt": "2026-12-28T21:25:58Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/11-bhaag-6-bhaktimay-sankeertan-bhajan-santan-ke-sang-laag-re-teree-achchhee-banegee-v-mahaamantr-keertan",
@@ -1522,7 +2280,8 @@
           "topic": "भक्तिमय संकीर्तन भजन - 'संतन के संग लाग रे तेरी अच्छी बनेगी' व महामंत्र कीर्तन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:35:21Z"
+          "updatedAt": "2026-12-28T21:35:21Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/12-bhaag-1-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa",
@@ -1531,7 +2290,8 @@
           "topic": "भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:39:08Z"
+          "updatedAt": "2026-12-28T21:39:08Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/12-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa",
@@ -1550,7 +2310,8 @@
           "topic": "भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:43:02Z"
+          "updatedAt": "2026-12-28T21:43:02Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/12-bhaag-3-bhagavaan-ham-par-prasann-hain-kaise-jaanen-100-sethajee-aur-98-jagannaath-puree-kee-saty-kathaa",
@@ -1559,7 +2320,8 @@
           "topic": "भगवान हम पर प्रसन्न हैं कैसे जानें - ₹100 सेठजी और ₹98 जगन्नाथ पुरी की सत्य कथा",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:45:07Z"
+          "updatedAt": "2026-12-28T21:45:07Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/13-bhaag-1-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant",
@@ -1568,7 +2330,9 @@
           "topic": "भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:48:19Z"
+          "updatedAt": "2026-12-28T21:48:19Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/13-prasaadee-maalaa-kaa-sammaan"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/13-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant",
@@ -1587,7 +2351,9 @@
           "topic": "भगवान की प्रसादी माला का अनादर क्यों नहीं करना चाहिए व साँप-चूहे का दृष्टांत",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:52:01Z"
+          "updatedAt": "2026-12-28T21:52:01Z",
+          "archived": true,
+          "supersededBy": "day-4-shrimad-bhagwat-katha/13-prasaadee-maalaa-kaa-sammaan"
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/14-bhaag-1-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko",
@@ -1596,7 +2362,8 @@
           "topic": "क्या गुरु या स्वजन भी त्याज्य हो सकते हैं - मीराबाई का तुलसीदास जी को",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:55:37Z"
+          "updatedAt": "2026-12-28T21:55:37Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/14-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko",
@@ -1615,7 +2382,8 @@
           "topic": "क्या गुरु या स्वजन भी त्याज्य हो सकते हैं - मीराबाई का तुलसीदास जी को",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T21:58:21Z"
+          "updatedAt": "2026-12-28T21:58:21Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/14-bhaag-3-kyaa-guru-yaa-svajan-bhee-tyaajy-ho-sakate-hain-meeraabaaee-kaa-tulaseedaas-jee-ko",
@@ -1624,7 +2392,8 @@
           "topic": "क्या गुरु या स्वजन भी त्याज्य हो सकते हैं - मीराबाई का तुलसीदास जी को",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:01:14Z"
+          "updatedAt": "2026-12-28T22:01:14Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-1-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1633,7 +2402,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:04:05Z"
+          "updatedAt": "2026-12-28T22:04:05Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1652,7 +2422,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:07:14Z"
+          "updatedAt": "2026-12-28T22:07:14Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-3-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1661,7 +2432,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:10:13Z"
+          "updatedAt": "2026-12-28T22:10:13Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-4-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1670,7 +2442,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:19:00Z"
+          "updatedAt": "2026-12-28T22:19:00Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-5-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1679,7 +2452,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:27:22Z"
+          "updatedAt": "2026-12-28T22:27:22Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-6-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1688,7 +2462,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:30:20Z"
+          "updatedAt": "2026-12-28T22:30:20Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-7-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1697,7 +2472,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:33:19Z"
+          "updatedAt": "2026-12-28T22:33:19Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-8-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1706,7 +2482,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:41:47Z"
+          "updatedAt": "2026-12-28T22:41:47Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/15-bhaag-9-vaaman-janmotsav-divy-bhajan-nachaayo-bhaktan-ne-moko-naanaa-bhaanti-v-gaur-leelaa",
@@ -1715,7 +2492,8 @@
           "topic": "वामन जन्मोत्सव दिव्य भजन - 'नचायो भक्तन ने मोको नाना भांति' व गौर-लीला",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:47:14Z"
+          "updatedAt": "2026-12-28T22:47:14Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/16-bhaag-1-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen",
@@ -1724,7 +2502,8 @@
           "topic": "राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:51:06Z"
+          "updatedAt": "2026-12-28T22:51:06Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/16-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen",
@@ -1743,7 +2522,8 @@
           "topic": "राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:55:07Z"
+          "updatedAt": "2026-12-28T22:55:07Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/16-bhaag-3-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen",
@@ -1752,7 +2532,8 @@
           "topic": "राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T22:58:40Z"
+          "updatedAt": "2026-12-28T22:58:40Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/16-bhaag-4-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen",
@@ -1761,7 +2542,8 @@
           "topic": "राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:01:59Z"
+          "updatedAt": "2026-12-28T23:01:59Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/16-bhaag-5-raajaa-ambareesh-aur-durvaasaa-rishi-charitr-ekaadashee-vrat-paaran-niyam-aur-bhakt-paraadheen",
@@ -1770,7 +2552,8 @@
           "topic": "राजा अम्बरीष और दुर्वासा ऋषि चरित्र - एकादशी व्रत, पारण नियम और भक्त-पराधीन",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:05:46Z"
+          "updatedAt": "2026-12-28T23:05:46Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/17-bhaag-1-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4",
@@ -1779,7 +2562,8 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:08:40Z"
+          "updatedAt": "2026-12-28T23:08:40Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/17-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4",
@@ -1798,7 +2582,8 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:11:20Z"
+          "updatedAt": "2026-12-28T23:11:20Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/17-bhaag-3-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4",
@@ -1807,7 +2592,8 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:14:05Z"
+          "updatedAt": "2026-12-28T23:14:05Z",
+          "archived": true
         },
         {
           "clipId": "day-4-shrimad-bhagwat-katha/17-bhaag-4-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-sankeertan-divas-4",
@@ -1816,7 +2602,129 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व संकीर्तन (दिवस 4)",
           "releaseTag": "day-4-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:16:52Z"
+          "updatedAt": "2026-12-28T23:16:52Z",
+          "archived": true
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/01-bhakt-sadan-kee-kathaa",
+          "clipNumber": "01",
+          "startSec": 721.75,
+          "endSec": 819.79,
+          "topic": "भक्त सदन की कथा",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/01-bhaag-1-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/01-bhakt-sadan-kee-kathaa",
+          "clipNumber": "01",
+          "startSec": 822.8,
+          "endSec": 862.88,
+          "topic": "भक्त सदन की कथा",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/01-bhaag-2-bhakt-sadn-kasaaee-kee-kathaa-bhagavaan-tark-yaa-vidvattaa-se-naheen-keval-bhakti-se-reejhate"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen",
+          "clipNumber": "04",
+          "startSec": 2051.7,
+          "endSec": 2142.19,
+          "topic": "जब भगवान मिल जाएँ",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/04-jab-bhagavaan-mil-jaaen-to-baakee-sab-apane-aap-mil-jaataa-hai-adbhut-drishtaant"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/08-guru-aur-shishy",
+          "clipNumber": "08",
+          "startSec": 4102.2,
+          "endSec": 4223.94,
+          "topic": "गुरु और शिष्य",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/08-sab-guru-bananaa-chaahate-hain-par-shishy-koee-naheen-aalasee-shishy-haridaas-kee-haasy-kathaa"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/09-ajagar-aur-madhumakkhee-kee-seekh",
+          "clipNumber": "09",
+          "startSec": 4424.7,
+          "endSec": 4492.48,
+          "topic": "अजगर और मधुमक्खी की सीख",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/09-bhaag-1-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/09-ajagar-aur-madhumakkhee-kee-seekh",
+          "clipNumber": "09",
+          "startSec": 4568.6,
+          "endSec": 4671.18,
+          "topic": "अजगर और मधुमक्खी की सीख",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/09-bhaag-2-dattaatrey-muni-ke-do-guru-ajagar-aur-madhumakkhee-se-vairaagy-v-santosh-kee-seekh"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/10-grihasth-aashram-dhany-kab-hai",
+          "clipNumber": "10",
+          "startSec": 4886.67,
+          "endSec": 4926.02,
+          "topic": "गृहस्थ आश्रम धन्य कब है",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/10-bhaag-1-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/10-grihasth-aashram-dhany-kab-hai",
+          "clipNumber": "10",
+          "startSec": 4952.63,
+          "endSec": 5020.76,
+          "topic": "गृहस्थ आश्रम धन्य कब है",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/10-bhaag-1-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/10-grihasth-aashram-dhany-kab-hai",
+          "clipNumber": "10",
+          "startSec": 5020.89,
+          "endSec": 5063.28,
+          "topic": "गृहस्थ आश्रम धन्य कब है",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/10-bhaag-2-dhany-grihasth-aashram-kab-hai-eemaanadaaree-atithi-sevaa-aur-poonchh-abhimaan-par-sateek"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/13-prasaadee-maalaa-kaa-sammaan",
+          "clipNumber": "13",
+          "startSec": 7254.77,
+          "endSec": 7335.99,
+          "topic": "प्रसादी माला का सम्मान",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/13-bhaag-1-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant"
+        },
+        {
+          "clipId": "day-4-shrimad-bhagwat-katha/13-prasaadee-maalaa-kaa-sammaan",
+          "clipNumber": "13",
+          "startSec": 7374.01,
+          "endSec": 7423.03,
+          "topic": "प्रसादी माला का सम्मान",
+          "releaseTag": "day-4-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-4-shrimad-bhagwat-katha/13-bhaag-2-bhagavaan-kee-prasaadee-maalaa-kaa-anaadar-kyon-naheen-karanaa-chaahie-v-saanp-choohe-kaa-drishtaant"
         }
       ]
     },
@@ -1835,7 +2743,9 @@
           "topic": "राजा निमि और महर्षि वशिष्ठ जी का परस्पर श्राप - पलक झपकना व 'विदेह' जनक कैसे",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:36:47Z"
+          "updatedAt": "2026-12-28T23:36:47Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/01-raajaa-nimi-aur-maharshi-vashishth-jee-kaa-paraspar-shraap-palak-jhapakanaa-v-videh-janak-kaise",
@@ -1854,7 +2764,9 @@
           "topic": "राजा निमि और महर्षि वशिष्ठ जी का परस्पर श्राप - पलक झपकना व 'विदेह' जनक कैसे",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:39:12Z"
+          "updatedAt": "2026-12-28T23:39:12Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa",
@@ -1873,7 +2785,9 @@
           "topic": "भोग वासना कभी भोगने से नहीं मिटती - जैसे घी डालने से अग्नि और भड़कती है",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:41:14Z"
+          "updatedAt": "2026-12-28T23:41:14Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/04-bhaag-1-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa",
@@ -1882,7 +2796,8 @@
           "topic": "जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग - गुरु की क्रिया में संशय का",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:44:01Z"
+          "updatedAt": "2026-12-28T23:44:01Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/04-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa",
@@ -1901,7 +2816,8 @@
           "topic": "जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग - गुरु की क्रिया में संशय का",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:47:33Z"
+          "updatedAt": "2026-12-28T23:47:33Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/04-bhaag-3-jaiminee-rishi-kee-pareekshaa-v-sant-uriyaa-baabaa-kaa-prasang-guru-kee-kriyaa-men-sanshay-kaa",
@@ -1910,7 +2826,8 @@
           "topic": "जैमिनी ऋषि की परीक्षा व संत उड़िया बाबा का प्रसंग - गुरु की क्रिया में संशय का",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:50:34Z"
+          "updatedAt": "2026-12-28T23:50:34Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy",
@@ -1919,7 +2836,9 @@
           "topic": "लोग कहते हैं नारद जी भिड़ाने वाले हैं - सत्य क्या है देवताओं का गूढ़ रहस्य",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:52:12Z"
+          "updatedAt": "2026-12-28T23:52:12Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/05-naarad-jee-kaa-prasang"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal",
@@ -1928,7 +2847,9 @@
           "topic": "कंस की कुटिल नीति और सनातन धर्म की जड़ - वेद, गौ, ब्राह्मण व संतों के अपमान का फल",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:55:27Z"
+          "updatedAt": "2026-12-28T23:55:27Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee",
@@ -1937,7 +2858,9 @@
           "topic": "सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद - नंद बाबा की 80 वर्ष की",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T23:59:20Z"
+          "updatedAt": "2026-12-28T23:59:20Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-phal"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/08-bhaag-1-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar",
@@ -1946,7 +2869,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:03:23Z"
+          "updatedAt": "2026-12-29T00:03:23Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/08-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar",
@@ -1965,7 +2889,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:07:39Z"
+          "updatedAt": "2026-12-29T00:07:39Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/08-bhaag-3-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar",
@@ -1974,7 +2899,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:11:31Z"
+          "updatedAt": "2026-12-29T00:11:31Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/08-bhaag-4-nand-mahotsav-mahaasankeertan-bhaag-1-nand-ke-aanand-bhayo-v-braj-men-ho-rahee-jay-jayakaar",
@@ -1983,7 +2909,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 1) - 'नंद के आनंद भयो' व 'ब्रज में हो रही जय जयकार'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:22:09Z"
+          "updatedAt": "2026-12-29T00:22:09Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/09-bhaag-1-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan",
@@ -1992,7 +2919,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:32:43Z"
+          "updatedAt": "2026-12-29T00:32:43Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/09-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan",
@@ -2011,7 +2939,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:38:07Z"
+          "updatedAt": "2026-12-29T00:38:07Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/09-bhaag-3-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan",
@@ -2020,7 +2949,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:48:01Z"
+          "updatedAt": "2026-12-29T00:48:01Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/09-bhaag-4-nand-mahotsav-mahaasankeertan-bhaag-2-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee-v-braj-chhappan",
@@ -2029,7 +2959,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 2) - 'नंद जी के आंगन में बज रही आज बधाई' व ब्रज छप्पन",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:50:52Z"
+          "updatedAt": "2026-12-29T00:50:52Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/10-bhaag-1-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate",
@@ -2038,7 +2969,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:53:35Z"
+          "updatedAt": "2026-12-29T00:53:35Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/10-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate",
@@ -2057,7 +2989,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:56:01Z"
+          "updatedAt": "2026-12-29T00:56:01Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/10-bhaag-3-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate",
@@ -2066,7 +2999,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T00:58:32Z"
+          "updatedAt": "2026-12-29T00:58:32Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/10-bhaag-4-nand-mahotsav-mahaasankeertan-bhaag-3-nandalaalaa-pragat-bhaye-aaj-braj-men-ladduaa-bate",
@@ -2075,7 +3009,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 3) - 'नंदलाला प्रगट भये आज ब्रज में लड्डुआ बटे'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:01:17Z"
+          "updatedAt": "2026-12-29T01:01:17Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/11-bhaag-1-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho",
@@ -2084,7 +3019,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 4) - 'बधाई है नंद घर' व 'यशोदा के भये नंदलाल हो'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:05:20Z"
+          "updatedAt": "2026-12-29T01:05:20Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/11-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho",
@@ -2103,7 +3039,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 4) - 'बधाई है नंद घर' व 'यशोदा के भये नंदलाल हो'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:13:18Z"
+          "updatedAt": "2026-12-29T01:13:18Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/11-bhaag-3-nand-mahotsav-mahaasankeertan-bhaag-4-badhaaee-hai-nand-ghar-v-yashodaa-ke-bhaye-nandalaal-ho",
@@ -2112,7 +3049,8 @@
           "topic": "नंद महोत्सव महासंकीर्तन (भाग 4) - 'बधाई है नंद घर' व 'यशोदा के भये नंदलाल हो'",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:16:08Z"
+          "updatedAt": "2026-12-29T01:16:08Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/12-bhaag-1-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree",
@@ -2121,7 +3059,8 @@
           "topic": "पूतना चरित्र - 'कृष्ण सूर्य सम, माया अंधकार' व पूर्वजन्म में बलि की पुत्री",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:21:00Z"
+          "updatedAt": "2026-12-29T01:21:00Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/12-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree",
@@ -2140,7 +3079,8 @@
           "topic": "पूतना चरित्र - 'कृष्ण सूर्य सम, माया अंधकार' व पूर्वजन्म में बलि की पुत्री",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:26:15Z"
+          "updatedAt": "2026-12-29T01:26:15Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/12-bhaag-3-pootanaa-charitr-krishn-soory-sam-maayaa-andhakaar-v-poorvajanm-men-bali-kee-putree",
@@ -2149,7 +3089,8 @@
           "topic": "पूतना चरित्र - 'कृष्ण सूर्य सम, माया अंधकार' व पूर्वजन्म में बलि की पुत्री",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:31:20Z"
+          "updatedAt": "2026-12-29T01:31:20Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/13-bhaag-1-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn",
@@ -2158,7 +3099,9 @@
           "topic": "भगवान श्रीकृष्ण ने माखन चोरी क्यों की आक्षेपों का शास्त्रीय और भावपूर्ण",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:34:47Z"
+          "updatedAt": "2026-12-29T01:34:47Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/13-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn",
@@ -2177,7 +3120,9 @@
           "topic": "भगवान श्रीकृष्ण ने माखन चोरी क्यों की आक्षेपों का शास्त्रीय और भावपूर्ण",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:38:45Z"
+          "updatedAt": "2026-12-29T01:38:45Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal",
@@ -2186,7 +3131,9 @@
           "topic": "दामोदर लीला - मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:42:49Z"
+          "updatedAt": "2026-12-29T01:42:49Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/14-daamodar-leelaa"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh",
@@ -2195,7 +3142,9 @@
           "topic": "वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके - भक्त मोक्ष",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:46:27Z"
+          "updatedAt": "2026-12-29T01:46:27Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/15-bhakt-kyaa-maangate-hain"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant",
@@ -2204,7 +3153,9 @@
           "topic": "फल बेचने वाली और नन्हे कन्हैया - भगवान की सेवा में कुछ अर्पित करने का अनंत",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:48:31Z"
+          "updatedAt": "2026-12-29T01:48:31Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/16-phalavaalee-aur-kanhaiyaa"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/17-bhaag-1-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee",
@@ -2213,7 +3164,9 @@
           "topic": "सौभरि ऋषि और गरुड़ जी का प्रसंग - श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:52:20Z"
+          "updatedAt": "2026-12-29T01:52:20Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee",
@@ -2232,7 +3185,9 @@
           "topic": "सौभरि ऋषि और गरुड़ जी का प्रसंग - श्रेष्ठ भक्तों में दोष-दर्शन व भक्त-अपराध की",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:55:07Z"
+          "updatedAt": "2026-12-29T01:55:07Z",
+          "archived": true,
+          "supersededBy": "day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee"
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/18-bhaag-1-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5",
@@ -2241,7 +3196,8 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व हरिनाम संकीर्तन (दिवस 5)",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T01:57:32Z"
+          "updatedAt": "2026-12-29T01:57:32Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/18-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5",
@@ -2260,7 +3216,8 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व हरिनाम संकीर्तन (दिवस 5)",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T02:00:32Z"
+          "updatedAt": "2026-12-29T02:00:32Z",
+          "archived": true
         },
         {
           "clipId": "day-5-shrimad-bhagwat-katha/18-bhaag-3-divy-shreemad-bhaagavat-mahaapuraan-aaratee-v-harinaam-sankeertan-divas-5",
@@ -2269,7 +3226,173 @@
           "topic": "दिव्य श्रीमद् भागवत महापुराण आरती व हरिनाम संकीर्तन (दिवस 5)",
           "releaseTag": "day-5-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-29T02:03:51Z"
+          "updatedAt": "2026-12-29T02:03:51Z",
+          "archived": true
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang",
+          "clipNumber": "01",
+          "startSec": 579.6,
+          "endSec": 670.8,
+          "topic": "पलक झपकने का प्रसंग",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/01-bhaag-1-raajaa-nimi-aur-maharshi-vashishth-jee-kaa-paraspar-shraap-palak-jhapakanaa-v-videh-janak-kaise"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang",
+          "clipNumber": "01",
+          "startSec": 670.79,
+          "endSec": 746.39,
+          "topic": "पलक झपकने का प्रसंग",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/01-bhaag-2-raajaa-nimi-aur-maharshi-vashishth-jee-kaa-paraspar-shraap-palak-jhapakanaa-v-videh-janak-kaise"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee",
+          "clipNumber": "03",
+          "startSec": 2222.1,
+          "endSec": 2304.58,
+          "topic": "भोग वासना कभी भोगने से नहीं मिटती",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee-jaise-ghee-daalane-se-agni-aur-bharakatee-hai"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/05-naarad-jee-kaa-prasang",
+          "clipNumber": "05",
+          "startSec": 3672.2,
+          "endSec": 3719.83,
+          "topic": "नारद जी का प्रसंग",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:49Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/05-log-kahate-hain-naarad-jee-bhiraane-vaale-hain-saty-kyaa-hai-devataaon-kaa-goorh-rahasy"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti",
+          "clipNumber": "06",
+          "startSec": 4621.5,
+          "endSec": 4692.43,
+          "topic": "कंस की कुटिल नीति",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti-aur-sanaatan-dharm-kee-jar-ved-gau-braahman-v-santon-ke-apamaan-kaa-phal"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-phal",
+          "clipNumber": "07",
+          "startSec": 4769.5,
+          "endSec": 4869.79,
+          "topic": "आशीर्वाद का फल",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/07-soch-samajhakar-diyaa-aasheervaad-banaam-hriday-se-nikalaa-aasheervaad-nand-baabaa-kee-80-varsh-kee"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa",
+          "clipNumber": "13",
+          "startSec": 9211.8,
+          "endSec": 9322.76,
+          "topic": "माखन चोरी की लीला",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/13-bhaag-1-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa",
+          "clipNumber": "13",
+          "startSec": 9322.94,
+          "endSec": 9335.35,
+          "topic": "माखन चोरी की लीला",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/13-bhaag-2-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa",
+          "clipNumber": "13",
+          "startSec": 9432.69,
+          "endSec": 9455.23,
+          "topic": "माखन चोरी की लीला",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/13-bhaag-2-bhagavaan-shreekrishn-ne-maakhan-choree-kyon-kee-aakshepon-kaa-shaastreey-aur-bhaavapoorn"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/14-daamodar-leelaa",
+          "clipNumber": "14",
+          "startSec": 10383.1,
+          "endSec": 10520.59,
+          "topic": "दामोदर लीला",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-maiyaa-yashodaa-ne-bhagavaan-ko-kaise-baandhaa-v-jeev-aur-prabhu-ke-beech-do-ungal"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/15-bhakt-kyaa-maangate-hain",
+          "clipNumber": "15",
+          "startSec": 10741.5,
+          "endSec": 10856.82,
+          "topic": "भक्त क्या माँगते हैं",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/15-vaaman-avataar-men-2-pag-se-brahmaand-naapaa-aur-yahaan-deharee-n-laangh-sake-bhakt-moksh"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/16-phalavaalee-aur-kanhaiyaa",
+          "clipNumber": "16",
+          "startSec": 11074.8,
+          "endSec": 11135.45,
+          "topic": "फलवाली और कन्हैया",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/16-phal-bechane-vaalee-aur-nanhe-kanhaiyaa-bhagavaan-kee-sevaa-men-kuchh-arpit-karane-kaa-anant"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee",
+          "clipNumber": "17",
+          "startSec": 13386.1,
+          "endSec": 13499.16,
+          "topic": "सौभरि ऋषि और गरुड़ जी",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/17-bhaag-1-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee",
+          "clipNumber": "17",
+          "startSec": 13537.14,
+          "endSec": 13567.44,
+          "topic": "सौभरि ऋषि और गरुड़ जी",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/17-bhaag-2-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee"
+        },
+        {
+          "clipId": "day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee",
+          "clipNumber": "17",
+          "startSec": 13610.7,
+          "endSec": 13633.89,
+          "topic": "सौभरि ऋषि और गरुड़ जी",
+          "releaseTag": "day-5-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-5-shrimad-bhagwat-katha/17-bhaag-2-saubhari-rishi-aur-garur-jee-kaa-prasang-shreshth-bhakton-men-dosh-darshan-v-bhakt-aparaadh-kee"
         }
       ]
     },
@@ -2288,7 +3411,9 @@
           "topic": "श्रीकृष्ण का वृंदावन प्रवेश, वेणु-माधुरी और ब्रज रज की अद्भुत महिमा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:26:33Z"
+          "updatedAt": "2026-12-28T14:26:33Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/01-vrindaavan-aur-venu-kee-madhurataa"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/01-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa",
@@ -2307,7 +3432,9 @@
           "topic": "श्रीकृष्ण का वृंदावन प्रवेश, वेणु-माधुरी और ब्रज रज की अद्भुत महिमा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:29:49Z"
+          "updatedAt": "2026-12-28T14:29:49Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/01-vrindaavan-aur-venu-kee-madhurataa"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/02-bhaag-1-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa",
@@ -2316,7 +3443,9 @@
           "topic": "कात्यायनी व्रत और चीर हरण लीला - गोपियों का पूर्ण समर्पण और शास्त्र मर्यादा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:33:51Z"
+          "updatedAt": "2026-12-28T14:33:51Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa",
@@ -2335,7 +3464,9 @@
           "topic": "कात्यायनी व्रत और चीर हरण लीला - गोपियों का पूर्ण समर्पण और शास्त्र मर्यादा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:38:33Z"
+          "updatedAt": "2026-12-28T14:38:33Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/03-bhaag-1-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa",
@@ -2344,7 +3475,8 @@
           "topic": "वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:17:19Z"
+          "updatedAt": "2026-12-28T16:17:19Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/03-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa",
@@ -2363,7 +3495,8 @@
           "topic": "वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:21:24Z"
+          "updatedAt": "2026-12-28T16:21:24Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/03-bhaag-3-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa",
@@ -2372,7 +3505,8 @@
           "topic": "वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:25:02Z"
+          "updatedAt": "2026-12-28T16:25:02Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/03-bhaag-4-vedavaadee-braahman-banaam-yajny-patniyon-par-shreekrishn-kee-ahaitukee-kripaa",
@@ -2381,7 +3515,8 @@
           "topic": "वेदवादी ब्राह्मण बनाम यज्ञ-पत्नियों पर श्रीकृष्ण की अहैतुकी कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:29:04Z"
+          "updatedAt": "2026-12-28T16:29:04Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/04-bhaag-1-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad",
@@ -2390,7 +3525,9 @@
           "topic": "कर्म का सिद्धांत और गोवर्धन पूजा - नंद बाबा व श्रीकृष्ण का संवाद",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:42:23Z"
+          "updatedAt": "2026-12-28T14:42:23Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/04-govardhan-poojaa-kaa-prasang"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/04-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad",
@@ -2409,7 +3546,9 @@
           "topic": "कर्म का सिद्धांत और गोवर्धन पूजा - नंद बाबा व श्रीकृष्ण का संवाद",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:45:58Z"
+          "updatedAt": "2026-12-28T14:45:58Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/04-govardhan-poojaa-kaa-prasang"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/05-bhaag-1-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
@@ -2418,7 +3557,8 @@
           "topic": "गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:31:56Z"
+          "updatedAt": "2026-12-28T16:31:56Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/05-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
@@ -2437,7 +3577,8 @@
           "topic": "गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:34:53Z"
+          "updatedAt": "2026-12-28T16:34:53Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/05-bhaag-3-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
@@ -2446,7 +3587,8 @@
           "topic": "गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:37:53Z"
+          "updatedAt": "2026-12-28T16:37:53Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/05-bhaag-4-giriraaj-jee-ke-braj-aagaman-kee-do-adbhut-kathaaen-pulasty-rishi-v-hanumaan-jee",
@@ -2455,7 +3597,8 @@
           "topic": "गिरिराज जी के ब्रज आगमन की दो अद्भुत कथाएँ - पुलस्त्य ऋषि व हनुमान जी",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:41:48Z"
+          "updatedAt": "2026-12-28T16:41:48Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/06-bhaag-1-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
@@ -2464,7 +3607,8 @@
           "topic": "इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:44:48Z"
+          "updatedAt": "2026-12-28T16:44:48Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/06-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
@@ -2483,7 +3627,8 @@
           "topic": "इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:48:05Z"
+          "updatedAt": "2026-12-28T16:48:05Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/06-bhaag-3-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
@@ -2492,7 +3637,8 @@
           "topic": "इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:51:04Z"
+          "updatedAt": "2026-12-28T16:51:04Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/06-bhaag-4-indr-kaa-maan-mardan-govardhan-dhaaran-leelaa-aur-bhagavaan-kee-asalee-kripaa",
@@ -2501,7 +3647,8 @@
           "topic": "इंद्र का मान-मर्दन, गोवर्धन धारण लीला और भगवान की असली कृपा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:55:04Z"
+          "updatedAt": "2026-12-28T16:55:04Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/07-bhaag-1-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
@@ -2510,7 +3657,8 @@
           "topic": "प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:05:06Z"
+          "updatedAt": "2026-12-28T15:05:06Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/07-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
@@ -2529,7 +3677,8 @@
           "topic": "प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:08:23Z"
+          "updatedAt": "2026-12-28T15:08:23Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/07-bhaag-3-prem-banaam-kaam-aur-sharad-poornimaa-raas-leelaa-poorn-samarpan-kee-kasautee",
@@ -2538,7 +3687,8 @@
           "topic": "प्रेम बनाम काम और शरद पूर्णिमा रास लीला - पूर्ण समर्पण की कसौटी",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:11:49Z"
+          "updatedAt": "2026-12-28T15:11:49Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/08-bhaag-1-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
@@ -2547,7 +3697,8 @@
           "topic": "पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:15:02Z"
+          "updatedAt": "2026-12-28T15:15:02Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/08-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
@@ -2566,7 +3717,8 @@
           "topic": "पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:18:35Z"
+          "updatedAt": "2026-12-28T15:18:35Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/08-bhaag-3-paativrat-dharm-kee-teen-adbhut-kathaaen-agni-kund-rishi-shraap-aur-pati-kaa-chitr",
@@ -2575,7 +3727,8 @@
           "topic": "पातिव्रत धर्म की तीन अद्भुत कथाएँ - अग्नि कुंड, ऋषि श्राप और पति का चित्र",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:20:32Z"
+          "updatedAt": "2026-12-28T15:20:32Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/09-bhaag-1-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
@@ -2584,7 +3737,8 @@
           "topic": "कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:23:52Z"
+          "updatedAt": "2026-12-28T15:23:52Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/09-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
@@ -2603,7 +3757,8 @@
           "topic": "कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:27:46Z"
+          "updatedAt": "2026-12-28T15:27:46Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/09-bhaag-3-kaamadev-vijay-leelaa-roop-maadhuree-aur-taaj-begam-kaa-anany-prem",
@@ -2612,7 +3767,8 @@
           "topic": "कामदेव विजय लीला, रूप-माधुरी और ताज बेगम का अनन्य प्रेम",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:32:07Z"
+          "updatedAt": "2026-12-28T15:32:07Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/10-bhaag-1-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
@@ -2621,7 +3777,8 @@
           "topic": "भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:57:22Z"
+          "updatedAt": "2026-12-28T16:57:22Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/10-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
@@ -2640,7 +3797,8 @@
           "topic": "भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:59:37Z"
+          "updatedAt": "2026-12-28T16:59:37Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/10-bhaag-3-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
@@ -2649,7 +3807,8 @@
           "topic": "भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:01:48Z"
+          "updatedAt": "2026-12-28T17:01:48Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/10-bhaag-4-bhaavapoorn-bhajan-shree-govardhan-mahaaraaj-tere-maathe-mukut-viraaj-raho",
@@ -2658,7 +3817,8 @@
           "topic": "भावपूर्ण भजन - 'श्री गोवर्धन महाराज तेरे माथे मुकुट विराज रहो'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:04:14Z"
+          "updatedAt": "2026-12-28T17:04:14Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/11-bhaag-1-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa",
@@ -2667,7 +3827,8 @@
           "topic": "संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:08:53Z"
+          "updatedAt": "2026-12-28T17:08:53Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/11-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa",
@@ -2686,7 +3847,8 @@
           "topic": "संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:12:00Z"
+          "updatedAt": "2026-12-28T17:12:00Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/11-bhaag-3-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa",
@@ -2695,7 +3857,8 @@
           "topic": "संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:14:30Z"
+          "updatedAt": "2026-12-28T17:14:30Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/11-bhaag-4-sankeertan-v-bhajan-main-to-govardhan-ko-jaaoon-meree-veer-naa-maane-mero-manavaa",
@@ -2704,7 +3867,8 @@
           "topic": "संकीर्तन व भजन - 'मैं तो गोवर्धन को जाऊँ मेरी वीर, ना माने मेरो मनवा'",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T17:17:16Z"
+          "updatedAt": "2026-12-28T17:17:16Z",
+          "archived": true
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/12-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa",
@@ -2723,7 +3887,9 @@
           "topic": "अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:41:30Z"
+          "updatedAt": "2026-12-28T15:41:30Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/12-raadhaa-kund-aur-shyaam-kund"
         },
         {
           "clipId": "day-6-shrimad-bhagwat-katha/12-bhaag-2-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa",
@@ -2732,7 +3898,152 @@
           "topic": "अरिष्टासुर वध और श्री श्याम कुंड व राधा कुंड के प्राकट्य की पावन कथा",
           "releaseTag": "day-6-shrimad-bhagwat-katha",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:44:00Z"
+          "updatedAt": "2026-12-28T15:44:00Z",
+          "archived": true,
+          "supersededBy": "day-6-shrimad-bhagwat-katha/12-raadhaa-kund-aur-shyaam-kund"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/01-vrindaavan-aur-venu-kee-madhurataa",
+          "clipNumber": "01",
+          "startSec": 715.2,
+          "endSec": 812.18,
+          "topic": "वृन्दावन और वेणु की मधुरता",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/01-bhaag-1-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/01-vrindaavan-aur-venu-kee-madhurataa",
+          "clipNumber": "01",
+          "startSec": 812.04,
+          "endSec": 822.09,
+          "topic": "वृन्दावन और वेणु की मधुरता",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/01-bhaag-2-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/01-vrindaavan-aur-venu-kee-madhurataa",
+          "clipNumber": "01",
+          "startSec": 851.24,
+          "endSec": 911.07,
+          "topic": "वृन्दावन और वेणु की मधुरता",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/01-bhaag-2-shreekrishn-kaa-vrindaavan-pravesh-venu-maadhuree-aur-braj-raj-kee-adbhut-mahimaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran",
+          "clipNumber": "02",
+          "startSec": 974.51,
+          "endSec": 1018.73,
+          "topic": "कात्यायनी व्रत और चीर हरण",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/02-bhaag-1-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran",
+          "clipNumber": "02",
+          "startSec": 1042.41,
+          "endSec": 1069.47,
+          "topic": "कात्यायनी व्रत और चीर हरण",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/02-bhaag-1-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran",
+          "clipNumber": "02",
+          "startSec": 1146.77,
+          "endSec": 1162.59,
+          "topic": "कात्यायनी व्रत और चीर हरण",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/02-bhaag-2-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/02-kaatyaayanee-vrat-aur-cheer-haran",
+          "clipNumber": "02",
+          "startSec": 1196.04,
+          "endSec": 1249.02,
+          "topic": "कात्यायनी व्रत और चीर हरण",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/02-bhaag-2-kaatyaayanee-vrat-aur-cheer-haran-leelaa-gopiyon-kaa-poorn-samarpan-aur-shaastr-maryaadaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/04-govardhan-poojaa-kaa-prasang",
+          "clipNumber": "04",
+          "startSec": 1822.37,
+          "endSec": 1856.78,
+          "topic": "गोवर्धन पूजा का प्रसंग",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/04-bhaag-1-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/04-govardhan-poojaa-kaa-prasang",
+          "clipNumber": "04",
+          "startSec": 1876.65,
+          "endSec": 1924.8,
+          "topic": "गोवर्धन पूजा का प्रसंग",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/04-bhaag-1-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/04-govardhan-poojaa-kaa-prasang",
+          "clipNumber": "04",
+          "startSec": 1935.79,
+          "endSec": 1975.62,
+          "topic": "गोवर्धन पूजा का प्रसंग",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/04-bhaag-2-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/04-govardhan-poojaa-kaa-prasang",
+          "clipNumber": "04",
+          "startSec": 1994.04,
+          "endSec": 2020.92,
+          "topic": "गोवर्धन पूजा का प्रसंग",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/04-bhaag-2-karm-kaa-siddhaant-aur-govardhan-poojaa-nand-baabaa-v-shreekrishn-kaa-sanvaad"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/12-raadhaa-kund-aur-shyaam-kund",
+          "clipNumber": "12",
+          "startSec": 6459,
+          "endSec": 6563.4,
+          "topic": "राधा कुंड और श्याम कुंड",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/12-bhaag-1-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa"
+        },
+        {
+          "clipId": "day-6-shrimad-bhagwat-katha/12-raadhaa-kund-aur-shyaam-kund",
+          "clipNumber": "12",
+          "startSec": 6563.4,
+          "endSec": 6629.26,
+          "topic": "राधा कुंड और श्याम कुंड",
+          "releaseTag": "day-6-shrimad-bhagwat-katha",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "day-6-shrimad-bhagwat-katha/12-bhaag-2-arishtaasur-vadh-aur-shree-shyaam-kund-v-raadhaa-kund-ke-praakaty-kee-paavan-kathaa"
         }
       ]
     },
@@ -2846,7 +4157,20 @@
           "topic": "भगवान आँख से नहीं, कान से दिखते हैं — श्रवण ज्ञान का सरल उदाहरण",
           "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T10:08:45Z"
+          "updatedAt": "2026-12-28T10:08:45Z",
+          "archived": true,
+          "supersededBy": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/06-bhagavaan-aankh-se-naheen-kaan-se-dikhate-hain"
+        },
+        {
+          "clipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/06-bhagavaan-aankh-se-naheen-kaan-se-dikhate-hain",
+          "clipNumber": "06",
+          "startSec": 0.1,
+          "endSec": 57.15,
+          "topic": "भगवान आँख से नहीं कान से दिखते हैं",
+          "releaseTag": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch/06-bhagavaan-aankh-se-naheen-kaan-se-dikhate-hain-shravan-jnyaan-kaa-saral-udaaharan"
         }
       ]
     },
@@ -2923,7 +4247,9 @@
           "topic": "पावन महामंत्र संकीर्तन — हरे कृष्ण हरे राम (हिनौता भाग 1)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:43:23Z"
+          "updatedAt": "2026-12-28T12:43:23Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-harinaam-sankeertan"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai",
@@ -2932,7 +4258,9 @@
           "topic": "मोक्ष कोमा जैसी स्थिति है — असली पंचम पुरुषार्थ केवल प्रेम है!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T15:59:12Z"
+          "updatedAt": "2026-12-28T15:59:12Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-shreemadbhaagavat-kaa-param-lakshy-prem-hai"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/04-pyaase-ko-pyaas-ho-to-savaal-naheen-karataa-taarkik-vs-bhagavatpremee",
@@ -2943,6 +4271,28 @@
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v1",
           "uploaded": true
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-shreemadbhaagavat-kaa-param-lakshy-prem-hai",
+          "clipNumber": "03",
+          "startSec": 2901.8,
+          "endSec": 2999.22,
+          "topic": "श्रीमद्भागवत का परम लक्ष्य प्रेम है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/03-moksh-komaa-jaisee-sthiti-hai-asalee-pancham-purushaarth-keval-prem-hai"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-harinaam-sankeertan",
+          "clipNumber": "05",
+          "startSec": 2645.62,
+          "endSec": 2727.25,
+          "topic": "हरिनाम संकीर्तन",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/05-paavan-mahaamantr-sankeertan-hare-krishn-hare-raam-hinautaa-bhaag-1"
         }
       ]
     },
@@ -2961,7 +4311,20 @@
           "topic": "माँ भक्ति बुढ़ापे में भी वृन्दावन आकर फिर से जवान कैसे हो गईं",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:02:56Z"
+          "updatedAt": "2026-12-28T16:02:56Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-vrindaavan-men-maan-bhakti-phir-tarunee-kaise-hueen"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-vrindaavan-men-maan-bhakti-phir-tarunee-kaise-hueen",
+          "clipNumber": "06",
+          "startSec": 2426.8,
+          "endSec": 2561.34,
+          "topic": "वृन्दावन में माँ भक्ति फिर तरुणी कैसे हुईं",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-maan-bhakti-buaape-men-bhee-vrindaavan-aakar-phir-se-javaan-kaise-ho-geen"
         }
       ]
     },
@@ -2980,7 +4343,9 @@
           "topic": "क्या अंडा भी 'शाकाहारी' होता है रासायनिक अंडों का यथार्थ",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:50:02Z"
+          "updatedAt": "2026-12-28T12:50:02Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-shaakaahaaree-hotaa-hai"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab",
@@ -2989,7 +4354,9 @@
           "topic": "नवरात्रि के 9 दिन व्रत, 10वें दिन अंडा और विसर्जन में शराब",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:51:26Z"
+          "updatedAt": "2026-12-28T12:51:26Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-vrat-aur-aacharan"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole",
@@ -2998,7 +4365,42 @@
           "topic": "भागवत वाले पंडित जी दुकान में सिगरेट पीते पकड़े गए तो क्या बोले",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T12:52:52Z"
+          "updatedAt": "2026-12-28T12:52:52Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-kathaa-aur-aacharan"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-shaakaahaaree-hotaa-hai",
+          "clipNumber": "07",
+          "startSec": 1567,
+          "endSec": 1608.55,
+          "topic": "क्या अंडा शाकाहारी होता है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-bhee-shaakaahaaree-hotaa-hai-raasaayanik-andon-kaa-yathaarth"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-vrat-aur-aacharan",
+          "clipNumber": "08",
+          "startSec": 1613.87,
+          "endSec": 1672.85,
+          "topic": "व्रत और आचरण",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-navaraatri-ke-9-din-vrat-10ven-din-andaa-aur-visarjan-men-sharaab"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-kathaa-aur-aacharan",
+          "clipNumber": "09",
+          "startSec": 1774.8,
+          "endSec": 1835.4,
+          "topic": "कथा और आचरण",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-bhaagavat-vaale-pandit-jee-dukaan-men-sigaret-peete-pake-ge-to-kyaa-bole"
         }
       ]
     },
@@ -3075,7 +4477,9 @@
           "topic": "सत्संग बनाम कुसंग — भगवान कपिल देवहुति संवाद ('दुष्ट संग से नरक भला')",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:06:45Z"
+          "updatedAt": "2026-12-28T16:06:45Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/14-jaisaa-sang-vaisaa-rang"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/15-asalee-sant-bhakt-ke-5-lakshan-kyaa-hain-titikshavah-kaarunikaah",
@@ -3085,6 +4489,17 @@
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
           "updatedAt": "2026-12-28T13:07:29Z"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/14-jaisaa-sang-vaisaa-rang",
+          "clipNumber": "14",
+          "startSec": 99.8,
+          "endSec": 219.16,
+          "topic": "जैसा संग वैसा रंग",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/14-satsang-banaam-kusang-bhagavaan-kapil-devahuti-sanvaad-dusht-sang-se-narak-bhalaa"
         }
       ]
     },
@@ -3141,7 +4556,20 @@
           "topic": "बर्थडे और स्वर्ण जयंती मनाते हैं — पर क्या सच में उम्र घट नहीं रही ('Happy Birthday to You",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:22:40Z"
+          "updatedAt": "2026-12-28T13:22:40Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-janmadin-par-umr-barhatee-hai-yaa-ghatatee-hai"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-janmadin-par-umr-barhatee-hai-yaa-ghatatee-hai",
+          "clipNumber": "19",
+          "startSec": 989.6,
+          "endSec": 1077.5,
+          "topic": "जन्मदिन पर उम्र बढ़ती है या घटती है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you"
         }
       ]
     },
@@ -3206,7 +4634,9 @@
           "topic": "मंगल आरती के 4 श्लोक किसके हैं वृत्रासुर की अद्भुत प्रार्थना ('न नाकपृष्ठं न च पारमेष्ठ्यम",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T16:11:10Z"
+          "updatedAt": "2026-12-28T16:11:10Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/24-mangal-aaratee-aur-vritraasur-kee-praarthanaa"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam",
@@ -3215,7 +4645,31 @@
           "topic": "कुत्ता-बिल्ली भी बनूँ तो आपके भक्त के घर जन्म हो! ('ममोत्तमश्लोकजनेषु सख्यम्')",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:41:50Z"
+          "updatedAt": "2026-12-28T13:41:50Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-bhakt-ke-ghar-janm"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/24-mangal-aaratee-aur-vritraasur-kee-praarthanaa",
+          "clipNumber": "24",
+          "startSec": 594.45,
+          "endSec": 738.2,
+          "topic": "मंगल आरती और वृत्रासुर की प्रार्थना",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/24-mangal-aaratee-ke-4-shlok-kisake-hain-vritraasur-kee-adbhut-praarthanaa-n-naakaprishthan-n-ch-paarameshthyam"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-bhakt-ke-ghar-janm",
+          "clipNumber": "25",
+          "startSec": 741.6,
+          "endSec": 868.05,
+          "topic": "भक्त के घर जन्म",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/25-kuttaa-billee-bhee-banoon-to-aapake-bhakt-ke-ghar-janm-ho-mamottamashlokajaneshu-sakhyam"
         }
       ]
     },
@@ -3272,7 +4726,9 @@
           "topic": "रामराज्य तब आता है जब सबका एक ही उद्देश्य हो — भगवान!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:45:53Z"
+          "updatedAt": "2026-12-28T13:45:53Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-kab-aataa-hai"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai",
@@ -3281,7 +4737,31 @@
           "topic": "तुलसीदास जी ने राम और कृष्ण में भेद नहीं किया — 'मथुरा' में भी 'राम' है!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:50:03Z"
+          "updatedAt": "2026-12-28T13:50:03Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-raam-aur-krishn-men-bhed"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-kab-aataa-hai",
+          "clipNumber": "29",
+          "startSec": 1928.08,
+          "endSec": 2035.51,
+          "topic": "रामराज्य कब आता है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-tab-aataa-hai-jab-sabakaa-ek-hee-uddeshy-ho-bhagavaan"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-raam-aur-krishn-men-bhed",
+          "clipNumber": "30",
+          "startSec": 2354.8,
+          "endSec": 2504.39,
+          "topic": "राम और कृष्ण में भेद",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-tulaseedaas-jee-ne-raam-aur-krishn-men-bhed-naheen-kiyaa-mathuraa-men-bhee-raam-hai"
         }
       ]
     },
@@ -3300,7 +4780,9 @@
           "topic": "आजकल लोग एक्सरसाइज को ही भजन समझ बैठे हैं — भजन क्या होता है",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:51:50Z"
+          "updatedAt": "2026-12-28T13:51:50Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-bhajan-kyaa-hotaa-hai"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa",
@@ -3309,7 +4791,9 @@
           "topic": "बंदर और बया चिड़िया की कथा — कुपात्र को उपदेश देने का फल ('सीख न दीजै बाँदरा')",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:54:52Z"
+          "updatedAt": "2026-12-28T13:54:52Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa",
@@ -3327,7 +4811,9 @@
           "topic": "भगवान तो मदारियों के भी महामदारी हैं! (द्रौपदी चीर और रूमाल का उदाहरण)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:57:10Z"
+          "updatedAt": "2026-12-28T13:57:10Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-draupadee-kaa-cheer-aur-madaaree-kaa-udaaharan"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate",
@@ -3336,7 +4822,53 @@
           "topic": "वृन्दावनं परित्यज्य पादमेकं न गच्छति — नंद-नंदन श्रीकृष्ण वृन्दावन क्यों नहीं छोड़ते",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T13:58:08Z"
+          "updatedAt": "2026-12-28T13:58:08Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavan-kee-leelaa"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-bhajan-kyaa-hotaa-hai",
+          "clipNumber": "31",
+          "startSec": 717.89,
+          "endSec": 780.18,
+          "topic": "भजन क्या होता है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-aajakal-log-eksarasaaij-ko-hee-bhajan-samajh-baithe-hain-bhajan-kyaa-hotaa-hai"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa",
+          "clipNumber": "32",
+          "startSec": 1194.25,
+          "endSec": 1302.44,
+          "topic": "बंदर और बया चिड़िया की कथा",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bandar-aur-bayaa-chiriyaa-kee-kathaa-kupaatr-ko-upadesh-dene-kaa-phal-seekh-n-deejai-baandaraa"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-draupadee-kaa-cheer-aur-madaaree-kaa-udaaharan",
+          "clipNumber": "34",
+          "startSec": 1981.72,
+          "endSec": 2006.14,
+          "topic": "द्रौपदी का चीर और मदारी का उदाहरण",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-bhagavaan-to-madaariyon-ke-bhee-mahaamadaaree-hain-draupadee-cheer-aur-roomaal-kaa-udaaharan"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavan-kee-leelaa",
+          "clipNumber": "35",
+          "startSec": 2085,
+          "endSec": 2124.19,
+          "topic": "वृन्दावन की लीला",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-vrindaavanan-parityajy-paadamekan-n-gachchhati-nand-nandan-shreekrishn-vrindaavan-kyon-naheen-chhorate"
         }
       ]
     },
@@ -3355,7 +4887,9 @@
           "topic": "पूतना को देखकर श्रीकृष्ण ने आँखें क्यों बंद कर लीं (रत्नावली का पूर्वजन्म प्रसंग)",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:01:04Z"
+          "updatedAt": "2026-12-28T14:01:04Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-laalaa-ne-aankhen-kyon-band-keen"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang",
@@ -3364,7 +4898,9 @@
           "topic": "माखन-मिश्री खाने आया हूँ, पहले ही ज़हर पिलाने आ गई! — श्रीकृष्ण और भोलेनाथ वाला प्रसंग",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:03:16Z"
+          "updatedAt": "2026-12-28T14:03:16Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-kaa-prasang"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh",
@@ -3373,7 +4909,9 @@
           "topic": "राक्षसी पूतना की चिता से अगर-तगर की सुगंध क्यों आई — भगवान का स्पर्श",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:04:20Z"
+          "updatedAt": "2026-12-28T14:04:20Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-pootanaa-kee-chitaa-se-sugandh-kyon-aaee"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain",
@@ -3382,7 +4920,9 @@
           "topic": "तृणावर्त दैत्य क्यों घबराया — 'मेरे भक्त पत्थर में भी भगवान देखते हैं!'",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:06:01Z"
+          "updatedAt": "2026-12-28T14:06:01Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love",
@@ -3400,7 +4940,64 @@
           "topic": "भगवान सिर्फ प्रेम के बंधन में बंधते हैं — क्यों पड़ा नाम 'दामोदर'",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:09:41Z"
+          "updatedAt": "2026-12-28T14:09:41Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-prem-kaa-bandhan-aur-daamodar-maas"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-laalaa-ne-aankhen-kyon-band-keen",
+          "clipNumber": "36",
+          "startSec": 886.1,
+          "endSec": 1004.09,
+          "topic": "लाला ने आँखें क्यों बंद कीं",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-pootanaa-ko-dekhakar-shreekrishn-ne-aankhen-kyon-band-kar-leen-ratnaavalee-kaa-poorvajanm-prasang"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-kaa-prasang",
+          "clipNumber": "37",
+          "startSec": 1004.2,
+          "endSec": 1092.52,
+          "topic": "माखन-मिश्री का प्रसंग",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-khaane-aayaa-hoon-pahale-hee-zahar-pilaane-aa-gee-shreekrishn-aur-bholenaath-vaalaa-prasang"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-pootanaa-kee-chitaa-se-sugandh-kyon-aaee",
+          "clipNumber": "38",
+          "startSec": 1259.05,
+          "endSec": 1288.26,
+          "topic": "पूतना की चिता से सुगंध क्यों आई",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-raakshasee-pootanaa-kee-chitaa-se-agar-tagar-kee-sugandh-kyon-aaee-bhagavaan-kaa-sparsh"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa",
+          "clipNumber": "39",
+          "startSec": 1442.0,
+          "endSec": 1498.38,
+          "topic": "तृणावर्त दैत्य क्यों घबराया",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa-mere-bhakt-patthar-men-bhee-bhagavaan-dekhate-hain"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-prem-kaa-bandhan-aur-daamodar-maas",
+          "clipNumber": "41",
+          "startSec": 3237.9,
+          "endSec": 3287.03,
+          "topic": "प्रेम का बंधन और दामोदर मास",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-bhagavaan-sirph-prem-ke-bandhan-men-bandhate-hain-kyon-paraa-naam-daamodar"
         }
       ]
     },
@@ -3419,7 +5016,9 @@
           "topic": "सांप की आंख से कैमरा और दांत से इंजेक्शन की सुई का आविष्कार!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:13:33Z"
+          "updatedAt": "2026-12-28T14:13:33Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/44-saanp-kee-aankh-aur-kaimaraa-kaaliyaa-naag-kaa-prasang"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy",
@@ -3437,7 +5036,9 @@
           "topic": "प्रीति करे पर्दा करे, प्रीति नहीं अनरीति — भगवान से निष्कपट प्रेम!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:12:25Z"
+          "updatedAt": "2026-12-28T14:12:25Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-bhagavaan-se-nishkapat-prem"
         },
         {
           "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain",
@@ -3446,7 +5047,42 @@
           "topic": "देवी-देवता और साक्षात भगवान में क्या अंतर है — प्रेम और मोक्ष केवल भगवान देते हैं!",
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
-          "updatedAt": "2026-12-28T14:14:56Z"
+          "updatedAt": "2026-12-28T14:14:56Z",
+          "archived": true,
+          "supersededBy": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-bhagavaan-se-nishkapat-prem",
+          "clipNumber": "43",
+          "startSec": 1464.86,
+          "endSec": 1493.8,
+          "topic": "भगवान से निष्कपट प्रेम",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-preeti-kare-pardaa-kare-preeti-naheen-anareeti-bhagavaan-se-nishkapat-prem"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/44-saanp-kee-aankh-aur-kaimaraa-kaaliyaa-naag-kaa-prasang",
+          "clipNumber": "44",
+          "startSec": 933.1,
+          "endSec": 1003.63,
+          "topic": "साँप की आँख और कैमरा — कालिया नाग का प्रसंग",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/44-saanp-kee-aankh-se-kaimaraa-aur-daant-se-injekshan-kee-suee-kaa-aavishkaar"
+        },
+        {
+          "clipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai",
+          "clipNumber": "45",
+          "startSec": 1623.22,
+          "endSec": 1660.11,
+          "topic": "देवी-देवता और साक्षात भगवान में क्या अंतर है",
+          "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
+          "qualityVersion": "v2",
+          "updatedAt": "2027-01-01T23:43:50Z",
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/45-devee-devataa-aur-saakshaat-bhagavaan-men-kyaa-antar-hai-prem-aur-moksh-keval-bhagavaan-dete-hain"
         }
       ]
     }
