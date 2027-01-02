@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T23:43:50Z",
+  "updatedAt": "2027-01-02T05:34:48Z",
   "videos": {
     "y_gwa0WTxKM": {
       "videoId": "y_gwa0WTxKM",
@@ -4569,7 +4569,8 @@
           "releaseTag": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj",
           "qualityVersion": "v2",
           "updatedAt": "2027-01-01T23:43:50Z",
-          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you"
+          "fromClipId": "shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/19-barthade-aur-svarn-jayantee-manaate-hain-par-kyaa-sach-men-umr-ghat-naheen-rahee-happy-birthday-to-you",
+          "uploaded": true
         }
       ]
     },

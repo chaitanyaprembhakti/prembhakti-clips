@@ -3483,11 +3483,23 @@
       "sourceStartSec": 989.6,
       "sourceEndSec": 1077.5,
       "qualityVersion": "v2",
-      "lockedAlreadyUploaded": false,
+      "lockedAlreadyUploaded": true,
       "published": {
-        "youtube": null,
-        "facebook": null,
-        "instagram": null
+        "youtube": {
+          "url": "https://www.youtube.com/shorts/Tlea58ZN8UA",
+          "publishedAt": "2027-01-02T02:58:24+00:00",
+          "videoId": "Tlea58ZN8UA"
+        },
+        "facebook": {
+          "postId": "1186110130852617",
+          "url": "https://www.facebook.com/reel/1186110130852617/",
+          "publishedAt": "2027-01-02T02:46:21+00:00"
+        },
+        "instagram": {
+          "mediaId": "18114197201634655",
+          "url": "https://www.instagram.com/reel/DhrVPsOPBWz/",
+          "publishedAt": "2027-01-02T03:08:59+00:00"
+        }
       }
     },
     {
@@ -4205,5 +4217,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T23:43:57Z"
+  "updatedAt": "2027-01-02T05:34:48Z"
 }

@@ -1,6 +1,6 @@
 # Source Video & Clip Coverage Ledger
 
-> Auto-generated from `registry/source_videos.json` — Last updated: `2027-01-01T23:43:50Z`
+> Auto-generated from `registry/source_videos.json` — Last updated: `2027-01-02T05:34:48Z`
 > **Rule for all AI Agents:** Before cutting clips from any YouTube video, check this ledger (or run `ledger.py check-overlap`) so no timestamp range or topic is ever cut twice.
 
 - **Total tracked source videos:** 44
