@@ -7,8 +7,8 @@
 | No. | Clip | Duration | Caption | Status |
 |---|---|---:|---|---|
 | 01 | [क्या महाभारत घर में रखने से लड़ाई होती है इस कुधारणा का शास्त्रसम्मत सत्य जानें](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/01-kyaa-mahaabhaarat-ghar-men-rakhane-se-laraaee-hotee-hai-is-kudhaaranaa-kaa-shaastrasammat-saty-jaanen.mp4) | 0:30 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/01-kyaa-mahaabhaarat-ghar-men-rakhane-se-laraaee-hotee-hai-is-kudhaaranaa-kaa-shaastrasammat-saty-jaanen.txt) | Pending |
-| 02 | [श्रीमद्भागवत का मर्म](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/02-shreemadbhaagavat-kaa-marm.mp4) | 1:26 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/02-shreemadbhaagavat-kaa-marm.txt) | Pending |
-| 03 | [शंखेश्वर महाराज की कथा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-kee-kathaa.mp4) | 2:51 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-kee-kathaa.txt) | Pending |
+| 02 | [श्रीमद्भागवत का प्रतिपाद्य विषय](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/02-shreemadbhaagavat-kaa-pratipaady-vishay.mp4) | 1:26 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/02-shreemadbhaagavat-kaa-pratipaady-vishay.txt) | Pending |
+| 03 | [शंखेश्वर महाराज और भेड़चाल का दृष्टांत](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-aur-bherachaal-kaa-drishtaant.mp4) | 2:51 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/03-shankheshvar-mahaaraaj-aur-bherachaal-kaa-drishtaant.txt) | Pending |
 | 04 | [श्रीमन् चैतन्य महाप्रभु जी का पावन अवतरण, कलियुग धर्म हरिनाम संकीर्तन और](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/04-shreeman-chaitany-mahaaprabhu-jee-kaa-paavan-avataran-kaliyug-dharm-harinaam-sankeertan-aur.mp4) | 1:37 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/04-shreeman-chaitany-mahaaprabhu-jee-kaa-paavan-avataran-kaliyug-dharm-harinaam-sankeertan-aur.txt) | Published |
 | 05 | [कथा मनोरंजन के लिए नहीं, आत्मरंजन और आत्म-कल्याण के लिए होती है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/05-kathaa-manoranjan-ke-lie-naheen-aatmaranjan-aur-aatm-kalyaan-ke-lie-hotee-hai.mp4) | 1:39 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/05-kathaa-manoranjan-ke-lie-naheen-aatmaranjan-aur-aatm-kalyaan-ke-lie-hotee-hai.txt) | Published |
 | 06 | [चारों वेदों का सार](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/06-chaaron-vedon-kaa-saar.mp4) | 0:38 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-1-shrimad-bhagwat-katha/06-chaaron-vedon-kaa-saar.txt) | Pending |
@@ -22,13 +22,13 @@
 
 ✨ क्या महाभारत घर में रखने से लड़ाई होती है? इस कुधारणा का शास्त्रसम्मत सत्य जानें।
 
-### 02 — श्रीमद्भागवत का मर्म
+### 02 — श्रीमद्भागवत का प्रतिपाद्य विषय
 
 🙏 श्रीमद् भागवत कथा (दिवस 1) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 ✨ श्रीमद् भागवत का असली मर्म (भगवान और भक्ति) तथा चार स्वयं प्रतिष्ठित श्री विग्रह — भागवत, तुलसी, गंगा व भक्त।
 
-### 03 — शंखेश्वर महाराज की कथा
+### 03 — शंखेश्वर महाराज और भेड़चाल का दृष्टांत
 
 🙏 श्रीमद् भागवत कथा (दिवस 1) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 

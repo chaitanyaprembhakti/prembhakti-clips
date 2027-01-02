@@ -11,21 +11,21 @@
 | 03 | [कलियुग का गृहस्थ जीवन — घर में साले साहब सलाहकार!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/03-kaliyug-kaa-grihasth-jeevan-ghar-men-saale-saahab-salaahakaar.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/03-kaliyug-kaa-grihasth-jeevan-ghar-men-saale-saahab-salaahakaar.txt) | Pending |
 | 04 | [जीव का परम धर्म क्या है श्रीमद्भागवत का मूल सूत्र](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/04-jeev-kaa-param-dharm-kyaa-hai-shreemadbhaagavat-kaa-mool-sootr.mp4) | 1:00 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/04-jeev-kaa-param-dharm-kyaa-hai-shreemadbhaagavat-kaa-mool-sootr.txt) | Published |
 | 05 | [माँ प्रथम गुरु — नारी सम्मान और घर में सद्गुण कैसे आते हैं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/05-maan-pratham-guru-naaree-sammaan-aur-ghar-men-sadgun-kaise-aate-hain.mp4) | 1:28 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/05-maan-pratham-guru-naaree-sammaan-aur-ghar-men-sadgun-kaise-aate-hain.txt) | Published |
-| 06 | [विवाह का उद्देश्य](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/06-vivaah-kaa-uddeshy.mp4) | 1:18 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/06-vivaah-kaa-uddeshy.txt) | Pending |
-| 07 | [दस नामापराध](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/07-das-naamaaparaadh.mp4) | 1:04 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/07-das-naamaaparaadh.txt) | Pending |
+| 06 | [विवाह और संतान के संस्कार](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/06-vivaah-aur-santaan-ke-sanskaar.mp4) | 1:18 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/06-vivaah-aur-santaan-ke-sanskaar.txt) | Pending |
+| 07 | [हरिनाम और दस नामापराध](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/07-harinaam-aur-das-naamaaparaadh.mp4) | 1:04 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/07-harinaam-aur-das-naamaaparaadh.txt) | Pending |
 | 08 | [नामापराध से विशुद्ध हरिनाम तक कैसे पहुँचें](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/08-naamaaparaadh-se-vishuddh-harinaam-tak-kaise-pahunchen.mp4) | 1:36 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/08-naamaaparaadh-se-vishuddh-harinaam-tak-kaise-pahunchen.txt) | Published |
 | 09 | [भगवान को भोग क्यों लगाएँ जब वो खाते नहीं तो!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/09-bhagavaan-ko-bhog-kyon-lagaaen-jab-vo-khaate-naheen-to.mp4) | 1:11 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/09-bhagavaan-ko-bhog-kyon-lagaaen-jab-vo-khaate-naheen-to.txt) | Published |
-| 10 | [गृहस्थ जीवन में भक्ति](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/10-grihasth-jeevan-men-bhakti.mp4) | 0:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/10-grihasth-jeevan-men-bhakti.txt) | Pending |
+| 10 | [काम करते हुए भगवान का भजन कैसे करें](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/10-kaam-karate-hue-bhagavaan-kaa-bhajan-kaise-karen.mp4) | 0:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/10-kaam-karate-hue-bhagavaan-kaa-bhajan-kaise-karen.txt) | Pending |
 | 11 | [भगवान केवल प्रेम के भूखे हैं — लस्ट नहीं, डिवाइन लव!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/11-bhagavaan-keval-prem-ke-bhookhe-hain-last-naheen-divaain-lav.mp4) | 1:30 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/11-bhagavaan-keval-prem-ke-bhookhe-hain-last-naheen-divaain-lav.txt) | Published |
-| 12 | [चार युग और भगवत्प्राप्ति के 4 महासाधन — कलियुग की सबसे बड़ी कृपा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaar-yug-aur-bhagavatpraapti-ke-4-mahaasaadhan-kaliyug-kee-sabase-baree-kripaa.mp4) | 1:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaar-yug-aur-bhagavatpraapti-ke-4-mahaasaadhan-kaliyug-kee-sabase-baree-kripaa.txt) | Pending |
+| 12 | [चार युगों में भगवत्प्राप्ति के साधन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaar-yugon-men-bhagavatpraapti-ke-saadhan.mp4) | 1:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaar-yugon-men-bhagavatpraapti-ke-saadhan.txt) | Pending |
 | 13 | [कृष्ण और राम अनादि हैं — कलियुग के 'हरे कृष्ण महामंत्र' का मर्म](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/13-krishn-aur-raam-anaadi-hain-kaliyug-ke-hare-krishn-mahaamantr-kaa-marm.mp4) | 1:32 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/13-krishn-aur-raam-anaadi-hain-kaliyug-ke-hare-krishn-mahaamantr-kaa-marm.txt) | Published |
-| 14 | [आत्मा की खुराक क्या है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/14-aatmaa-kee-khuraak-kyaa-hai.mp4) | 1:43 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/14-aatmaa-kee-khuraak-kyaa-hai.txt) | Pending |
+| 14 | [शरीर मन और आत्मा की खुराक](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/14-shareer-man-aur-aatmaa-kee-khuraak.mp4) | 1:43 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/14-shareer-man-aur-aatmaa-kee-khuraak.txt) | Pending |
 | 15 | [मैं शरीर नहीं हूँ — मेरा हाथ दुखता है, मैं नहीं!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.mp4) | 0:55 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.txt) | Pending |
-| 16 | [भगवान जगन्नाथ जी के बड़े नेत्र और अधूरे हाथों का अद्भुत रहस्य!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/16-bhagavaan-jagannaath-jee-ke-bare-netr-aur-adhoore-haathon-kaa-adbhut-rahasy.mp4) | 2:27 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/16-bhagavaan-jagannaath-jee-ke-bare-netr-aur-adhoore-haathon-kaa-adbhut-rahasy.txt) | Pending |
+| 16 | [भगवान जगन्नाथ जी के बड़े नेत्रों का रहस्य](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/16-bhagavaan-jagannaath-jee-ke-bare-netron-kaa-rahasy.mp4) | 2:27 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/16-bhagavaan-jagannaath-jee-ke-bare-netron-kaa-rahasy.txt) | Pending |
 | 17 | [अधिकमास क्यों आता है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/17-adhikamaas-kyon-aataa-hai.mp4) | 2:35 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/17-adhikamaas-kyon-aataa-hai.txt) | Pending |
-| 18 | [गुरुदेव कृपा बिन्दु दिया करो](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo.mp4) | 2:07 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo.txt) | Pending |
+| 18 | [गुरुदेव कृपा बिन्दु दिया करो — भजन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-bhajan.mp4) | 2:07 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/18-gurudev-kripaa-bindu-diyaa-karo-bhajan.txt) | Pending |
 | 19 | [एकादशी में अन्न व फलाहार का असली शास्त्रीय नियम क्या है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.mp4) | 1:22 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/19-ekaadashee-men-ann-v-phalaahaar-kaa-asalee-shaastreey-niyam-kyaa-hai.txt) | Published |
-| 20 | [उपवास का अर्थ](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-upavaas-kaa-arth.mp4) | 2:35 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-upavaas-kaa-arth.txt) | Pending |
+| 20 | [उपवास और आत्मा की खुराक](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-upavaas-aur-aatmaa-kee-khuraak.mp4) | 2:35 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/20-upavaas-aur-aatmaa-kee-khuraak.txt) | Pending |
 | 21 | [भागीरथ की तपस्या व माँ गंगा का शिव जी की जटाओं में अवतरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.mp4) | 1:57 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/21-bhaageerath-kee-tapasyaa-v-maan-gangaa-kaa-shiv-jee-kee-jataaon-men-avataran.txt) | Pending |
 
 ## Captions
@@ -80,7 +80,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 06 — विवाह का उद्देश्य
+### 06 — विवाह और संतान के संस्कार
 
 ✨ संतान भक्त न बने, तो माता-पिता कैसे गढ़ें संस्कार?
 
@@ -90,7 +90,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 07 — दस नामापराध
+### 07 — हरिनाम और दस नामापराध
 
 ✨ भगवान के नाम की तीन स्थितियाँ — और 10 नामापराध क्या हैं?
 
@@ -120,7 +120,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 10 — गृहस्थ जीवन में भक्ति
+### 10 — काम करते हुए भगवान का भजन कैसे करें
 
 ✨ नौकरी, दुकान और परिवार छोड़ने की ज़रूरत नहीं — बस लक्ष्य बदल दें!
 
@@ -140,7 +140,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 12 — चार युग और भगवत्प्राप्ति के 4 महासाधन — कलियुग की सबसे बड़ी कृपा
+### 12 — चार युगों में भगवत्प्राप्ति के साधन
 
 ✨ चारों युगों की अवधि और भगवत्-प्राप्ति के 4 शास्त्रीय साधन
 
@@ -160,7 +160,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 14 — आत्मा की खुराक क्या है
+### 14 — शरीर मन और आत्मा की खुराक
 
 ✨ शरीर की खुराक भोजन, मन की खुराक मनोरंजन — तो आत्मा की खुराक क्या है?
 
@@ -180,7 +180,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 16 — भगवान जगन्नाथ जी के बड़े नेत्र और अधूरे हाथों का अद्भुत रहस्य!
+### 16 — भगवान जगन्नाथ जी के बड़े नेत्रों का रहस्य
 
 ✨ जगन्नाथ महाप्रभु के विशाल नेत्र और भावमय श्रीविग्रह का गुप्त रहस्य!
 
@@ -200,7 +200,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 18 — गुरुदेव कृपा बिन्दु दिया करो
+### 18 — गुरुदेव कृपा बिन्दु दिया करो — भजन
 
 ✨ 'गुरुदेव! कृपा बिन्दु दिया करो, येई दासे तृणापेक्षा अति हीन'
 
@@ -220,7 +220,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 20 — उपवास का अर्थ
+### 20 — उपवास और आत्मा की खुराक
 
 ✨ निर्जला एकादशी व उपवास का असली आध्यात्मिक व वैज्ञानिक अर्थ
 

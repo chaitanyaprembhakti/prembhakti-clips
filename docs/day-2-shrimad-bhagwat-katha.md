@@ -12,21 +12,21 @@
 | 04 | [जा दिन ये मन पंछी उड़ जइहैं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain.mp4) | 1:09 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/04-jaa-din-ye-man-panchhee-ur-jihain.txt) | Pending |
 | 05 | [जो प्रारब्ध में है वो जंगल में भी मिल जाएगा - आवश्यकता से अधिक मोह क्यों](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/05-jo-praarabdh-men-hai-vo-jangal-men-bhee-mil-jaaegaa-aavashyakataa-se-adhik-moh-kyon.mp4) | 1:04 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/05-jo-praarabdh-men-hai-vo-jangal-men-bhee-mil-jaaegaa-aavashyakataa-se-adhik-moh-kyon.txt) | Published |
 | 06 | [भगवान से सबको चाहिए, पर भगवान स्वयं किसी को नहीं चाहिए](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/06-bhagavaan-se-sabako-chaahie-par-bhagavaan-svayan-kisee-ko-naheen-chaahie.mp4) | 0:56 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/06-bhagavaan-se-sabako-chaahie-par-bhagavaan-svayan-kisee-ko-naheen-chaahie.txt) | Pending |
-| 07 | [जड़ सींचने से पूरा वृक्ष तृप्त होता है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai.mp4) | 0:54 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/07-jar-seenchane-se-pooraa-vriksh-tript-hotaa-hai.txt) | Pending |
+| 07 | [वृक्ष की जड़ और भक्ति का रहस्य](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/07-vriksh-kee-jar-aur-bhakti-kaa-rahasy.mp4) | 0:54 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/07-vriksh-kee-jar-aur-bhakti-kaa-rahasy.txt) | Pending |
 | 08 | [जन्मदिन पर दीपक क्यों जलाएँ](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/08-janmadin-par-deepak-kyon-jalaaen.mp4) | 0:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/08-janmadin-par-deepak-kyon-jalaaen.txt) | Pending |
-| 09 | [जेलर और कैदी का उदाहरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-kaa-udaaharan.mp4) | 0:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/09-jelar-aur-kaidee-kaa-udaaharan.txt) | Pending |
-| 10 | [भगवान से क्या माँगें](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/10-bhagavaan-se-kyaa-maangen.mp4) | 1:24 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/10-bhagavaan-se-kyaa-maangen.txt) | Pending |
-| 11 | [मन की चंचलता कैसे शांत हो](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho.mp4) | 0:46 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-kaise-shaant-ho.txt) | Pending |
+| 09 | [माया और मायाधीश — जेलर का उदाहरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/09-maayaa-aur-maayaadheesh-jelar-kaa-udaaharan.mp4) | 0:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/09-maayaa-aur-maayaadheesh-jelar-kaa-udaaharan.txt) | Pending |
+| 10 | [जन्म मरण और संसार की कामना](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/10-janm-maran-aur-sansaar-kee-kaamanaa.mp4) | 1:24 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/10-janm-maran-aur-sansaar-kee-kaamanaa.txt) | Pending |
+| 11 | [मन की चंचलता और भक्ति](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-aur-bhakti.mp4) | 0:46 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/11-man-kee-chanchalataa-aur-bhakti.txt) | Pending |
 | 12 | [मनुष्य जीवन किसलिए मिला](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/12-manushy-jeevan-kisalie-milaa.mp4) | 0:47 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/12-manushy-jeevan-kisalie-milaa.txt) | Pending |
 | 13 | [कुंती माता की भावपूर्ण स्तुति - हे प्रभु, विपत्तियाँ रहें पर आपका संग बना रहे](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/13-kuntee-maataa-kee-bhaavapoorn-stuti-he-prabhu-vipattiyaan-rahen-par-aapakaa-sang-banaa-rahe.mp4) | 1:03 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/13-kuntee-maataa-kee-bhaavapoorn-stuti-he-prabhu-vipattiyaan-rahen-par-aapakaa-sang-banaa-rahe.txt) | Pending |
 | 14 | [सुई के छेद से हाथी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee.mp4) | 2:38 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee.txt) | Pending |
-| 15 | [ओ प्राणी भज ले राधे श्याम](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/15-o-praanee-bhaj-le-raadhe-shyaam.mp4) | 2:36 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/15-o-praanee-bhaj-le-raadhe-shyaam.txt) | Pending |
-| 16 | [दुखालय में स्थायी सुख कहाँ](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sthaayee-sukh-kahaan.mp4) | 1:32 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sthaayee-sukh-kahaan.txt) | Pending |
+| 15 | [भजन — ओ प्राणी भज ले राधे श्याम](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/15-bhajan-o-praanee-bhaj-le-raadhe-shyaam.mp4) | 2:36 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/15-bhajan-o-praanee-bhaj-le-raadhe-shyaam.txt) | Pending |
+| 16 | [दुखालय में सुख की तलाश](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sukh-kee-talaash.mp4) | 1:32 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sukh-kee-talaash.txt) | Pending |
 | 17 | [घर-घर हरिनाम भिक्षा की लीला](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-bhikshaa-kee-leelaa.mp4) | 1:29 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-bhikshaa-kee-leelaa.txt) | Pending |
 | 18 | [वल्लभाचार्य जी का दिव्य प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang.mp4) | 1:24 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang.txt) | Pending |
 | 19 | [संत तुकाराम जी और गन्ने का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-aur-ganne-kaa-prasang.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-aur-ganne-kaa-prasang.txt) | Pending |
-| 20 | [श्रीमद् भागवत महापुराण की संपूर्ण दिव्य आरती - 'आरती अति पावन पुराण की।'](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-sanpoorn-divy-aaratee-aaratee-ati-paavan-puraan-kee.mp4) | 2:25 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-sanpoorn-divy-aaratee-aaratee-ati-paavan-puraan-kee.txt) | Pending |
-| 21 | [हरिनाम संकीर्तन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/21-harinaam-sankeertan.mp4) | 1:18 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/21-harinaam-sankeertan.txt) | Pending |
+| 20 | [श्रीमद् भागवत महापुराण की आरती](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-aaratee.mp4) | 2:25 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-aaratee.txt) | Pending |
+| 21 | [श्री हरिनाम संकीर्तन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/21-shree-harinaam-sankeertan.mp4) | 1:18 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/21-shree-harinaam-sankeertan.txt) | Pending |
 
 ## Captions
 
@@ -66,7 +66,7 @@
 
 ✨ भगवान से सबको चाहिए, पर भगवान स्वयं किसी को नहीं चाहिए।
 
-### 07 — जड़ सींचने से पूरा वृक्ष तृप्त होता है
+### 07 — वृक्ष की जड़ और भक्ति का रहस्य
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
@@ -78,19 +78,19 @@
 
 ✨ सनातन धर्म में दीपक प्रज्वलित किया जाता है, बुझाया नहीं जाता — जन्मदिन का यथार्थ।
 
-### 09 — जेलर और कैदी का उदाहरण
+### 09 — माया और मायाधीश — जेलर का उदाहरण
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 ✨ जेलर और कैदी के उदाहरण से समझें — भगवान माया के अधीन नहीं, मायाधीश हैं।
 
-### 10 — भगवान से क्या माँगें
+### 10 — जन्म मरण और संसार की कामना
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 ✨ जन्म-मरण मिटाने वाले भगवान से नाशवान संसार क्यों मांगना?
 
-### 11 — मन की चंचलता कैसे शांत हो
+### 11 — मन की चंचलता और भक्ति
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
@@ -114,13 +114,13 @@
 
 ✨ सुई के छेद से हाथी निकालने की कथा — भगवान तर्क से नहीं, केवल भक्ति से समझ में आते हैं।
 
-### 15 — ओ प्राणी भज ले राधे श्याम
+### 15 — भजन — ओ प्राणी भज ले राधे श्याम
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 ✨ पावन भजन — 'ओ प्राणी भज ले राधे श्याम, काम तेरे कोई ना आवेगो।' (संपूर्ण दोहों व सटीक बोल सहित)।
 
-### 16 — दुखालय में स्थायी सुख कहाँ
+### 16 — दुखालय में सुख की तलाश
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
@@ -144,13 +144,13 @@
 
 ✨ संत तुकाराम जी का भावपूर्ण चरित्र — सब को गन्ने बाँटकर अंतिम गन्ने के दो टुकड़ों पर भी अद्भुत प्रसन्नता!
 
-### 20 — श्रीमद् भागवत महापुराण की संपूर्ण दिव्य आरती - 'आरती अति पावन पुराण की।'
+### 20 — श्रीमद् भागवत महापुराण की आरती
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 ✨ श्रीमद् भागवत महापुराण की संपूर्ण दिव्य आरती — 'आरती अति पावन पुराण की।'
 
-### 21 — हरिनाम संकीर्तन
+### 21 — श्री हरिनाम संकीर्तन
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 

@@ -8,14 +8,14 @@
 |---|---|---:|---|---|
 | 01 | [पलक झपकने का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang.mp4) | 2:52 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang.txt) | Pending |
 | 02 | [उत्तम, मध्यम व अधम पुत्र और पूर्व जन्म का कर्ज़ा - संतान से जीवन भर का](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4) | 2:10 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.txt) | Published |
-| 03 | [भोग वासना कभी भोगने से नहीं मिटती](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee.mp4) | 1:28 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-vaasanaa-kabhee-bhogane-se-naheen-mitatee.txt) | Pending |
-| 05 | [नारद जी का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-kaa-prasang.mp4) | 0:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-kaa-prasang.txt) | Pending |
+| 03 | [भोग और बढ़ती हुई वासना](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-aur-barhatee-huee-vaasanaa.mp4) | 1:28 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-aur-barhatee-huee-vaasanaa.txt) | Pending |
+| 05 | [नारद जी ने कंस से ऐसा क्यों कहा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-ne-kans-se-aisaa-kyon-kahaa.mp4) | 0:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-ne-kans-se-aisaa-kyon-kahaa.txt) | Pending |
 | 06 | [कंस की कुटिल नीति](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti.mp4) | 1:16 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti.txt) | Pending |
 | 07 | [आशीर्वाद का फल](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-phal.mp4) | 1:45 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-phal.txt) | Pending |
 | 13 | [माखन चोरी की लीला](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa.mp4) | 2:31 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa.txt) | Pending |
-| 14 | [दामोदर लीला](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa.mp4) | 2:23 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa.txt) | Pending |
+| 14 | [दामोदर लीला और प्रेम का बंधन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-aur-prem-kaa-bandhan.mp4) | 2:23 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-aur-prem-kaa-bandhan.txt) | Pending |
 | 15 | [भक्त क्या माँगते हैं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-bhakt-kyaa-maangate-hain.mp4) | 2:00 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-bhakt-kyaa-maangate-hain.txt) | Pending |
-| 16 | [फलवाली और कन्हैया](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phalavaalee-aur-kanhaiyaa.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-phalavaalee-aur-kanhaiyaa.txt) | Pending |
+| 16 | [कन्हैया और फल बेचने वाली](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-kanhaiyaa-aur-phal-bechane-vaalee.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-kanhaiyaa-aur-phal-bechane-vaalee.txt) | Pending |
 | 17 | [सौभरि ऋषि और गरुड़ जी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee.mp4) | 2:52 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee.txt) | Pending |
 
 ## Captions
@@ -39,7 +39,7 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 03 — भोग वासना कभी भोगने से नहीं मिटती
+### 03 — भोग और बढ़ती हुई वासना
 
 ✨ भोग वासना कभी भोगने से नहीं मिटती — जैसे घी डालने से अग्नि और भड़कती है
 
@@ -49,7 +49,7 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 05 — नारद जी का प्रसंग
+### 05 — नारद जी ने कंस से ऐसा क्यों कहा
 
 ✨ लोग कहते हैं नारद जी भिड़ाने वाले हैं — सत्य क्या है? देवताओं का गूढ़ रहस्य
 
@@ -88,7 +88,7 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 14 — दामोदर लीला
+### 14 — दामोदर लीला और प्रेम का बंधन
 
 ✨ दामोदर लीला — मैया यशोदा ने भगवान को कैसे बाँधा व जीव और प्रभु के बीच 'दो उंगल का अंतर'
 
@@ -108,7 +108,7 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 16 — फलवाली और कन्हैया
+### 16 — कन्हैया और फल बेचने वाली
 
 ✨ फल बेचने वाली और नन्हे कन्हैया — भगवान की सेवा में कुछ अर्पित करने का अनंत गुना फल
 
