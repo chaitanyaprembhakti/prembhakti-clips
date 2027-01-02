@@ -2,7 +2,7 @@
 
 [All collections](../README.md) · [Release assets](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-ji-maharaj-short-updesh-prabhuji-batch)
 
-6 pending · 2 published. Original numbering is preserved. Earlier versions remain in the release.
+6 pending · 2 published. Original numbering is preserved. Use the links in this list for the latest edit.
 
 | No. | Clip | Duration | Caption | Status |
 |---|---|---:|---|---|

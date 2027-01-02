@@ -2,7 +2,7 @@
 
 [All collections](../README.md) · [Release assets](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj)
 
-37 pending · 8 published. Original numbering is preserved. Earlier versions remain in the release.
+37 pending · 8 published. Original numbering is preserved. Use the links in this list for the latest edit.
 
 | No. | Clip | Duration | Caption | Status |
 |---|---|---:|---|---|
@@ -14,7 +14,7 @@
 | 06 | [वृन्दावन में माँ भक्ति फिर तरुणी कैसे हुईं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-vrindaavan-men-maan-bhakti-phir-tarunee-kaise-hueen.mp4) | 2:20 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/06-vrindaavan-men-maan-bhakti-phir-tarunee-kaise-hueen.txt) | Pending |
 | 07 | [क्या अंडा शाकाहारी होता है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-shaakaahaaree-hotaa-hai.mp4) | 0:47 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/07-kyaa-andaa-shaakaahaaree-hotaa-hai.txt) | Pending |
 | 08 | [व्रत और आचरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-vrat-aur-aacharan.mp4) | 1:04 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/08-vrat-aur-aacharan.txt) | Pending |
-| 09 | [कथा और आचरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-kathaa-aur-aacharan.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-kathaa-aur-aacharan.txt) | Pending |
+| 09 | [कथा और हमारा आचरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-kathaa-aur-hamaaraa-aacharan.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/09-kathaa-aur-hamaaraa-aacharan.txt) | Pending |
 | 10 | [जीवन के लिए आवश्यक चीज़ें सस्ती क्यों हीरा-सोना महंगा, अन्न-हवा-जल सस्ते!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.mp4) | 2:07 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/10-jeevan-ke-lie-aavashyak-cheezen-sastee-kyon-heeraa-sonaa-mahangaa-ann-havaa-jal-saste.txt) | Published |
 | 11 | [मनोरंजन और आत्मरंजन का अंतर](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-manoranjan-aur-aatmaranjan-kaa-antar.mp4) | 0:51 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/11-manoranjan-aur-aatmaranjan-kaa-antar.txt) | Pending |
 | 12 | [तपती सड़क और रेगिस्तान की चमक — यह संसार 'मृगतृष्णा' कैसे है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.mp4) | 1:12 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/12-tapatee-sarak-aur-registaan-kee-chamak-yah-sansaar-mrigatrishnaa-kaise-hai.txt) | Pending |
@@ -35,17 +35,17 @@
 | 27 | [हम शरीर से प्रेम करते हैं या भीतर बैठे परमात्मा से (कड़वा सत्य)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty.mp4) | 0:48 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/27-ham-shareer-se-prem-karate-hain-yaa-bheetar-baithe-paramaatmaa-se-karavaa-saty.txt) | Pending |
 | 28 | [भक्त के आधीन भगवान — 'निरपेक्षं मुनिं शांतं' (अम्बरीष और दुर्वासा प्रसंग)](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang.mp4) | 1:31 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/28-bhakt-ke-aadheen-bhagavaan-nirapekshan-munin-shaantan-ambareesh-aur-durvaasaa-prasang.txt) | Pending |
 | 29 | [रामराज्य कब आता है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-kab-aataa-hai.mp4) | 1:52 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/29-raamaraajy-kab-aataa-hai.txt) | Pending |
-| 30 | [राम और कृष्ण में भेद](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-raam-aur-krishn-men-bhed.mp4) | 2:35 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-raam-aur-krishn-men-bhed.txt) | Pending |
-| 31 | [भजन क्या होता है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-bhajan-kyaa-hotaa-hai.mp4) | 1:07 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-bhajan-kyaa-hotaa-hai.txt) | Pending |
-| 32 | [बया चिड़िया की सीख और बंदर](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bayaa-chiriyaa-kee-seekh-aur-bandar.mp4) | 1:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bayaa-chiriyaa-kee-seekh-aur-bandar.txt) | Pending |
-| 33 | [मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी ने कंस को क्या समझाया](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-mrityu-to-janm-ke-saath-hee-aaee-hai-vasudev-jee-ne-kans-ko-kyaa-samajhaayaa.txt) | Pending |
+| 30 | [राम और कृष्ण की लीला में अंतर](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-raam-aur-krishn-kee-leelaa-men-antar.mp4) | 2:35 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/30-raam-aur-krishn-kee-leelaa-men-antar.txt) | Pending |
+| 31 | [भजन का अर्थ](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-bhajan-kaa-arth.mp4) | 1:07 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/31-bhajan-kaa-arth.txt) | Pending |
+| 32 | [बया चिड़िया ने किसे सीख दी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bayaa-chiriyaa-ne-kise-seekh-dee.mp4) | 1:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/32-bayaa-chiriyaa-ne-kise-seekh-dee.txt) | Pending |
+| 33 | [जन्म के साथ ही मृत्यु क्यों आती है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-janm-ke-saath-hee-mrityu-kyon-aatee-hai.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/33-janm-ke-saath-hee-mrityu-kyon-aatee-hai.txt) | Pending |
 | 34 | [द्रौपदी का चीर और मदारी का उदाहरण](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-draupadee-kaa-cheer-aur-madaaree-kaa-udaaharan.mp4) | 0:29 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/34-draupadee-kaa-cheer-aur-madaaree-kaa-udaaharan.txt) | Pending |
 | 35 | [श्रीकृष्ण वृन्दावन क्यों नहीं छोड़ते](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-shreekrishn-vrindaavan-kyon-naheen-chhorate.mp4) | 0:44 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/35-shreekrishn-vrindaavan-kyon-naheen-chhorate.txt) | Pending |
 | 36 | [लाला ने आँखें क्यों बंद कीं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-laalaa-ne-aankhen-kyon-band-keen.mp4) | 2:03 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/36-laalaa-ne-aankhen-kyon-band-keen.txt) | Pending |
 | 37 | [माखन-मिश्री का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-kaa-prasang.mp4) | 1:33 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/37-maakhan-mishree-kaa-prasang.txt) | Pending |
 | 38 | [पूतना की चिता से सुगंध क्यों आई](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-pootanaa-kee-chitaa-se-sugandh-kyon-aaee.mp4) | 0:34 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/38-pootanaa-kee-chitaa-se-sugandh-kyon-aaee.txt) | Pending |
 | 39 | [तृणावर्त दैत्य क्यों घबराया](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa.mp4) | 1:01 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/39-trinaavart-daity-kyon-ghabaraayaa.txt) | Pending |
-| 40 | [आज कहते 'I Love You', कल कहते 'I Leave You' — भगवान से असली Divine Love!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love.mp4) | 1:16 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-aaj-kahate-i-love-you-kal-kahate-i-leave-you-bhagavaan-se-asalee-divine-love.txt) | Pending |
+| 40 | [भगवान से प्रेम करना कैसे सीखें](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-bhagavaan-se-prem-karanaa-kaise-seekhen.mp4) | 1:16 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/40-bhagavaan-se-prem-karanaa-kaise-seekhen.txt) | Pending |
 | 41 | [प्रेम का बंधन और दामोदर मास](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-prem-kaa-bandhan-aur-daamodar-maas.mp4) | 0:54 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/41-prem-kaa-bandhan-aur-daamodar-maas.txt) | Pending |
 | 42 | [बंसी की तपस्या — दिन-रात श्रीकृष्ण के अधरों पर विराजने का रहस्य](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy.mp4) | 0:57 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/42-bansee-kee-tapasyaa-din-raat-shreekrishn-ke-adharon-par-viraajane-kaa-rahasy.txt) | Pending |
 | 43 | [भगवान से निष्कपट प्रेम](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-bhagavaan-se-nishkapat-prem.mp4) | 0:34 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/shrimad-bhagwat-katha-hinauta-bhaktishastri-ji-maharaj/43-bhagavaan-se-nishkapat-prem.txt) | Pending |
@@ -143,7 +143,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 09 — कथा और आचरण
+### 09 — कथा और हमारा आचरण
 
 ✨ कथा-प्रवचन केवल मंच तक नहीं, आचरण में भी उतरना चाहिए!
 
@@ -354,7 +354,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 30 — राम और कृष्ण में भेद
+### 30 — राम और कृष्ण की लीला में अंतर
 
 ✨ तुलसीदास जी ने राम और कृष्ण में भेद नहीं किया — 'मथुरा' में भी 'राम' है!
 
@@ -364,7 +364,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 31 — भजन क्या होता है
+### 31 — भजन का अर्थ
 
 ✨ आजकल लोग एक्सरसाइज को ही भजन समझ बैठे हैं — असली भजन क्या होता है?
 
@@ -374,7 +374,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 32 — बया चिड़िया की सीख और बंदर
+### 32 — बया चिड़िया ने किसे सीख दी
 
 ✨ बंदर और बया चिड़िया की कथा — कुपात्र को उपदेश देने का फल
 
@@ -384,7 +384,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 33 — मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी ने कंस को क्या समझाया
+### 33 — जन्म के साथ ही मृत्यु क्यों आती है
 
 ✨ मृत्यु तो जन्म के साथ ही आई है — वसुदेव जी का कंस को उपदेश
 
@@ -450,7 +450,7 @@
 
 #BhagwatKatha #ShrimadBhagwat #ShriChaitanyaPremBhaktiSangh #BhaktiShastriJiMaharaj #KrishnaLeela #Hinauta
 
-### 40 — आज कहते 'I Love You', कल कहते 'I Leave You' — भगवान से असली Divine Love!
+### 40 — भगवान से प्रेम करना कैसे सीखें
 
 ❤️ आज कहते हैं 'I Love You', कल कहते हैं 'I Leave You'!
 

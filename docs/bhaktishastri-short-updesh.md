@@ -2,13 +2,13 @@
 
 [All collections](../README.md) · [Release assets](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/bhaktishastri-short-updesh)
 
-13 pending · 8 published. Original numbering is preserved. Earlier versions remain in the release.
+13 pending · 8 published. Original numbering is preserved. Use the links in this list for the latest edit.
 
 | No. | Clip | Duration | Caption | Status |
 |---|---|---:|---|---|
 | 01 | [तीर्थों में जाने से शांति क्यों नहीं मिलती](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/01-teerthon-men-jaane-se-shaanti-kyon-naheen-milatee.mp4) | 1:05 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/01-teerthon-men-jaane-se-shaanti-kyon-naheen-milatee.txt) | Published |
 | 02 | [जब नारद जी कलियुग के आश्रमों में पहुँचे — तो क्या देखा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/02-jab-naarad-jee-kaliyug-ke-aashramon-men-pahunche-to-kyaa-dekhaa.mp4) | 0:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/02-jab-naarad-jee-kaliyug-ke-aashramon-men-pahunche-to-kyaa-dekhaa.txt) | Pending |
-| 03 | [कलियुग का गृहस्थ जीवन — घर में साले साहब सलाहकार!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/03-kaliyug-kaa-grihasth-jeevan-ghar-men-saale-saahab-salaahakaar.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/03-kaliyug-kaa-grihasth-jeevan-ghar-men-saale-saahab-salaahakaar.txt) | Pending |
+| 03 | [कलियुग में गृहस्थ जीवन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/03-kaliyug-men-grihasth-jeevan.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/03-kaliyug-men-grihasth-jeevan.txt) | Pending |
 | 04 | [जीव का परम धर्म क्या है श्रीमद्भागवत का मूल सूत्र](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/04-jeev-kaa-param-dharm-kyaa-hai-shreemadbhaagavat-kaa-mool-sootr.mp4) | 1:00 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/04-jeev-kaa-param-dharm-kyaa-hai-shreemadbhaagavat-kaa-mool-sootr.txt) | Published |
 | 05 | [माँ प्रथम गुरु — नारी सम्मान और घर में सद्गुण कैसे आते हैं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/05-maan-pratham-guru-naaree-sammaan-aur-ghar-men-sadgun-kaise-aate-hain.mp4) | 1:28 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/05-maan-pratham-guru-naaree-sammaan-aur-ghar-men-sadgun-kaise-aate-hain.txt) | Published |
 | 06 | [विवाह और संतान के संस्कार](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/06-vivaah-aur-santaan-ke-sanskaar.mp4) | 1:18 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/06-vivaah-aur-santaan-ke-sanskaar.txt) | Pending |
@@ -17,7 +17,7 @@
 | 09 | [भगवान को भोग क्यों लगाएँ जब वो खाते नहीं तो!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/09-bhagavaan-ko-bhog-kyon-lagaaen-jab-vo-khaate-naheen-to.mp4) | 1:11 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/09-bhagavaan-ko-bhog-kyon-lagaaen-jab-vo-khaate-naheen-to.txt) | Published |
 | 10 | [काम करते हुए भगवान का भजन कैसे करें](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/10-kaam-karate-hue-bhagavaan-kaa-bhajan-kaise-karen.mp4) | 0:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/10-kaam-karate-hue-bhagavaan-kaa-bhajan-kaise-karen.txt) | Pending |
 | 11 | [भगवान केवल प्रेम के भूखे हैं — लस्ट नहीं, डिवाइन लव!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/11-bhagavaan-keval-prem-ke-bhookhe-hain-last-naheen-divaain-lav.mp4) | 1:30 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/11-bhagavaan-keval-prem-ke-bhookhe-hain-last-naheen-divaain-lav.txt) | Published |
-| 12 | [चार युगों में भगवत्प्राप्ति के साधन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaar-yugon-men-bhagavatpraapti-ke-saadhan.mp4) | 1:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaar-yugon-men-bhagavatpraapti-ke-saadhan.txt) | Pending |
+| 12 | [चारों युगों में भक्ति के साधन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaaron-yugon-men-bhakti-ke-saadhan.mp4) | 1:49 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/12-chaaron-yugon-men-bhakti-ke-saadhan.txt) | Pending |
 | 13 | [कृष्ण और राम अनादि हैं — कलियुग के 'हरे कृष्ण महामंत्र' का मर्म](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/13-krishn-aur-raam-anaadi-hain-kaliyug-ke-hare-krishn-mahaamantr-kaa-marm.mp4) | 1:32 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/13-krishn-aur-raam-anaadi-hain-kaliyug-ke-hare-krishn-mahaamantr-kaa-marm.txt) | Published |
 | 14 | [शरीर मन और आत्मा की खुराक](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/14-shareer-man-aur-aatmaa-kee-khuraak.mp4) | 1:43 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/14-shareer-man-aur-aatmaa-kee-khuraak.txt) | Pending |
 | 15 | [मैं शरीर नहीं हूँ — मेरा हाथ दुखता है, मैं नहीं!](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.mp4) | 0:55 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/bhaktishastri-short-updesh/15-main-shareer-naheen-hoon-meraa-haath-dukhataa-hai-main-naheen.txt) | Pending |
@@ -50,7 +50,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 03 — कलियुग का गृहस्थ जीवन — घर में साले साहब सलाहकार!
+### 03 — कलियुग में गृहस्थ जीवन
 
 ✨ कलियुग के गृहस्थ जीवन का यथार्थ चित्रण — श्रीमद्भागवत माहात्म्य
 
@@ -140,7 +140,7 @@
 
 🌐 chaitanyaprembhakti.org
 
-### 12 — चार युगों में भगवत्प्राप्ति के साधन
+### 12 — चारों युगों में भक्ति के साधन
 
 ✨ चारों युगों की अवधि और भगवत्-प्राप्ति के 4 शास्त्रीय साधन
 

@@ -2,7 +2,7 @@
 
 [All collections](../README.md) · [Release assets](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-2-shrimad-bhagwat-katha)
 
-20 pending · 1 published. Original numbering is preserved. Earlier versions remain in the release.
+20 pending · 1 published. Original numbering is preserved. Use the links in this list for the latest edit.
 
 | No. | Clip | Duration | Caption | Status |
 |---|---|---:|---|---|
@@ -22,7 +22,7 @@
 | 14 | [सुई के छेद से हाथी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee.mp4) | 2:38 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/14-suee-ke-chhed-se-haathee.txt) | Pending |
 | 15 | [भजन — ओ प्राणी भज ले राधे श्याम](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/15-bhajan-o-praanee-bhaj-le-raadhe-shyaam.mp4) | 2:36 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/15-bhajan-o-praanee-bhaj-le-raadhe-shyaam.txt) | Pending |
 | 16 | [दुखालय में सुख की तलाश](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sukh-kee-talaash.mp4) | 1:32 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/16-dukhaalay-men-sukh-kee-talaash.txt) | Pending |
-| 17 | [घर-घर हरिनाम भिक्षा की लीला](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-bhikshaa-kee-leelaa.mp4) | 1:29 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-bhikshaa-kee-leelaa.txt) | Pending |
+| 17 | [घर घर हरिनाम की भिक्षा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-kee-bhikshaa.mp4) | 1:29 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/17-ghar-ghar-harinaam-kee-bhikshaa.txt) | Pending |
 | 18 | [वल्लभाचार्य जी का दिव्य प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang.mp4) | 1:24 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/18-vallabhaachaary-jee-kaa-divy-prasang.txt) | Pending |
 | 19 | [संत तुकाराम जी और गन्ने का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-aur-ganne-kaa-prasang.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/19-sant-tukaaraam-jee-aur-ganne-kaa-prasang.txt) | Pending |
 | 20 | [श्रीमद् भागवत महापुराण की आरती](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-aaratee.mp4) | 2:25 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-2-shrimad-bhagwat-katha/20-shreemad-bhaagavat-mahaapuraan-kee-aaratee.txt) | Pending |
@@ -126,7 +126,7 @@
 
 ✨ जब संसार का नाम ही 'दुखालय' है, तो यहाँ स्थायी सुख कहाँ? जैसे औषधालय में दवा मिलती है, किराना नहीं!
 
-### 17 — घर-घर हरिनाम भिक्षा की लीला
+### 17 — घर घर हरिनाम की भिक्षा
 
 🙏 श्रीमद् भागवत कथा (दिवस 2) — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 

@@ -2,25 +2,32 @@
 
 [All collections](../README.md) · [Release assets](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/tag/day-5-shrimad-bhagwat-katha)
 
-10 pending · 1 published. Original numbering is preserved. Earlier versions remain in the release.
+17 pending · 1 published. Original numbering is preserved. Use the links in this list for the latest edit.
 
 | No. | Clip | Duration | Caption | Status |
 |---|---|---:|---|---|
-| 01 | [पलक झपकने का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang.mp4) | 2:52 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-palak-jhapakane-kaa-prasang.txt) | Pending |
+| 01 | [राजा निमि और पलक झपकने का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-raajaa-nimi-aur-palak-jhapakane-kaa-prasang.mp4) | 2:52 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/01-raajaa-nimi-aur-palak-jhapakane-kaa-prasang.txt) | Pending |
 | 02 | [उत्तम, मध्यम व अधम पुत्र और पूर्व जन्म का कर्ज़ा - संतान से जीवन भर का](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.mp4) | 2:10 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/02-uttam-madhyam-v-adham-putr-aur-poorv-janm-kaa-karzaa-santaan-se-jeevan-bhar-kaa.txt) | Published |
 | 03 | [भोग और बढ़ती हुई वासना](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-aur-barhatee-huee-vaasanaa.mp4) | 1:28 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/03-bhog-aur-barhatee-huee-vaasanaa.txt) | Pending |
-| 05 | [नारद जी ने कंस से ऐसा क्यों कहा](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-ne-kans-se-aisaa-kyon-kahaa.mp4) | 0:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-ne-kans-se-aisaa-kyon-kahaa.txt) | Pending |
-| 06 | [कंस की कुटिल नीति](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti.mp4) | 1:16 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-kutil-neeti.txt) | Pending |
-| 07 | [आशीर्वाद का फल](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-phal.mp4) | 1:45 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-phal.txt) | Pending |
-| 13 | [माखन चोरी की लीला](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa.mp4) | 2:31 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-maakhan-choree-kee-leelaa.txt) | Pending |
+| 04 | [सेवक के मन में संशय](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-sevak-ke-man-men-sanshay.mp4) | 1:51 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/04-sevak-ke-man-men-sanshay.txt) | Pending |
+| 05 | [नारद जी और कंस का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-aur-kans-kaa-prasang.mp4) | 0:53 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/05-naarad-jee-aur-kans-kaa-prasang.txt) | Pending |
+| 06 | [कंस की नीति](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-neeti.mp4) | 1:16 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/06-kans-kee-neeti.txt) | Pending |
+| 07 | [आशीर्वाद का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-prasang.mp4) | 1:45 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/07-aasheervaad-kaa-prasang.txt) | Pending |
+| 08 | [नन्द के आनन्द भयो](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/08-nand-ke-aanand-bhayo.mp4) | 1:28 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/08-nand-ke-aanand-bhayo.txt) | Pending |
+| 09 | [नन्द जी के आँगन में बज रही आज बधाई](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/09-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/09-nand-jee-ke-aangan-men-baj-rahee-aaj-badhaaee.txt) | Pending |
+| 10 | [नन्दलाला प्रगट भये आज बिरज में लडुआ बटें](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/10-nandalaalaa-pragat-bhaye-aaj-biraj-men-laduaa-baten.mp4) | 1:22 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/10-nandalaalaa-pragat-bhaye-aaj-biraj-men-laduaa-baten.txt) | Pending |
+| 11 | [नन्द घर आज बधाई है](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/11-nand-ghar-aaj-badhaaee-hai.mp4) | 0:57 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/11-nand-ghar-aaj-badhaaee-hai.txt) | Pending |
+| 12 | [पूतना पूर्वजन्म में कौन थी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/12-pootanaa-poorvajanm-men-kaun-thee.mp4) | 0:58 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/12-pootanaa-poorvajanm-men-kaun-thee.txt) | Pending |
+| 13 | [माखन चोरी का रहस्य](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-maakhan-choree-kaa-rahasy.mp4) | 2:31 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/13-maakhan-choree-kaa-rahasy.txt) | Pending |
 | 14 | [दामोदर लीला और प्रेम का बंधन](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-aur-prem-kaa-bandhan.mp4) | 2:23 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/14-daamodar-leelaa-aur-prem-kaa-bandhan.txt) | Pending |
-| 15 | [भक्त क्या माँगते हैं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-bhakt-kyaa-maangate-hain.mp4) | 2:00 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-bhakt-kyaa-maangate-hain.txt) | Pending |
+| 15 | [भक्त भगवान से क्या माँगते हैं](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-bhakt-bhagavaan-se-kyaa-maangate-hain.mp4) | 2:00 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/15-bhakt-bhagavaan-se-kyaa-maangate-hain.txt) | Pending |
 | 16 | [कन्हैया और फल बेचने वाली](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-kanhaiyaa-aur-phal-bechane-vaalee.mp4) | 1:06 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/16-kanhaiyaa-aur-phal-bechane-vaalee.txt) | Pending |
-| 17 | [सौभरि ऋषि और गरुड़ जी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee.mp4) | 2:52 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-saubhari-rishi-aur-garur-jee.txt) | Pending |
+| 17 | [गरुड़ जी और सौभरि ऋषि का प्रसंग](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-garur-jee-aur-saubhari-rishi-kaa-prasang.mp4) | 2:52 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/17-garur-jee-aur-saubhari-rishi-kaa-prasang.txt) | Pending |
+| 18 | [आरती — कलिमल मथनि त्रिताप निवारिणी](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/18-aaratee-kalimal-mathani-tritaap-nivaarinee.mp4) | 1:12 | [TXT](https://github.com/chaitanyaprembhakti/prembhakti-clips/releases/download/day-5-shrimad-bhagwat-katha/18-aaratee-kalimal-mathani-tritaap-nivaarinee.txt) | Pending |
 
 ## Captions
 
-### 01 — पलक झपकने का प्रसंग
+### 01 — राजा निमि और पलक झपकने का प्रसंग
 
 ✨ पलक झपकने का प्रसंग
 
@@ -49,7 +56,15 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 05 — नारद जी ने कंस से ऐसा क्यों कहा
+### 04 — सेवक के मन में संशय
+
+✨ सेवक के मन में संशय
+
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+🌐 chaitanyaprembhakti.org
+
+### 05 — नारद जी और कंस का प्रसंग
 
 ✨ लोग कहते हैं नारद जी भिड़ाने वाले हैं — सत्य क्या है? देवताओं का गूढ़ रहस्य
 
@@ -59,7 +74,7 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 06 — कंस की कुटिल नीति
+### 06 — कंस की नीति
 
 ✨ कंस की कुटिल नीति और सनातन धर्म की जड़ — वेद, गौ, ब्राह्मण व संतों के अपमान का फल
 
@@ -69,7 +84,7 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 07 — आशीर्वाद का फल
+### 07 — आशीर्वाद का प्रसंग
 
 ✨ सोच-समझकर दिया आशीर्वाद बनाम हृदय से निकला आशीर्वाद — नंद बाबा की 80 वर्ष की आयु की कथा
 
@@ -79,7 +94,47 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 13 — माखन चोरी की लीला
+### 08 — नन्द के आनन्द भयो
+
+✨ नन्द के आनन्द भयो
+
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+🌐 chaitanyaprembhakti.org
+
+### 09 — नन्द जी के आँगन में बज रही आज बधाई
+
+✨ नन्द जी के आँगन में बज रही आज बधाई
+
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+🌐 chaitanyaprembhakti.org
+
+### 10 — नन्दलाला प्रगट भये आज बिरज में लडुआ बटें
+
+✨ नन्दलाला प्रगट भये आज
+
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+🌐 chaitanyaprembhakti.org
+
+### 11 — नन्द घर आज बधाई है
+
+✨ नन्द घर आज बधाई है
+
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+🌐 chaitanyaprembhakti.org
+
+### 12 — पूतना पूर्वजन्म में कौन थी
+
+✨ पूतना पूर्वजन्म में कौन थी
+
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
+🌐 chaitanyaprembhakti.org
+
+### 13 — माखन चोरी का रहस्य
 
 ✨ माखन चोरी की लीला
 
@@ -98,7 +153,7 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 15 — भक्त क्या माँगते हैं
+### 15 — भक्त भगवान से क्या माँगते हैं
 
 ✨ वामन अवतार में 2 पग से ब्रह्मांड नापा और यहाँ देहरी न लाँघ सके — भक्त मोक्ष क्यों नहीं माँगते?
 
@@ -118,11 +173,19 @@
 श्रीमद् भागवत कथा (दिवस 5)
 🌐 chaitanyaprembhakti.org
 
-### 17 — सौभरि ऋषि और गरुड़ जी
+### 17 — गरुड़ जी और सौभरि ऋषि का प्रसंग
 
 ✨ सौभरि ऋषि और गरुड़ जी
 
 — वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
 
 श्रीमद् भागवत कथा (दिवस 5)
+🌐 chaitanyaprembhakti.org
+
+### 18 — आरती — कलिमल मथनि त्रिताप निवारिणी
+
+✨ आरती — कलिमल मथनि त्रिताप निवारिणी
+
+— वर्तमान आचार्य श्री श्री हरे कृष्ण दास 'ब्रह्मचारी जी' महाराज
+
 🌐 chaitanyaprembhakti.org
